@@ -133,7 +133,9 @@ jobs:
           PYTHONIOENCODING: utf-8
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
-          BD_DEADLINE_MIN: "340"
+          # 5 ghante baad discovery rukti hai aur build/upload shuru hota hai.
+          # Hard cap 359 min hai — isliye upload ke liye ~59 min bachta hai.
+          BD_DEADLINE_MIN: "300"
         run: |
           if [ -n "$CROP_STATE" ]; then
             echo "crop-only state: $CROP_STATE (OCR ke liye 'Watermark OCR refresh' use karo)"
