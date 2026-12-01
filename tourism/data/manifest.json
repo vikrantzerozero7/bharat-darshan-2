@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T13:16:30+0000",
+ "generatedAt": "2026-12-01T13:23:22+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
   "places": 1423,
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-01T13:16:30+0000",
-  "added": 55,
+  "at": "2026-12-01T13:23:22+0000",
+  "added": 0,
   "removed": 0,
-  "updated": 370,
-  "photosBefore": 1348,
+  "updated": 0,
+  "photosBefore": 1373,
   "photosAfter": 1374
  }
 }
