@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-01T13:23:22+0000",
+ "generatedAt": "2026-12-01T13:42:55+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
   "places": 1423,
   "photos": 1374,
   "states": 35,
-  "reviewQueue": 670,
+  "reviewQueue": 0,
   "districtsCovered": 498,
   "districtsReference": 768
  },
@@ -257,7 +257,7 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-01T13:23:22+0000",
+  "at": "2026-12-01T13:42:55+0000",
   "added": 0,
   "removed": 0,
   "updated": 0,
