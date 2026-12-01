@@ -1,0 +1,126 @@
+{
+  "state": "Maharashtra",
+  "slug": "maharashtra",
+  "places": [
+    {
+      "name": "Gateway of India",
+      "wiki": "Gateway of India",
+      "district": "Mumbai",
+      "category": "Monument",
+      "desc": "Gateway of India, Mumbai district (Maharashtra) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Monument",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Ajanta Caves",
+      "wiki": "Ajanta Caves",
+      "district": "Chhatrapati Sambhajinagar",
+      "category": "Cave",
+      "desc": "Ajanta Caves, Chhatrapati Sambhajinagar district (Maharashtra) ka ek known tourist spot hai. Yahan rock-cut structure, carvings aur andar ki cooling exploring ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Caves",
+        "Carvings",
+        "Guided Tour"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Ellora Caves",
+      "wiki": "Ellora Caves",
+      "district": "Chhatrapati Sambhajinagar",
+      "category": "Cave",
+      "desc": "Ellora Caves, Chhatrapati Sambhajinagar district (Maharashtra) ka ek known tourist spot hai. Yahan rock-cut structure, carvings aur andar ki cooling exploring ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Caves",
+        "Carvings",
+        "Guided Tour"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Lonavala",
+      "wiki": "Lonavala",
+      "district": "Pune",
+      "category": "Hill Station",
+      "desc": "Lonavala, Pune district (Maharashtra) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Mahabaleshwar",
+      "wiki": "Mahabaleshwar",
+      "district": "Satara",
+      "category": "Hill Station",
+      "desc": "Mahabaleshwar, Satara district (Maharashtra) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Tadoba Andhari Tiger Reserve",
+      "wiki": "Tadoba Andhari Tiger Reserve",
+      "district": "Chandrapur",
+      "category": "Wildlife",
+      "desc": "Tadoba Andhari Tiger Reserve, Chandrapur district (Maharashtra) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Shaniwar Wada",
+      "wiki": "Shaniwar Wada",
+      "district": "Pune",
+      "category": "Fort",
+      "desc": "Shaniwar Wada, Pune district (Maharashtra) ka ek known tourist spot hai. Yahan purani deewarein, darwaze aur historical architecture dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Fort",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Chhatrapati Shivaji Maharaj Terminus",
+      "wiki": "Chhatrapati Shivaji Maharaj Terminus",
+      "district": "Mumbai",
+      "category": "Monument",
+      "desc": "Chhatrapati Shivaji Maharaj Terminus, Mumbai district (Maharashtra) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Monument",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {"name": "Kopineshwar Mandir, Thane", "wiki": "Kopineshwar Mandir, Thane", "wikiUrl": "https://en.wikipedia.org/wiki/Kopineshwar_Mandir,_Thane", "district": "Thane", "category": "Temple", "desc": "Kopineshwar Mandir, Thane Thane district (Maharashtra) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 19.193, "lon": 72.977, "image": "Shri Kopineshwar Mandir.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Dharmadhyaksha", "imagePage": "https://commons.wikimedia.org/wiki/File:Shri_Kopineshwar_Mandir.jpg", "source": "wikidata-auto", "sources": ["geosearch", "wikipedia"], "wikidata": "Q6431119", "discoveredAt": "2026-11-25"},
+    {"name": "Mumbra Devi Temple", "wiki": "Mumbra Devi Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Mumbra_Devi_Temple", "district": "Thane", "category": "Temple", "desc": "Mumbra Devi Temple Thane district (Maharashtra) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 19.1934, "lon": 73.0188, "image": "Mumbra Devi Temple on Parsik Hill.jpeg", "imageLicense": "CC BY 3.0", "imageCredit": "Udaykumar PR", "imagePage": "https://commons.wikimedia.org/wiki/File:Mumbra_Devi_Temple_on_Parsik_Hill.jpeg", "source": "wikidata-auto", "sources": ["geosearch", "wikipedia"], "wikidata": "Q112578137", "discoveredAt": "2026-11-25"},
+    {"name": "Ahmednagar Fort", "wiki": "Ahmednagar Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Ahmednagar_Fort", "district": "Ahilyanagar District", "category": "Fort", "desc": "Ahmednagar Fort Ahilyanagar District district (Maharashtra) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 19.09481, "lon": 74.75547, "image": "Ahmednagar fort 2.jpg", "imageLicense": "Public domain", "imageCredit": "William Miller", "imagePage": "https://commons.wikimedia.org/wiki/File:Ahmednagar_fort_2.jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q4696135", "discoveredAt": "2026-11-29"},
+    {"name": "Ajinkyatara", "wiki": "Ajinkyatara", "wikiUrl": "https://en.wikipedia.org/wiki/Ajinkyatara", "district": "Satara", "category": "Fort", "desc": "Ajinkyatara Satara district (Maharashtra) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 17.67236, "lon": 73.99539, "image": "Main Gateway, Ajinkyatara 02.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Pratishkhedekar", "imagePage": "https://commons.wikimedia.org/wiki/File:Main_Gateway,_Ajinkyatara_02.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q4699755", "discoveredAt": "2026-11-29"},
+    {"name": "Arnala fort", "wiki": "Arnala fort", "wikiUrl": "https://en.wikipedia.org/wiki/Arnala_fort", "district": "Palghar", "category": "Fort", "desc": "Arnala fort Palghar district (Maharashtra) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 19.46577, "lon": 72.73247, "image": "Arnala-fort-entrance.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Damitr", "imagePage": "https://commons.wikimedia.org/wiki/File:Arnala-fort-entrance.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q3778583", "discoveredAt": "2026-11-29"},
+    {"name": "Dhodap", "wiki": "Dhodap", "wikiUrl": "https://en.wikipedia.org/wiki/Dhodap", "district": "Nashik District", "category": "Fort", "desc": "Dhodap Nashik District district (Maharashtra) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 20.38558, "lon": 74.03089, "image": "Dhodap Fort from Saptashrungi - panoramio.jpg", "imageLicense": "CC BY 3.0", "imageCredit": "Андрей Коваль", "imagePage": "https://commons.wikimedia.org/wiki/File:Dhodap_Fort_from_Saptashrungi_-_panoramio.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q5269652", "discoveredAt": "2026-11-29"},
+    {"name": "Kalaram Temple", "wiki": "Kalaram Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Kalaram_Temple", "district": "Nashik District", "category": "Temple", "desc": "Kalaram Temple Nashik District district (Maharashtra) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 20.00694, "lon": 73.7955, "image": "Kalaram Mandir, Nashik 03.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Akshatha Inamdar", "imagePage": "https://commons.wikimedia.org/wiki/File:Kalaram_Mandir,_Nashik_03.jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q6350697", "discoveredAt": "2026-11-29"},
+    {"name": "Kopeshwar Temple", "wiki": "Kopeshwar Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Kopeshwar_Temple", "district": "Kolhapur District", "category": "Temple", "desc": "Kopeshwar Temple Kolhapur District district (Maharashtra) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 16.6159, "lon": 74.68514, "image": "KhidrapurTemple.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Shailesh.patil", "imagePage": "https://commons.wikimedia.org/wiki/File:KhidrapurTemple.JPG", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q6431081", "discoveredAt": "2026-11-29"}
+  ]
+}

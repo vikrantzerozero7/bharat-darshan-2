@@ -1,0 +1,124 @@
+{
+  "state": "Telangana",
+  "slug": "telangana",
+  "places": [
+    {
+      "name": "Charminar",
+      "wiki": "Charminar",
+      "district": "Hyderabad",
+      "category": "Monument",
+      "desc": "Charminar, Hyderabad district (Telangana) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Monument",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Golconda Fort",
+      "wiki": "Golconda Fort",
+      "district": "Hyderabad",
+      "category": "Fort",
+      "desc": "Golconda Fort, Hyderabad district (Telangana) ka ek known tourist spot hai. Yahan purani deewarein, darwaze aur historical architecture dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Fort",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Chowmahalla Palace",
+      "wiki": "Chowmahalla Palace",
+      "district": "Hyderabad",
+      "category": "Palace",
+      "desc": "Chowmahalla Palace, Hyderabad district (Telangana) ka ek known tourist spot hai. Yahan rajwadi architecture, courtyards aur decorative details yahan ki khaas baat hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Palace",
+        "Architecture",
+        "Heritage"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Ramoji Film City",
+      "wiki": "Ramoji Film City",
+      "district": "Rangareddy",
+      "category": "Nature",
+      "desc": "Ramoji Film City, Rangareddy district (Telangana) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Thousand Pillar Temple",
+      "wiki": "Thousand Pillar Temple",
+      "district": "Warangal",
+      "category": "Temple",
+      "desc": "Thousand Pillar Temple, Warangal district (Telangana) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Bhongir Fort",
+      "wiki": "Bhongir Fort",
+      "district": "Yadadri Bhuvanagiri",
+      "category": "Fort",
+      "desc": "Bhongir Fort, Yadadri Bhuvanagiri district (Telangana) ka ek known tourist spot hai. Yahan purani deewarein, darwaze aur historical architecture dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Fort",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Kawal Wildlife Sanctuary",
+      "wiki": "Kawal Wildlife Sanctuary",
+      "district": "Adilabad",
+      "category": "Wildlife",
+      "desc": "Kawal Wildlife Sanctuary, Adilabad district (Telangana) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Salar Jung Museum",
+      "wiki": "Salar Jung Museum",
+      "district": "Hyderabad",
+      "category": "Museum",
+      "desc": "Salar Jung Museum, Hyderabad district (Telangana) ka ek known tourist spot hai. Yahan ki history, collection aur local culture dekhne layak hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Museum",
+        "Collection",
+        "History"
+      ],
+      "source": "curated"
+    },
+    {"name": "Bogatha Waterfall", "wiki": "Bogatha Waterfall", "wikiUrl": "https://en.wikipedia.org/wiki/Bogatha_Waterfall", "district": "Mulugu", "category": "Monument", "desc": "Bogatha Waterfall Mulugu district (Telangana) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 18.47613, "lon": 80.50003, "image": "Bogatha Water Falls.png", "imageLicense": "CC BY 3.0", "imageCredit": "Telangana forest Department", "imagePage": "https://commons.wikimedia.org/wiki/File:Bogatha_Water_Falls.png", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q19843212", "discoveredAt": "2026-11-29"},
+    {"name": "Erakeswara Temple, Pillalamarri", "wiki": "Erakeswara Temple, Pillalamarri", "wikiUrl": "https://en.wikipedia.org/wiki/Erakeswara_Temple,_Pillalamarri", "district": "Suryapet", "category": "Temple", "desc": "Erakeswara Temple, Pillalamarri Suryapet district (Telangana) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 17.16968, "lon": 79.5822, "image": "Pillala-marri-temple-Suryapet-Nalgonda.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "ANURAMEEZ", "imagePage": "https://commons.wikimedia.org/wiki/File:Pillala-marri-temple-Suryapet-Nalgonda.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q104866660", "discoveredAt": "2026-11-29"},
+    {"name": "Jogulamba Temple, Alampur", "wiki": "Jogulamba Temple, Alampur", "wikiUrl": "https://en.wikipedia.org/wiki/Jogulamba_Temple,_Alampur", "district": "Jogulamba Gadwal", "category": "Temple", "desc": "Jogulamba Temple, Alampur Jogulamba Gadwal district (Telangana) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.877, "lon": 78.132, "image": "Sri Jogulamba Balabrahmendra Swamy Devasthanam, Alampur, Telangana 03.jpg", "imageLicense": "CC0", "imageCredit": "A.Murali", "imagePage": "https://commons.wikimedia.org/wiki/File:Sri_Jogulamba_Balabrahmendra_Swamy_Devasthanam,_Alampur,_Telangana_03.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q101314175", "discoveredAt": "2026-11-29"},
+    {"name": "Kuntala Waterfall", "wiki": "Kuntala Waterfall", "wikiUrl": "https://en.wikipedia.org/wiki/Kuntala_Waterfall", "district": "Adilabad", "category": "Waterfall", "desc": "Kuntala Waterfall Adilabad district (Telangana) mein ek waterfall hai — monsoon ke baad paani bhar jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Jul–Feb", "highlights": [], "lat": 19.285, "lon": 78.503, "image": "Kuntala-waterfalls1.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Ppavan1", "imagePage": "https://commons.wikimedia.org/wiki/File:Kuntala-waterfalls1.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q38303", "discoveredAt": "2026-11-29"},
+    {"name": "Mahavir Harina Vanasthali National Park", "wiki": "Mahavir Harina Vanasthali National Park", "wikiUrl": "https://en.wikipedia.org/wiki/Mahavir_Harina_Vanasthali_National_Park", "district": "Yadadri Bhuvanagiri", "category": "Wildlife", "desc": "Mahavir Harina Vanasthali National Park Yadadri Bhuvanagiri district (Telangana) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 17.6, "lon": 78.78333, "image": "Mahavir harina Vanasthali national park.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Adbh266", "imagePage": "https://commons.wikimedia.org/wiki/File:Mahavir_harina_Vanasthali_national_park.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q3092314", "discoveredAt": "2026-11-29"},
+    {"name": "Mallela Theertham", "wiki": "Mallela Theertham", "wikiUrl": "https://en.wikipedia.org/wiki/Mallela_Theertham", "district": "Nagarkurnool", "category": "Waterfall", "desc": "Mallela Theertham Nagarkurnool district (Telangana) mein ek waterfall hai — monsoon ke baad paani bhar jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Jul–Feb", "highlights": [], "lat": 16.26614, "lon": 78.8564, "image": "Mallelatheertham.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Ylnr123", "imagePage": "https://commons.wikimedia.org/wiki/File:Mallelatheertham.JPG", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q6744121", "discoveredAt": "2026-11-29"}
+  ]
+}

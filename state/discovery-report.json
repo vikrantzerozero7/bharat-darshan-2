@@ -1,0 +1,419 @@
+{
+ "at": "2026-11-29T09:40:31",
+ "sources": [
+  "category",
+  "geo",
+  "sparql"
+ ],
+ "states": {
+  "andhra-pradesh": {
+   "candidates": 827,
+   "considered": 80,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 33,
+   "added": [
+    {
+     "name": "Mallikarjuna Temple",
+     "district": "Nandyal District",
+     "category": "Temple",
+     "wikidata": "Q2767976",
+     "lat": 16.07407,
+     "lon": 78.86815,
+     "sources": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Parasuramesvara Temple",
+     "district": "Tirupati District",
+     "category": "Temple",
+     "wikidata": "Q17284854",
+     "lat": 13.60545,
+     "lon": 79.5773,
+     "sources": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Simhachalam Temple",
+     "district": "Visakhapatnam District",
+     "category": "Temple",
+     "wikidata": "Q2620389",
+     "lat": 17.7664,
+     "lon": 83.2505,
+     "sources": [
+      "geosearch",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Srikalahasti Temple",
+     "district": "Tirupati District",
+     "category": "Temple",
+     "wikidata": "Q3766931",
+     "lat": 13.7494,
+     "lon": 79.6983,
+     "sources": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Veerabhadra Temple",
+     "district": "Sri Sathya Sai District",
+     "category": "Temple",
+     "wikidata": "Q7918143",
+     "lat": 13.8018,
+     "lon": 77.6096,
+     "sources": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Venkateswara Temple, Dwaraka Tirumala",
+     "district": "Eluru",
+     "category": "Temple",
+     "wikidata": "Q30624722",
+     "lat": 16.95,
+     "lon": 81.26667,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-kumararama",
+     "parentName": "Kumararama",
+     "name": "Mandavya Narayana Swamy Temple",
+     "lat": 17.0531,
+     "lon": 82.1695,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mandavya_Narayana_Swamy_Temple",
+     "wikidata": "Q97489204",
+     "source": "Hindu temples in Andhra Pradesh",
+     "addedAt": "2026-11-29"
+    }
+   ],
+   "review": 6,
+   "rejected": [
+    {
+     "title": "Chennakesava Temple at Somanathapura Mysore",
+     "reason": "outside state (Karnataka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chitragupta temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chowmahalla Palace",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dharmaraya Swamy Temple",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dodda Ganeshana Gudi",
+     "reason": "outside state (Karnataka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Draupadi Ratha",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ekambareswarar Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Erakeswara Temple, Pillalamarri",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Falaknuma Palace",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fort St. George",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gnana Saraswati Temple",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gooty Fort",
+     "reason": "duplicate",
+     "category": "Forts in Andhra Pradesh"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gurramkonda Fort",
+     "reason": "duplicate",
+     "category": "Forts in Andhra Pradesh"
+    },
+    {
+     "title": "Halasuru Someshwara Temple, Bangalore",
+     "reason": "outside state (Karnataka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hesaraghatta Lake",
+     "reason": "outside state (Karnataka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagannath Temple, Hyderabad",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jalantheeswarar Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jamalapuram Temple",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kailasanathar Temple, Kanchipuram",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kamakshi Amman Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kanaka Durga Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kapaleeshwarar Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Karmanghat Hanuman Temple",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kodandarama Temple, Gollala Mamidada",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Andhra Pradesh"
+    },
+    {
+     "title": "Kolaramma Temple",
+     "reason": "outside state (Karnataka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kolavai Lake",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Konda Reddy Fort",
+     "reason": "duplicate",
+     "category": "Forts in Andhra Pradesh"
+    },
+    {
+     "title": "Kondapalli Fort",
+     "reason": "duplicate",
+     "category": "Forts in Andhra Pradesh"
+    },
+    {
+     "title": "Kondaveedu Fort",
+     "reason": "no reusable photo",
+     "category": "Forts in Andhra Pradesh"
+    },
+    {
+     "title": "Kotappakonda",
+     "reason": "duplicate",
+     "category": "Hindu temples in Andhra Pradesh"
+    },
+    {
+     "title": "Kumararama",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kurmanathaswamy Temple, Srikurmam",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lakshmi Narayani Golden Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maddi Anjaneya Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Andhra Pradesh"
+    },
+    {
+     "title": "Madhya Kailash",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mallela Theertham",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mandavya Narayana Swamy Temple",
+     "reason": "merged into Kumararama",
+     "category": "Hindu temples in Andhra Pradesh"
+    },
+    {
+     "title": "Manyakheta",
+     "reason": "outside state (Karnataka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pancha Rathas",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Parthasarathy Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raichur Fort",
+     "reason": "outside state (Karnataka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ramappa Temple",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ravishwarar Temple",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shiva temple in Narayanapur",
+     "reason": "outside state (Karnataka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shore Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Subramaniya Swamy Temple, Tiruttani",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "The RVM Foundation Shiv Temple",
+     "reason": "outside state (Karnataka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Thousand Pillar Temple",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tirumala Venkateswara Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Trilinga Kshetras",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Udgir Fort",
+     "reason": "outside state (Maharashtra)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Varadharaja Perumal Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Varaha Cave Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vedapureeswarar Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vellore Fort",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Warangal Fort",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "అరుణాచలం దేవాలయం",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adhiparasakthi Siddhar Peetam",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    }
+   ]
+  }
+ },
+ "written": 6,
+ "merged": 1,
+ "review": 226
+}

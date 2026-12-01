@@ -1,0 +1,124 @@
+{
+  "state": "West Bengal",
+  "slug": "west-bengal",
+  "places": [
+    {
+      "name": "Victoria Memorial",
+      "wiki": "Victoria Memorial, Kolkata",
+      "district": "Kolkata",
+      "category": "Monument",
+      "desc": "Victoria Memorial, Kolkata district (West Bengal) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Monument",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Howrah Bridge",
+      "wiki": "Howrah Bridge",
+      "district": "Howrah",
+      "category": "Monument",
+      "desc": "Howrah Bridge, Howrah district (West Bengal) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Monument",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Sundarbans National Park",
+      "wiki": "Sundarbans National Park",
+      "district": "South 24 Parganas",
+      "category": "Wildlife",
+      "desc": "Sundarbans National Park, South 24 Parganas district (West Bengal) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Darjeeling",
+      "wiki": "Darjeeling",
+      "district": "Darjeeling",
+      "category": "Hill Station",
+      "desc": "Darjeeling, Darjeeling district (West Bengal) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Gorumara National Park",
+      "wiki": "Gorumara National Park",
+      "district": "Jalpaiguri",
+      "category": "Wildlife",
+      "desc": "Gorumara National Park, Jalpaiguri district (West Bengal) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Bishnupur",
+      "wiki": "Bishnupur, West Bengal",
+      "district": "Bankura",
+      "category": "Heritage Town",
+      "desc": "Bishnupur, Bankura district (West Bengal) ka ek known tourist spot hai. Yahan purani galiyan, local food aur heritage buildings dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Heritage",
+        "Local Food",
+        "Old Town"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Kalighat Kali Temple",
+      "wiki": "Kalighat Kali Temple",
+      "district": "Kolkata",
+      "category": "Temple",
+      "desc": "Kalighat Kali Temple, Kolkata district (West Bengal) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Digha",
+      "wiki": "Digha",
+      "district": "Purba Medinipur",
+      "category": "Nature",
+      "desc": "Digha, Purba Medinipur district (West Bengal) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {"name": "Attahas, Katwa", "wiki": "Attahas, Katwa", "wikiUrl": "https://en.wikipedia.org/wiki/Attahas,_Katwa", "district": "Purba Bardhaman", "category": "Temple", "desc": "Attahas, Katwa Purba Bardhaman district (West Bengal) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 23.69351, "lon": 88.0223, "image": "Attahas Satipith Mandir.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Romam1988", "imagePage": "https://commons.wikimedia.org/wiki/File:Attahas_Satipith_Mandir.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q15193724", "discoveredAt": "2026-11-29"},
+    {"name": "Bahula Temple", "wiki": "Bahula Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Bahula_Temple", "district": "Purba Bardhaman", "category": "Temple", "desc": "Bahula Temple Purba Bardhaman district (West Bengal) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 23.70028, "lon": 88.04167, "image": "Ma Bahula, Shri Bahula Shaktipeeth Temple, Ketugram.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Romam1988", "imagePage": "https://commons.wikimedia.org/wiki/File:Ma_Bahula,_Shri_Bahula_Shaktipeeth_Temple,_Ketugram.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q133278518", "discoveredAt": "2026-11-29"},
+    {"name": "Baidyapur Jora Deul", "wiki": "Baidyapur Jora Deul", "wikiUrl": "https://en.wikipedia.org/wiki/Baidyapur_Jora_Deul", "district": "Purba Bardhaman", "category": "Temple", "desc": "Baidyapur Jora Deul Purba Bardhaman district (West Bengal) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 23.1601, "lon": 88.2471, "image": "Baidyapur Jora Deul.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "AmlanTheTramp", "imagePage": "https://commons.wikimedia.org/wiki/File:Baidyapur_Jora_Deul.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q56248822", "discoveredAt": "2026-11-29"},
+    {"name": "Ballabhpur Wildlife Sanctuary", "wiki": "Ballabhpur Wildlife Sanctuary", "wikiUrl": "https://en.wikipedia.org/wiki/Ballabhpur_Wildlife_Sanctuary", "district": "Birbhum", "category": "Wildlife", "desc": "Ballabhpur Wildlife Sanctuary Birbhum district (West Bengal) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 23.68501, "lon": 87.65302, "image": "DSC 5827 Ballabhpur Wild Life Sanctuary.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Arky1993", "imagePage": "https://commons.wikimedia.org/wiki/File:DSC_5827_Ballabhpur_Wild_Life_Sanctuary.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q4851306", "discoveredAt": "2026-11-29"},
+    {"name": "Banda Deul", "wiki": "Banda Deul", "wikiUrl": "https://en.wikipedia.org/wiki/Banda_Deul", "district": "Purulia", "category": "Temple", "desc": "Banda Deul Purulia district (West Bengal) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 23.6074, "lon": 86.5587, "image": "Banda Deul decorations.jpg", "imageLicense": "CC BY 4.0", "imageCredit": "Amitabha Gupta", "imagePage": "https://commons.wikimedia.org/wiki/File:Banda_Deul_decorations.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q43360407", "discoveredAt": "2026-11-29"},
+    {"name": "Baneswar Shiva Temple", "wiki": "Baneswar Shiva Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Baneswar_Shiva_Temple", "district": "Cooch Behar", "category": "Temple", "desc": "Baneswar Shiva Temple Cooch Behar district (West Bengal) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 26.39906, "lon": 89.49753, "image": "Baneswar Shiva Temple and Baneswar Shiva Dighi, Baneswar, Cooch Behar, WB, In 02.JPG", "imageLicense": "CC BY 4.0", "imageCredit": "Kingshuk Mondal", "imagePage": "https://commons.wikimedia.org/wiki/File:Baneswar_Shiva_Temple_and_Baneswar_Shiva_Dighi,_Baneswar,_Cooch_Behar,_WB,_In_02.JPG", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q66809979", "discoveredAt": "2026-11-29"}
+  ]
+}

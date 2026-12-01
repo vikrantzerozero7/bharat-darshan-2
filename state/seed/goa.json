@@ -1,0 +1,136 @@
+{
+  "state": "Goa",
+  "slug": "goa",
+  "places": [
+    {
+      "name": "Basilica of Bom Jesus",
+      "wiki": "Basilica of Bom Jesus",
+      "district": "North Goa",
+      "category": "Monument",
+      "desc": "Basilica of Bom Jesus, North Goa district (Goa) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Monument",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Fort Aguada",
+      "wiki": "Fort Aguada",
+      "district": "North Goa",
+      "category": "Fort",
+      "desc": "Fort Aguada, North Goa district (Goa) ka ek known tourist spot hai. Yahan purani deewarein, darwaze aur historical architecture dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Fort",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Baga Beach",
+      "wiki": "Baga Beach",
+      "district": "North Goa",
+      "category": "Nature",
+      "desc": "Baga Beach, North Goa district (Goa) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Dudhsagar Falls",
+      "wiki": "Dudhsagar Falls",
+      "district": "South Goa",
+      "category": "Waterfall",
+      "desc": "Dudhsagar Falls, South Goa district (Goa) ka ek known tourist spot hai. Yahan monsoon ke baad paani bhar jata hai aur natural pool banta hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Jul–Feb",
+      "highlights": [
+        "Waterfall",
+        "Monsoon",
+        "Natural Pool"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Se Cathedral",
+      "wiki": "Se Cathedral, Goa",
+      "district": "North Goa",
+      "category": "Monument",
+      "desc": "Se Cathedral, North Goa district (Goa) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Monument",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Chapora Fort",
+      "wiki": "Chapora Fort",
+      "district": "North Goa",
+      "category": "Fort",
+      "desc": "Chapora Fort, North Goa district (Goa) ka ek known tourist spot hai. Yahan purani deewarein, darwaze aur historical architecture dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Fort",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Anjuna Beach",
+      "wiki": "Anjuna Beach",
+      "district": "North Goa",
+      "category": "Nature",
+      "desc": "Anjuna Beach, North Goa district (Goa) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Bhagwan Mahaveer Sanctuary",
+      "wiki": "Bhagwan Mahaveer Sanctuary and Mollem National Park",
+      "district": "South Goa",
+      "category": "Wildlife",
+      "desc": "Bhagwan Mahaveer Sanctuary, South Goa district (Goa) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {"name": "Bondla Wildlife Sanctuary", "wiki": "Bondla Wildlife Sanctuary", "wikiUrl": "https://en.wikipedia.org/wiki/Bondla_Wildlife_Sanctuary", "district": "North Goa", "category": "Wildlife", "desc": "Bondla Wildlife Sanctuary North Goa district (Goa) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 15.43967, "lon": 74.10594, "image": "Bondla Wildlife Sanctuary, Goa.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Aruna at Malayalam Wikipedia", "imagePage": "https://commons.wikimedia.org/wiki/File:Bondla_Wildlife_Sanctuary,_Goa.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q4941423", "discoveredAt": "2026-11-22"},
+    {"name": "Netravali Wildlife Sanctuary", "wiki": "Netravali Wildlife Sanctuary", "wikiUrl": "https://en.wikipedia.org/wiki/Netravali_Wildlife_Sanctuary", "district": "Kushavati", "category": "Wildlife", "desc": "Netravali Wildlife Sanctuary Kushavati district (Goa) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 15.1085, "lon": 74.2561, "image": "Netravali.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Rohanguj2", "imagePage": "https://commons.wikimedia.org/wiki/File:Netravali.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q16887542", "discoveredAt": "2026-11-22"},
+    {"name": "Big Foot Museum", "wiki": "Big Foot Museum", "wikiUrl": "https://en.wikipedia.org/wiki/Big_Foot_Museum", "district": "South Goa", "category": "Museum", "desc": "Big Foot Museum South Goa district (Goa) mein ek museum hai — yahan ki history aur collection dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.3396, "lon": 73.9875, "image": "The big game of Baltistan and Ladakh. A summer in High Asia, being a record of sport and travel in Balistan and Ladakh (IA biggameofbaltist00adairich).pdf", "imageLicense": "Public domain", "imageCredit": "Adair, Frederick Edward Shafto, Sir, 4th Baron, 1860- Godfrey, Stuart Hill, 1861-", "imagePage": "https://commons.wikimedia.org/wiki/File:The_big_game_of_Baltistan_and_Ladakh._A_summer_in_High_Asia,_being_a_record_of_sport_and_travel_in_Balistan_and_Ladakh_(IA_biggameofbaltist00adairich).pdf", "source": "wikidata-auto", "sources": ["category", "geosearch", "wikidata", "wikipedia"], "wikidata": "Q104876344", "discoveredAt": "2026-11-22"},
+    {"name": "Chapel of Our Lady of the Mount", "wiki": "Chapel of Our Lady of the Mount", "wikiUrl": "https://en.wikipedia.org/wiki/Chapel_of_Our_Lady_of_the_Mount", "district": "North Goa", "category": "Monument", "desc": "Chapel of Our Lady of the Mount North Goa district (Goa) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.5045, "lon": 73.9235, "image": "Chapel Our Lady of the Mount, Old Goa.JPG", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Grentidez", "imagePage": "https://commons.wikimedia.org/wiki/File:Chapel_Our_Lady_of_the_Mount,_Old_Goa.JPG", "source": "wikidata-auto", "sources": ["category", "wikidata", "wikipedia"], "wikidata": "Q28041245", "discoveredAt": "2026-11-22"},
+    {"name": "Church of Our Lady of the Rosary", "wiki": "Church of Our Lady of the Rosary, Goa", "wikiUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_the_Rosary,_Goa", "district": "North Goa", "category": "Monument", "desc": "Church of Our Lady of the Rosary North Goa district (Goa) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.50174, "lon": 73.90495, "image": "Lady of Rosary Church.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Utpal Chakravarty", "imagePage": "https://commons.wikimedia.org/wiki/File:Lady_of_Rosary_Church.jpg", "source": "wikidata-auto", "sources": ["hiwiki", "wikidata", "wikipedia"], "wikidata": "Q20047855", "discoveredAt": "2026-11-22"},
+    {"name": "Corjuem Fort", "wiki": "Corjuem Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Corjuem_Fort", "district": "North Goa", "category": "Fort", "desc": "Corjuem Fort North Goa district (Goa) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.59678, "lon": 73.89281, "image": "Fort Corjuem.jpg", "imageLicense": "CC BY-SA 2.0", "imageCredit": "Elroy Serrao", "imagePage": "https://commons.wikimedia.org/wiki/File:Fort_Corjuem.jpg", "source": "wikidata-auto", "sources": ["category", "wikidata", "wikipedia"], "wikidata": "Q5170732", "discoveredAt": "2026-11-22"},
+    {"name": "Fort of São Tiago of Banastarim", "wiki": "Fort of São Tiago of Banastarim", "wikiUrl": "https://en.wikipedia.org/wiki/Fort_of_S%C3%A3o_Tiago_of_Banastarim", "district": "South Goa", "category": "Fort", "desc": "Fort of São Tiago of Banastarim South Goa district (Goa) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.49122, "lon": 73.95657, "image": "Goa Braun Hogenberg.jpg", "imageLicense": "Public domain", "imageCredit": "Victorcouto", "imagePage": "https://commons.wikimedia.org/wiki/File:Goa_Braun_Hogenberg.jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "wikidata", "wikipedia"], "wikidata": "Q10284074", "discoveredAt": "2026-11-25"},
+    {"name": "Goa State Museum", "wiki": "Goa State Museum", "wikiUrl": "https://en.wikipedia.org/wiki/Goa_State_Museum", "district": "North Goa", "category": "Museum", "desc": "Goa State Museum North Goa district (Goa) mein ek museum hai — yahan ki history aur collection dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.49592, "lon": 73.83361, "image": "Entrance to Goa State Museum.jpg", "imageLicense": "CC BY-SA 2.0", "imageCredit": "AaronC's Photos", "imagePage": "https://commons.wikimedia.org/wiki/File:Entrance_to_Goa_State_Museum.jpg", "source": "wikidata-auto", "sources": ["category", "wikidata", "wikipedia"], "wikidata": "Q5575115", "discoveredAt": "2026-11-25"},
+    {"name": "Mahalasa Narayani Temple", "wiki": "Mahalasa Narayani Temple, Mardol", "wikiUrl": "https://en.wikipedia.org/wiki/Mahalasa_Narayani_Temple,_Mardol", "district": "South Goa", "category": "Temple", "desc": "Mahalasa Narayani Temple South Goa district (Goa) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.44045, "lon": 73.97253, "image": "Magnificent Shri Mahaalasa Narayani Temple.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Sharvarism", "imagePage": "https://commons.wikimedia.org/wiki/File:Magnificent_Shri_Mahaalasa_Narayani_Temple.jpg", "source": "wikidata-auto", "sources": ["geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q19893483", "discoveredAt": "2026-11-25"},
+    {"name": "Mhadei Wildlife Sanctuary", "wiki": "Mhadei Wildlife Sanctuary", "wikiUrl": "https://en.wikipedia.org/wiki/Mhadei_Wildlife_Sanctuary", "district": "North Goa", "category": "Wildlife", "desc": "Mhadei Wildlife Sanctuary North Goa district (Goa) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 15.57167, "lon": 74.17083, "image": "Forests of northern Western Ghats Sahyadri, Mhadei Wildlife Sanctuary Goa..jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Rohitjahnavi", "imagePage": "https://commons.wikimedia.org/wiki/File:Forests_of_northern_Western_Ghats_Sahyadri,_Mhadei_Wildlife_Sanctuary_Goa..jpg", "source": "wikidata-auto", "sources": ["category", "wikidata", "wikipedia"], "wikidata": "Q6826847", "discoveredAt": "2026-11-25"},
+    {"name": "Ponda Fort", "wiki": "Ponda Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Ponda_Fort", "district": "South Goa", "category": "Fort", "desc": "Ponda Fort South Goa district (Goa) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.41278, "lon": 73.98917, "image": "Pondafort-fredericknoronha.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Fredericknoronha", "imagePage": "https://commons.wikimedia.org/wiki/File:Pondafort-fredericknoronha.jpg", "source": "wikidata-auto", "sources": ["category", "wikidata", "wikipedia"], "wikidata": "Q18479272", "discoveredAt": "2026-11-25"},
+    {"name": "Safa Masjid", "wiki": "Safa Mosque, Goa", "wikiUrl": "https://en.wikipedia.org/wiki/Safa_Mosque,_Goa", "district": "South Goa", "category": "Monument", "desc": "Safa Masjid South Goa district (Goa) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.40632, "lon": 74.00012, "image": "Ponda,Safa Masjid.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Hemant192", "imagePage": "https://commons.wikimedia.org/wiki/File:Ponda,Safa_Masjid.jpg", "source": "wikidata-auto", "sources": ["geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q29052432", "discoveredAt": "2026-11-25"},
+    {"name": "Shanta Durga Temple", "wiki": "Shanta Durga Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Shanta_Durga_Temple", "district": "North Goa", "category": "Temple", "desc": "Shanta Durga Temple North Goa district (Goa) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.50772, "lon": 73.80312, "image": "Shantadurga temple.jpg", "imageLicense": "CC BY 3.0", "imageCredit": "Nkodikal", "imagePage": "https://commons.wikimedia.org/wiki/File:Shantadurga_temple.jpg", "source": "wikidata-auto", "sources": ["geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q7489022", "discoveredAt": "2026-11-29"},
+    {"name": "Shantadurga Kalangutkarin Temple", "wiki": "Shantadurga Kalangutkarin Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Shantadurga_Kalangutkarin_Temple", "district": "North Goa", "category": "Temple", "desc": "Shantadurga Kalangutkarin Temple North Goa district (Goa) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.63444, "lon": 73.925, "image": "Shantadurga Kalangutkarin Idol.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Agawas", "imagePage": "https://commons.wikimedia.org/wiki/File:Shantadurga_Kalangutkarin_Idol.JPG", "source": "wikidata-auto", "sources": ["geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q7489027", "discoveredAt": "2026-11-29"},
+    {"name": "Birla Radha Krishna Mandir", "wiki": "Birla Radha Krishna Mandir", "wikiUrl": "https://en.wikipedia.org/wiki/Birla_Radha_Krishna_Mandir", "district": "South Goa", "category": "Temple", "desc": "Birla Radha Krishna Mandir South Goa district (Goa) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.38729, "lon": 73.87388, "image": "Birla Radha Krishna Mandir, BITS Pilani Vasco Goa.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Sanjana Sanjay Navelkar", "imagePage": "https://commons.wikimedia.org/wiki/File:Birla_Radha_Krishna_Mandir,_BITS_Pilani_Vasco_Goa.jpg", "source": "wikidata-auto", "sources": ["wikidata", "wikipedia"], "wikidata": "Q124344658", "discoveredAt": "2026-11-29"},
+    {"name": "Capela de Nossa Senhora da Saúde", "wiki": "Capela de Nossa Senhora da Saúde", "wikiUrl": "https://en.wikipedia.org/wiki/Capela_de_Nossa_Senhora_da_Sa%C3%BAde", "district": "North Goa", "category": "Monument", "desc": "Capela de Nossa Senhora da Saúde North Goa district (Goa) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.54912, "lon": 73.89188, "image": "Capela de Nossa Senhora da Saúde (Chorão Island).jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Francome", "imagePage": "https://commons.wikimedia.org/wiki/File:Capela_de_Nossa_Senhora_da_Sa%C3%BAde_(Chor%C3%A3o_Island).jpg", "source": "wikidata-auto", "sources": ["wikidata", "wikipedia"], "wikidata": "Q28179737", "discoveredAt": "2026-11-29"},
+    {"name": "Chapel of Sacra Familia", "wiki": "Chapel of Sacra Familia (Chorão Island)", "wikiUrl": "https://en.wikipedia.org/wiki/Chapel_of_Sacra_Familia_(Chor%C3%A3o_Island)", "district": "North Goa", "category": "Monument", "desc": "Chapel of Sacra Familia North Goa district (Goa) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.557, "lon": 73.885, "image": "Chapel of Sacra Familia Chorão Island.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Francome", "imagePage": "https://commons.wikimedia.org/wiki/File:Chapel_of_Sacra_Familia_Chor%C3%A3o_Island.jpg", "source": "wikidata-auto", "sources": ["geosearch", "wikidata", "wikipedia"], "wikidata": "Q30600531", "discoveredAt": "2026-11-29"},
+    {"name": "Chapel of St. Jerome", "wiki": "Chapel of St. Jerome (Chorão Island)", "wikiUrl": "https://en.wikipedia.org/wiki/Chapel_of_St._Jerome_(Chor%C3%A3o_Island)", "district": "North Goa", "category": "Monument", "desc": "Chapel of St. Jerome North Goa district (Goa) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.52745, "lon": 73.87789, "image": "St. Jerome Chapel, Chorão.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Francome", "imagePage": "https://commons.wikimedia.org/wiki/File:St._Jerome_Chapel,_Chor%C3%A3o.jpg", "source": "wikidata-auto", "sources": ["geosearch", "wikidata", "wikipedia"], "wikidata": "Q28179799", "discoveredAt": "2026-11-29"}
+  ]
+}

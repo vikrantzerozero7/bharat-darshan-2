@@ -1,0 +1,98 @@
+{
+  "state": "Jharkhand",
+  "slug": "jharkhand",
+  "places": [
+    {
+      "name": "Betla National Park",
+      "wiki": "Betla National Park",
+      "district": "Palamu",
+      "category": "Wildlife",
+      "desc": "Betla National Park, Palamu district (Jharkhand) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Parasnath",
+      "wiki": "Parasnath",
+      "district": "Giridih",
+      "category": "Temple",
+      "desc": "Parasnath, Giridih district (Jharkhand) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Hundru Falls",
+      "wiki": "Hundru Falls",
+      "district": "Ranchi",
+      "category": "Waterfall",
+      "desc": "Hundru Falls, Ranchi district (Jharkhand) ka ek known tourist spot hai. Yahan monsoon ke baad paani bhar jata hai aur natural pool banta hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Jul–Feb",
+      "highlights": [
+        "Waterfall",
+        "Monsoon",
+        "Natural Pool"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Jonha Falls",
+      "wiki": "Jonha Falls",
+      "district": "Ranchi",
+      "category": "Waterfall",
+      "desc": "Jonha Falls, Ranchi district (Jharkhand) ka ek known tourist spot hai. Yahan monsoon ke baad paani bhar jata hai aur natural pool banta hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Jul–Feb",
+      "highlights": [
+        "Waterfall",
+        "Monsoon",
+        "Natural Pool"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Dalma Wildlife Sanctuary",
+      "wiki": "Dalma Wildlife Sanctuary",
+      "district": "Seraikela Kharsawan",
+      "category": "Wildlife",
+      "desc": "Dalma Wildlife Sanctuary, Seraikela Kharsawan district (Jharkhand) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "McCluskieganj",
+      "wiki": "McCluskieganj",
+      "district": "Ranchi",
+      "category": "Hill Station",
+      "desc": "McCluskieganj, Ranchi district (Jharkhand) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {"name": "Sri Sri Kalika Maharani Temple", "wiki": "Sri Sri Kalika Maharani Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Sri_Kalika_Maharani_Temple", "district": "Bokaro", "category": "Temple", "desc": "Sri Sri Kalika Maharani Temple Bokaro district (Jharkhand) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 23.6559342, "lon": 86.1794213, "image": "Kalika Temple at Kalika Vihar at Chira Chas Bokaro.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Abhicomet", "imagePage": "https://commons.wikimedia.org/wiki/File:Kalika_Temple_at_Kalika_Vihar_at_Chira_Chas_Bokaro.JPG", "source": "wikidata-auto", "sources": ["geosearch", "wikipedia"], "wikidata": "Q7586284", "discoveredAt": "2026-11-25"},
+    {"name": "Charowa dam", "wiki": "Charowa dam", "wikiUrl": "https://en.wikipedia.org/wiki/Charowa_dam", "district": "Hazaribagh", "category": "Lake", "desc": "Charowa dam Hazaribagh district (Jharkhand) mein ek lake hai — shaam ki walk aur sunset ke liye acchi jagah. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 24.0286, "lon": 85.3154, "image": "Charwadam.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Villagelupung", "imagePage": "https://commons.wikimedia.org/wiki/File:Charwadam.jpg", "source": "wikidata-auto", "sources": ["geosearch", "wikipedia"], "wikidata": "Q31325277", "discoveredAt": "2026-11-25"},
+    {"name": "Amreshwar Dham", "wiki": "Amreshwar Dham", "wikiUrl": "https://en.wikipedia.org/wiki/Amreshwar_Dham", "district": "Khunti", "category": "Temple", "desc": "Amreshwar Dham Khunti district (Jharkhand) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 23.03083, "lon": 85.19944, "image": "Angrabari.png", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Globaldesi007", "imagePage": "https://commons.wikimedia.org/wiki/File:Angrabari.png", "source": "wikidata-auto", "sources": ["category", "geosearch", "wikipedia"], "wikidata": "Q96417651", "discoveredAt": "2026-11-29"},
+    {"name": "Bhatinda Falls", "wiki": "Bhatinda Falls", "wikiUrl": "https://en.wikipedia.org/wiki/Bhatinda_Falls", "district": "Dhanbad", "category": "Waterfall", "desc": "Bhatinda Falls Dhanbad district (Jharkhand) mein ek waterfall hai — monsoon ke baad paani bhar jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Jul–Feb", "highlights": [], "lat": 23.7108, "lon": 86.33173, "image": "Bhatinda Falls 1.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Bpagla", "imagePage": "https://commons.wikimedia.org/wiki/File:Bhatinda_Falls_1.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q115111128", "discoveredAt": "2026-11-29"},
+    {"name": "Chhinnamasta Temple, Rajrappa", "wiki": "Chhinnamasta Temple, Rajrappa", "wikiUrl": "https://en.wikipedia.org/wiki/Chhinnamasta_Temple,_Rajrappa", "district": "Ramgarh", "category": "Monument", "desc": "Chhinnamasta Temple, Rajrappa Ramgarh district (Jharkhand) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 23.63222, "lon": 85.69389, "image": "Maa Chhinnamasta Temple.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Kuarun", "imagePage": "https://commons.wikimedia.org/wiki/File:Maa_Chhinnamasta_Temple.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q15209592", "discoveredAt": "2026-11-29"},
+    {"name": "Dassam Falls", "wiki": "Dassam Falls", "wikiUrl": "https://en.wikipedia.org/wiki/Dassam_Falls", "district": "Khunti", "category": "Waterfall", "desc": "Dassam Falls Khunti district (Jharkhand) mein ek waterfall hai — monsoon ke baad paani bhar jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Jul–Feb", "highlights": [], "lat": 23.14336, "lon": 85.46644, "image": "Dassam fall, ranchi.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Subhojit.sil", "imagePage": "https://commons.wikimedia.org/wiki/File:Dassam_fall,_ranchi.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q37918", "discoveredAt": "2026-11-29"},
+    {"name": "Harihar Dham", "wiki": "Harihar Dham", "wikiUrl": "https://en.wikipedia.org/wiki/Harihar_Dham", "district": "Giridih", "category": "Temple", "desc": "Harihar Dham Giridih district (Jharkhand) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 24.07, "lon": 85.82111, "image": "Harihar Dham.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Vsvinaykumar2", "imagePage": "https://commons.wikimedia.org/wiki/File:Harihar_Dham.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q15223032", "discoveredAt": "2026-11-29"},
+    {"name": "Hazaribagh", "wiki": "Hazaribagh", "wikiUrl": "https://en.wikipedia.org/wiki/Hazaribagh", "district": "Hazaribagh", "category": "Hill Station", "desc": "Hazaribagh Hazaribagh district (Jharkhand) mein ek hill station hai — thanda mausam aur views ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Sep–Mar", "highlights": [], "lat": 23.98, "lon": 85.35, "image": "Hazaribagh Map.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "The original uploader was P.K.Niyogi at English Wikipedia .", "imagePage": "https://commons.wikimedia.org/wiki/File:Hazaribagh_Map.jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "wikipedia"], "wikidata": "Q1024667", "discoveredAt": "2026-11-29"}
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "state": "Karnataka",
+  "slug": "karnataka",
+  "places": [
+    {
+      "name": "Mysore Palace",
+      "wiki": "Mysore Palace",
+      "district": "Mysuru",
+      "category": "Palace",
+      "desc": "Mysore Palace, Mysuru district (Karnataka) ka ek known tourist spot hai. Yahan rajwadi architecture, courtyards aur decorative details yahan ki khaas baat hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Palace",
+        "Architecture",
+        "Heritage"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Hampi",
+      "wiki": "Hampi",
+      "district": "Vijayanagara",
+      "category": "Heritage Town",
+      "desc": "Hampi, Vijayanagara district (Karnataka) ka ek known tourist spot hai. Yahan purani galiyan, local food aur heritage buildings dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Heritage",
+        "Local Food",
+        "Old Town"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Bangalore Palace",
+      "wiki": "Bangalore Palace",
+      "district": "Bengaluru",
+      "category": "Palace",
+      "desc": "Bangalore Palace, Bengaluru district (Karnataka) ka ek known tourist spot hai. Yahan rajwadi architecture, courtyards aur decorative details yahan ki khaas baat hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Palace",
+        "Architecture",
+        "Heritage"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Madikeri",
+      "wiki": "Madikeri",
+      "district": "Kodagu",
+      "category": "Hill Station",
+      "desc": "Madikeri, Kodagu district (Karnataka) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Shivanasamudra Falls",
+      "wiki": "Shivanasamudra Falls",
+      "district": "Mandya",
+      "category": "Waterfall",
+      "desc": "Shivanasamudra Falls, Mandya district (Karnataka) ka ek known tourist spot hai. Yahan monsoon ke baad paani bhar jata hai aur natural pool banta hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Jul–Feb",
+      "highlights": [
+        "Waterfall",
+        "Monsoon",
+        "Natural Pool"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Bandipur National Park",
+      "wiki": "Bandipur National Park",
+      "district": "Chamarajanagar",
+      "category": "Wildlife",
+      "desc": "Bandipur National Park, Chamarajanagar district (Karnataka) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Gokarna",
+      "wiki": "Gokarna",
+      "district": "Uttara Kannada",
+      "category": "Temple",
+      "desc": "Gokarna, Uttara Kannada district (Karnataka) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Jog Falls",
+      "wiki": "Jog Falls",
+      "district": "Shivamogga",
+      "category": "Waterfall",
+      "desc": "Jog Falls, Shivamogga district (Karnataka) ka ek known tourist spot hai. Yahan monsoon ke baad paani bhar jata hai aur natural pool banta hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Jul–Feb",
+      "highlights": [
+        "Waterfall",
+        "Monsoon",
+        "Natural Pool"
+      ],
+      "source": "curated"
+    },
+    {"name": "Ek Minar Mosque, Raichur", "wiki": "Ek Minar Mosque, Raichur", "wikiUrl": "https://en.wikipedia.org/wiki/Ek_Minar_Mosque,_Raichur", "district": "Raichur", "category": "Monument", "desc": "Ek Minar Mosque, Raichur Raichur district (Karnataka) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 16.203295, "lon": 77.3526662, "image": "Ek Minar Mosque, Raichur.png", "imageLicense": "Public domain", "imageCredit": "Ghulam Yazdani", "imagePage": "https://commons.wikimedia.org/wiki/File:Ek_Minar_Mosque,_Raichur.png", "source": "wikidata-auto", "sources": ["geosearch", "wikipedia"], "wikidata": "Q123662973", "discoveredAt": "2026-11-25"},
+    {"name": "Siddhesvara Temple", "wiki": "Siddhesvara Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Siddhesvara_Temple", "district": "Haveri", "category": "Temple", "desc": "Siddhesvara Temple Haveri district (Karnataka) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 14.79055556, "lon": 75.41083333, "image": "Siddhesvara Temple Haveri.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Dineshkannambadi at English Wikipedia Later version(s) were uploaded by Redtigerxyz at en.wikipedia . ( Origin", "imagePage": "https://commons.wikimedia.org/wiki/File:Siddhesvara_Temple_Haveri.JPG", "source": "wikidata-auto", "sources": ["geosearch", "wikipedia"], "wikidata": "Q7508161", "discoveredAt": "2026-11-25"},
+    {"name": "Chitradurga Fort", "wiki": "Chitradurga Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Chitradurga_Fort", "district": "Chitradurga", "category": "Fort", "desc": "Chitradurga Fort Chitradurga district (Karnataka) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 14.2152, "lon": 76.3953, "image": "Ramparts of the Fort, Chitradurga.jpg", "imageLicense": "Public domain", "imageCredit": "Dixon, Henry", "imagePage": "https://commons.wikimedia.org/wiki/File:Ramparts_of_the_Fort,_Chitradurga.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q5102308", "discoveredAt": "2026-11-29"},
+    {"name": "Honnamana Kere", "wiki": "Honnamana Kere", "wikiUrl": "https://en.wikipedia.org/wiki/Honnamana_Kere", "district": "Coorg", "category": "Lake", "desc": "Honnamana Kere Coorg district (Karnataka) mein ek lake hai — shaam ki walk aur sunset ke liye acchi jagah. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 12.62099, "lon": 75.88017, "image": "Honnamana Kere.jpg", "imageLicense": "Public domain", "imageCredit": "Shreeharisp at English Wikipedia", "imagePage": "https://commons.wikimedia.org/wiki/File:Honnamana_Kere.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q3630928", "discoveredAt": "2026-11-29"},
+    {"name": "Kukke Subramanya Temple", "wiki": "Kukke Subramanya Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple", "district": "Dakshina Kannada", "category": "Temple", "desc": "Kukke Subramanya Temple Dakshina Kannada district (Karnataka) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 12.66, "lon": 75.61, "image": "Aadi Kukke Subramanya Temple (4).jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "BHARATHESHA ALASANDEMAJALU", "imagePage": "https://commons.wikimedia.org/wiki/File:Aadi_Kukke_Subramanya_Temple_(4).jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q3630887", "discoveredAt": "2026-11-29"},
+    {"name": "Raichur Fort", "wiki": "Raichur Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Raichur_Fort", "district": "Raichur", "category": "Fort", "desc": "Raichur Fort Raichur district (Karnataka) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 16.2, "lon": 77.37, "image": "Iron Cannon On Hill Top Raichur.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Tanzeelahad", "imagePage": "https://commons.wikimedia.org/wiki/File:Iron_Cannon_On_Hill_Top_Raichur.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q15271340", "discoveredAt": "2026-11-29"},
+    {"name": "Amrutesvara Temple", "wiki": "Amrutesvara Temple, Amruthapura", "wikiUrl": "https://en.wikipedia.org/wiki/Amrutesvara_Temple,_Amruthapura", "district": "Chikkamagaluru", "category": "Temple", "desc": "Amrutesvara Temple Chikkamagaluru district (Karnataka) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 13.74148, "lon": 75.85369, "image": "Amrutesvara temple at Amruthapura in Chikkamagaluru district.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Dineshkannambadi", "imagePage": "https://commons.wikimedia.org/wiki/File:Amrutesvara_temple_at_Amruthapura_in_Chikkamagaluru_district.JPG", "source": "wikidata-auto", "sources": ["hiwiki", "wikidata", "wikipedia"], "wikidata": "Q3690986", "discoveredAt": "2026-11-29"},
+    {"name": "Ananthasayana temple", "wiki": "Ananthasayana Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Ananthasayana_Temple", "district": "Vijayanagara", "category": "Temple", "desc": "Ananthasayana temple Vijayanagara district (Karnataka) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 15.27806, "lon": 76.40722, "image": "Ananthasayana temple (1524 AD) at Ananthasayanagudi.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Dineshkannambadi", "imagePage": "https://commons.wikimedia.org/wiki/File:Ananthasayana_temple_(1524_AD)_at_Ananthasayanagudi.JPG", "source": "wikidata-auto", "sources": ["geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q4751490", "discoveredAt": "2026-11-29"}
+  ]
+}

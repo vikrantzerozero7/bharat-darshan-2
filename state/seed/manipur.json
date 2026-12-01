@@ -1,0 +1,96 @@
+{
+  "state": "Manipur",
+  "slug": "manipur",
+  "places": [
+    {
+      "name": "Loktak Lake",
+      "wiki": "Loktak Lake",
+      "district": "Bishnupur",
+      "category": "Lake",
+      "desc": "Loktak Lake, Bishnupur district (Manipur) ka ek known tourist spot hai. Yahan shaam ki walk, views aur boating ke liye acchi jagah hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Lake",
+        "Sunset",
+        "Boating"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Keibul Lamjao National Park",
+      "wiki": "Keibul Lamjao National Park",
+      "district": "Bishnupur",
+      "category": "Wildlife",
+      "desc": "Keibul Lamjao National Park, Bishnupur district (Manipur) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Kangla Fort",
+      "wiki": "Kangla Fort",
+      "district": "Imphal West",
+      "category": "Fort",
+      "desc": "Kangla Fort, Imphal West district (Manipur) ka ek known tourist spot hai. Yahan purani deewarein, darwaze aur historical architecture dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Fort",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Shree Govindajee Temple",
+      "wiki": "Shree Govindajee Temple",
+      "district": "Imphal West",
+      "category": "Temple",
+      "desc": "Shree Govindajee Temple, Imphal West district (Manipur) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Tamenglong",
+      "wiki": "Tamenglong",
+      "district": "Tamenglong",
+      "category": "Hill Station",
+      "desc": "Tamenglong, Tamenglong district (Manipur) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Ukhrul",
+      "wiki": "Ukhrul",
+      "district": "Ukhrul",
+      "category": "Hill Station",
+      "desc": "Ukhrul, Ukhrul district (Manipur) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {"name": "Imphal Peace Museum", "wiki": "Imphal Peace Museum", "wikiUrl": "https://en.wikipedia.org/wiki/Imphal_Peace_Museum", "district": "Bishnupur district", "category": "Museum", "desc": "Imphal Peace Museum Bishnupur district district (Manipur) mein ek museum hai — yahan ki history aur collection dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 24.70538, "lon": 93.81755, "image": "IMPHAL PEACE MUSEUM.jpg", "imageLicense": "Public domain", "imageCredit": "Haoreima", "imagePage": "https://commons.wikimedia.org/wiki/File:IMPHAL_PEACE_MUSEUM.jpg", "source": "wikidata-auto", "sources": ["category", "wikidata", "wikipedia"], "wikidata": "Q110516565", "discoveredAt": "2026-11-29"},
+    {"name": "Lainingthou Sanamahi Kiyong", "wiki": "Lainingthou Sanamahi Kiyong", "wikiUrl": "https://en.wikipedia.org/wiki/Lainingthou_Sanamahi_Kiyong", "district": "Imphal East", "category": "Monument", "desc": "Lainingthou Sanamahi Kiyong Imphal East district (Manipur) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 24.80504, "lon": 94.03543, "image": "Lainingthou Sanamahi Laishang - Sanamahi Kiyong Temple - a shrine of Sanamahism in the hilltop of the Nongmaiching Ching in Kangleipak - Classical Meitei architecture 06.jpg", "imageLicense": "CC0", "imageCredit": "Haoreima", "imagePage": "https://commons.wikimedia.org/wiki/File:Lainingthou_Sanamahi_Laishang_-_Sanamahi_Kiyong_Temple_-_a_shrine_of_Sanamahism_in_the_hilltop_of_the_Nongmaiching_Ching_in_Kangleipak_-_Classical_Meitei_architecture_06.jpg", "source": "wikidata-auto", "sources": ["category", "wikidata", "wikipedia"], "wikidata": "Q70203257", "discoveredAt": "2026-11-29"},
+    {"name": "Menjor Multipurpose Research Centre and Unity Park", "wiki": "Menjor Multipurpose Research Centre and Unity Park", "wikiUrl": "https://en.wikipedia.org/wiki/Menjor_Multipurpose_Research_Centre_and_Unity_Park", "district": "Thoubal district", "category": "Monument", "desc": "Menjor Multipurpose Research Centre and Unity Park Thoubal district district (Manipur) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 24.61895, "lon": 94.01788, "image": "A statue of Puremba (Purenba) capturing a tiger in the MMRC & Unity Park (Menjor Multipurpose Research Centre and Unity Park), Khangabok, Thoubal district, Kangleipak (Manipur).jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Haoreima", "imagePage": "https://commons.wikimedia.org/wiki/File:A_statue_of_Puremba_(Purenba)_capturing_a_tiger_in_the_MMRC_%26_Unity_Park_(Menjor_Multipurpose_Research_Centre_and_Unity_Park),_Khangabok,_Thoubal_district,_Kangleipak_(Manipur).jpg", "source": "wikidata-auto", "sources": ["category", "wikidata", "wikipedia"], "wikidata": "Q118107423", "discoveredAt": "2026-11-29"},
+    {"name": "Thangjing Temple, Moirang", "wiki": "Thangjing Temple, Moirang", "wikiUrl": "https://en.wikipedia.org/wiki/Thangjing_Temple,_Moirang", "district": "Bishnupur district", "category": "Monument", "desc": "Thangjing Temple, Moirang Bishnupur district district (Manipur) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 24.4975, "lon": 93.7791, "image": "Illustration of the Thangjing Temple, Moirang.png", "imageLicense": "CC BY 4.0", "imageCredit": "Haoreima", "imagePage": "https://commons.wikimedia.org/wiki/File:Illustration_of_the_Thangjing_Temple,_Moirang.png", "source": "wikidata-auto", "sources": ["category", "geosearch", "wikidata", "wikipedia"], "wikidata": "Q85758458", "discoveredAt": "2026-11-29"},
+    {"name": "Bihu Loukon", "wiki": "Bihu Loukon", "wikiUrl": "https://en.wikipedia.org/wiki/Bihu_Loukon", "district": "Imphal West", "category": "Fort", "desc": "Bihu Loukon Imphal West district (Manipur) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 24.80521, "lon": 93.81951, "image": "Bihu Loukon - Starfort.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Google Earth", "imagePage": "https://commons.wikimedia.org/wiki/File:Bihu_Loukon_-_Starfort.jpg", "source": "wikidata-auto", "sources": ["wikidata", "wikipedia"], "wikidata": "Q16254715", "discoveredAt": "2026-11-29"},
+    {"name": "Jain Temple Kohima", "wiki": "Kohima Jain temple", "wikiUrl": "https://en.wikipedia.org/wiki/Kohima_Jain_temple", "district": "Senapati", "category": "Temple", "desc": "Jain Temple Kohima Senapati district (Manipur) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 25.4035, "lon": 94.0633, "image": "Kohima Jain Temple.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Ktsema", "imagePage": "https://commons.wikimedia.org/wiki/File:Kohima_Jain_Temple.jpg", "source": "wikidata-auto", "sources": ["wikidata", "wikipedia"], "wikidata": "Q107410293", "discoveredAt": "2026-11-29"}
+  ]
+}

@@ -1,0 +1,5 @@
+# Runtime me private repo se code yahan copy hota hai — public me commit nahi.
+_code/
+scripts/
+__pycache__/
+*.pyc

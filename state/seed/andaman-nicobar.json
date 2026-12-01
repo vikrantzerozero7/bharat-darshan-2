@@ -1,0 +1,82 @@
+{
+  "state": "Andaman and Nicobar Islands",
+  "slug": "andaman-nicobar",
+  "places": [
+    {
+      "name": "Cellular Jail",
+      "wiki": "Cellular Jail",
+      "district": "Port Blair",
+      "category": "Monument",
+      "desc": "Cellular Jail, Port Blair district (Andaman and Nicobar Islands) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Monument",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Ross Island",
+      "wiki": "Ross Island, Andaman Islands",
+      "district": "Port Blair",
+      "category": "Heritage Town",
+      "desc": "Ross Island, Port Blair district (Andaman and Nicobar Islands) ka ek known tourist spot hai. Yahan purani galiyan, local food aur heritage buildings dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Heritage",
+        "Local Food",
+        "Old Town"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Havelock Island",
+      "wiki": "Havelock Island",
+      "district": "Port Blair",
+      "category": "Nature",
+      "desc": "Havelock Island, Port Blair district (Andaman and Nicobar Islands) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Neil Island",
+      "wiki": "Neil Island",
+      "district": "Port Blair",
+      "category": "Nature",
+      "desc": "Neil Island, Port Blair district (Andaman and Nicobar Islands) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Mount Harriet National Park",
+      "wiki": "Mount Harriet National Park",
+      "district": "Port Blair",
+      "category": "Wildlife",
+      "desc": "Mount Harriet National Park, Port Blair district (Andaman and Nicobar Islands) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {"name": "Campbell Bay National Park", "wiki": "Campbell Bay National Park", "wikiUrl": "https://en.wikipedia.org/wiki/Campbell_Bay_National_Park", "district": "Nicobar", "category": "Wildlife", "desc": "Campbell Bay National Park Nicobar district (Andaman and Nicobar Islands) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 7.11278, "lon": 93.76194, "image": "Nicobar Treeshrew (Tupaia nicobarica nicobarica).jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Shreeram M V", "imagePage": "https://commons.wikimedia.org/wiki/File:Nicobar_Treeshrew_(Tupaia_nicobarica_nicobarica).jpg", "source": "wikidata-auto", "sources": ["hiwiki", "wikidata", "wikipedia"], "wikidata": "Q2979693", "discoveredAt": "2026-11-29"},
+    {"name": "Galathea National Park", "wiki": "Galathea National Park", "wikiUrl": "https://en.wikipedia.org/wiki/Galathea_National_Park", "district": "Nicobar", "category": "Wildlife", "desc": "Galathea National Park Nicobar district (Andaman and Nicobar Islands) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 6.923, "lon": 93.833, "image": "Caloenas nicobarica - Kragentaube2.jpg", "imageLicense": "Public domain", "imageCredit": "", "imagePage": "https://commons.wikimedia.org/wiki/File:Caloenas_nicobarica_-_Kragentaube2.jpg", "source": "wikidata-auto", "sources": ["hiwiki", "wikidata", "wikipedia"], "wikidata": "Q2979723", "discoveredAt": "2026-11-29"},
+    {"name": "Mahatma Gandhi Marine National Park", "wiki": "Mahatma Gandhi Marine National Park", "wikiUrl": "https://en.wikipedia.org/wiki/Mahatma_Gandhi_Marine_National_Park", "district": "South Andaman", "category": "Wildlife", "desc": "Mahatma Gandhi Marine National Park South Andaman district (Andaman and Nicobar Islands) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 11.57056, "lon": 92.65694, "image": "Jolly Boys Island 2010.jpg", "imageLicense": "CC BY 2.0", "imageCredit": "Sankara Subramanian from Bangalore, India", "imagePage": "https://commons.wikimedia.org/wiki/File:Jolly_Boys_Island_2010.jpg", "source": "wikidata-auto", "sources": ["hiwiki", "wikidata", "wikipedia"], "wikidata": "Q3364527", "discoveredAt": "2026-11-29"},
+    {"name": "North Button Island National Park", "wiki": "North Button Island National Park", "wikiUrl": "https://en.wikipedia.org/wiki/North_Button_Island_National_Park", "district": "South Andaman", "category": "Wildlife", "desc": "North Button Island National Park South Andaman district (Andaman and Nicobar Islands) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 12.31722, "lon": 93.06806, "image": "Button Islands-North Button.png", "imageLicense": "Public domain", "imageCredit": "Lubicz at Polish Wikipedia", "imagePage": "https://commons.wikimedia.org/wiki/File:Button_Islands-North_Button.png", "source": "wikidata-auto", "sources": ["hiwiki", "wikidata", "wikipedia"], "wikidata": "Q3364468", "discoveredAt": "2026-11-29"},
+    {"name": "Rani Jhansi Marine National Park", "wiki": "Rani Jhansi Marine National Park", "wikiUrl": "https://en.wikipedia.org/wiki/Rani_Jhansi_Marine_National_Park", "district": "South Andaman", "category": "Wildlife", "desc": "Rani Jhansi Marine National Park South Andaman district (Andaman and Nicobar Islands) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 11.78333, "lon": 92.66667, "image": "Ritchies Archipelago locale.png", "imageLicense": "CC BY-SA 3.0", "imageCredit": "", "imagePage": "https://commons.wikimedia.org/wiki/File:Ritchies_Archipelago_locale.png", "source": "wikidata-auto", "sources": ["geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q1544313", "discoveredAt": "2026-11-29"},
+    {"name": "Saddle Peak National Park", "wiki": "Saddle Peak National Park", "wikiUrl": "https://en.wikipedia.org/wiki/Saddle_Peak_National_Park", "district": "North and Middle Andaman", "category": "Wildlife", "desc": "Saddle Peak National Park North and Middle Andaman district (Andaman and Nicobar Islands) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 13.15861, "lon": 93.00556, "image": "Nth Andaman locale.png", "imageLicense": "CC BY-SA 3.0", "imageCredit": "", "imagePage": "https://commons.wikimedia.org/wiki/File:Nth_Andaman_locale.png", "source": "wikidata-auto", "sources": ["hiwiki", "wikidata", "wikipedia"], "wikidata": "Q775202", "discoveredAt": "2026-11-29"}
+  ]
+}

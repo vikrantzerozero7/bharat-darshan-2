@@ -1,0 +1,156 @@
+{
+ "state": "Haryana",
+ "slug": "haryana",
+ "places": [
+  {
+   "name": "Kurukshetra",
+   "wiki": "Kurukshetra",
+   "district": "Kurukshetra",
+   "category": "Temple",
+   "desc": "Kurukshetra, Kurukshetra district (Haryana) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Oct–Mar",
+   "highlights": [
+    "Temple",
+    "Darshan",
+    "Architecture"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Sultanpur National Park",
+   "wiki": "Sultanpur National Park",
+   "district": "Gurugram",
+   "category": "Wildlife",
+   "desc": "Sultanpur National Park, Gurugram district (Haryana) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Nov–Apr",
+   "highlights": [
+    "Safari",
+    "Birdwatching",
+    "Nature"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Pinjore Gardens",
+   "wiki": "Pinjore Gardens",
+   "district": "Panchkula",
+   "category": "Garden",
+   "desc": "Pinjore Gardens, Panchkula district (Haryana) ka ek known tourist spot hai. Yahan greenery, layout aur shaam ki walk ke liye acchi jagah hai. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Oct–Mar",
+   "highlights": [
+    "Garden",
+    "Walk",
+    "Greenery"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Morni Hills",
+   "wiki": "Morni Hills",
+   "district": "Panchkula",
+   "category": "Hill Station",
+   "desc": "Morni Hills, Panchkula district (Haryana) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Nov–Apr",
+   "highlights": [
+    "Hills",
+    "Views",
+    "Cool Climate"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Surajkund",
+   "wiki": "Surajkund",
+   "district": "Faridabad",
+   "category": "Heritage Town",
+   "desc": "Surajkund, Faridabad district (Haryana) ka ek known tourist spot hai. Yahan purani galiyan, local food aur heritage buildings dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Oct–Mar",
+   "highlights": [
+    "Heritage",
+    "Local Food",
+    "Old Town"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Kalesar National Park",
+   "wiki": "Kalesar National Park",
+   "district": "Yamunanagar",
+   "category": "Wildlife",
+   "desc": "Kalesar National Park, Yamunanagar district (Haryana) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Nov–Apr",
+   "highlights": [
+    "Safari",
+    "Birdwatching",
+    "Nature"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Bhindawas Wildlife Sanctuary",
+   "wiki": "Bhindawas Wildlife Sanctuary",
+   "district": "Jhajjar",
+   "category": "Wildlife",
+   "desc": "Bhindawas Wildlife Sanctuary, Jhajjar district (Haryana) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Nov–Apr",
+   "highlights": [
+    "Safari",
+    "Birdwatching",
+    "Nature"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Firoz Shah palace complex",
+   "wiki": "Firoz Shah palace complex",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Firoz_Shah_palace_complex",
+   "district": "Hisar",
+   "category": "Palace",
+   "desc": "Firoz Shah palace complex Hisar district (Haryana) mein ek purana palace hai — rajwadi architecture aur courtyards yahan ki khaas baat hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.",
+   "best": "Oct–Mar",
+   "highlights": [],
+   "lat": 29.166306,
+   "lon": 75.720587,
+   "image": "WV banner Hisar division Firoz fort.jpg",
+   "imageLicense": "CC0",
+   "imageCredit": "Vishal14k",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:WV_banner_Hisar_division_Firoz_fort.jpg",
+   "source": "wikidata-auto",
+   "sources": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "wikidata": "Q5452165",
+   "discoveredAt": "2026-11-21"
+  },
+  {
+   "name": "Kabuli Bagh Mosque",
+   "wiki": "Kabuli Bagh Mosque",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kabuli_Bagh_Mosque",
+   "district": "Panipat",
+   "category": "Monument",
+   "desc": "Kabuli Bagh Mosque Panipat district (Haryana) mein ek garden hai — yahan ki greenery aur layout dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.",
+   "best": "Oct–Mar",
+   "highlights": [],
+   "lat": 29.395804,
+   "lon": 76.989137,
+   "image": "Kabuli Bagh Mosque.JPG",
+   "imageLicense": "CC BY-SA 3.0",
+   "imageCredit": "Ramesh lalwani",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Kabuli_Bagh_Mosque.JPG",
+   "source": "wikidata-auto",
+   "sources": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "wikidata": "Q24938481",
+   "discoveredAt": "2026-11-21"
+  },
+    {"name": "Badkhal Lake", "wiki": "Badkhal Lake", "wikiUrl": "https://en.wikipedia.org/wiki/Badkhal_Lake", "district": "Faridabad", "category": "Lake", "desc": "Badkhal Lake Faridabad district (Haryana) mein ek lake hai — shaam ki walk aur sunset ke liye acchi jagah. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 28.415, "lon": 77.276, "image": "Dried Badkhal lake.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Aradhya ( talk )", "imagePage": "https://commons.wikimedia.org/wiki/File:Dried_Badkhal_lake.jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q3634889", "discoveredAt": "2026-11-29"},
+    {"name": "Brahma Sarovar", "wiki": "Brahma Sarovar", "wikiUrl": "https://en.wikipedia.org/wiki/Brahma_Sarovar", "district": "Kurukshetra", "category": "Lake", "desc": "Brahma Sarovar Kurukshetra district (Haryana) mein ek lake hai — shaam ki walk aur sunset ke liye acchi jagah. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 29.96, "lon": 76.83, "image": "Arjun Chowk near Brahma Sarovar - Kurukshetra.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Giridharmamidi", "imagePage": "https://commons.wikimedia.org/wiki/File:Arjun_Chowk_near_Brahma_Sarovar_-_Kurukshetra.jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q4955505", "discoveredAt": "2026-11-29"},
+    {"name": "Cantonment Church Tower", "wiki": "Cantonment Church Tower", "wikiUrl": "https://en.wikipedia.org/wiki/Cantonment_Church_Tower", "district": "Karnal", "category": "Monument", "desc": "Cantonment Church Tower Karnal district (Haryana) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 29.7062, "lon": 76.9873, "image": "Cantonment Church Tower, Karnal.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Parneet Singh", "imagePage": "https://commons.wikimedia.org/wiki/File:Cantonment_Church_Tower,_Karnal.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q18110850", "discoveredAt": "2026-11-29"},
+    {"name": "Jyotisar", "wiki": "Jyotisar", "wikiUrl": "https://en.wikipedia.org/wiki/Jyotisar", "district": "Kurukshetra", "category": "Temple", "desc": "Jyotisar Kurukshetra district (Haryana) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 29.96139, "lon": 76.77111, "image": "Jyotisar-Kurukshetra.JPG", "imageLicense": "Public domain", "imageCredit": "Vjdchauhan", "imagePage": "https://commons.wikimedia.org/wiki/File:Jyotisar-Kurukshetra.JPG", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q6319472", "discoveredAt": "2026-11-29"},
+    {"name": "Karna Lake", "wiki": "Karna Lake", "wikiUrl": "https://en.wikipedia.org/wiki/Karna_Lake", "district": "Karnal", "category": "Lake", "desc": "Karna Lake Karnal district (Haryana) mein ek lake hai — shaam ki walk aur sunset ke liye acchi jagah. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 29.74387, "lon": 76.97623, "image": "Karna lake 07 - road near the lake.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Aniket", "imagePage": "https://commons.wikimedia.org/wiki/File:Karna_lake_07_-_road_near_the_lake.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q6372791", "discoveredAt": "2026-11-29"},
+    {"name": "Nahar Singh Mahal", "wiki": "Nahar Singh Mahal", "wikiUrl": "https://en.wikipedia.org/wiki/Nahar_Singh_Mahal", "district": "Faridabad", "category": "Monument", "desc": "Nahar Singh Mahal Faridabad district (Haryana) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 28.34104, "lon": 77.31919, "image": "Raja Nahar Singh.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Aditya sehrawat", "imagePage": "https://commons.wikimedia.org/wiki/File:Raja_Nahar_Singh.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q6959198", "discoveredAt": "2026-11-29"}
+ ]
+}

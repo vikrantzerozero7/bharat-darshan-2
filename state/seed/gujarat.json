@@ -1,0 +1,147 @@
+{
+ "state": "Gujarat",
+ "slug": "gujarat",
+ "places": [
+  {
+   "name": "Somnath Temple",
+   "wiki": "Somnath Temple",
+   "district": "Gir Somnath",
+   "category": "Temple",
+   "desc": "Somnath Temple, Gir Somnath district (Gujarat) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Oct–Mar",
+   "highlights": [
+    "Temple",
+    "Darshan",
+    "Architecture"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Dwarkadhish Temple",
+   "wiki": "Dwarkadhish Temple",
+   "district": "Devbhoomi Dwarka",
+   "category": "Temple",
+   "desc": "Dwarkadhish Temple, Devbhoomi Dwarka district (Gujarat) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Oct–Mar",
+   "highlights": [
+    "Temple",
+    "Darshan",
+    "Architecture"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Great Rann of Kutch",
+   "wiki": "Great Rann of Kutch",
+   "district": "Kachchh",
+   "category": "Desert",
+   "desc": "Great Rann of Kutch, Kachchh district (Gujarat) ka ek known tourist spot hai. Yahan sand dunes, sunset aur local culture ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Oct–Mar",
+   "highlights": [
+    "Desert",
+    "Dunes",
+    "Sunset"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Gir National Park",
+   "wiki": "Gir National Park",
+   "district": "Junagadh",
+   "category": "Wildlife",
+   "desc": "Gir National Park, Junagadh district (Gujarat) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Nov–Apr",
+   "highlights": [
+    "Safari",
+    "Birdwatching",
+    "Nature"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Sabarmati Ashram",
+   "wiki": "Sabarmati Ashram",
+   "district": "Ahmedabad",
+   "category": "Monument",
+   "desc": "Sabarmati Ashram, Ahmedabad district (Gujarat) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Oct–Mar",
+   "highlights": [
+    "Monument",
+    "History",
+    "Architecture"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Bhadra Fort",
+   "wiki": "Bhadra Fort",
+   "district": "Ahmedabad",
+   "category": "Fort",
+   "desc": "Bhadra Fort, Ahmedabad district (Gujarat) ka ek known tourist spot hai. Yahan purani deewarein, darwaze aur historical architecture dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Oct–Mar",
+   "highlights": [
+    "Fort",
+    "History",
+    "Architecture"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Nalsarovar Bird Sanctuary",
+   "wiki": "Nalsarovar Bird Sanctuary",
+   "district": "Ahmedabad",
+   "category": "Wildlife",
+   "desc": "Nalsarovar Bird Sanctuary, Ahmedabad district (Gujarat) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Nov–Apr",
+   "highlights": [
+    "Safari",
+    "Birdwatching",
+    "Nature"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Modhera Sun Temple",
+   "wiki": "Modhera Sun Temple",
+   "district": "Mehsana",
+   "category": "Temple",
+   "desc": "Modhera Sun Temple, Mehsana district (Gujarat) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+   "best": "Oct–Mar",
+   "highlights": [
+    "Temple",
+    "Darshan",
+    "Architecture"
+   ],
+   "source": "curated"
+  },
+  {
+   "name": "Swaminarayan Akshardham",
+   "wiki": "Swaminarayan Akshardham (Gandhinagar)",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Gandhinagar)",
+   "district": "Gandhinagar",
+   "category": "Temple",
+   "desc": "Swaminarayan Akshardham Gandhinagar district (Gujarat) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.",
+   "best": "Oct–Mar",
+   "highlights": [],
+   "lat": 23.22916667,
+   "lon": 72.67416667,
+   "image": "Akshardham Gandhinagar Gujarat.jpg",
+   "imageLicense": "CC BY-SA 3.0",
+   "imageCredit": "Harsh4101991",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Akshardham_Gandhinagar_Gujarat.jpg",
+   "source": "wikidata-auto",
+   "sources": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "wikidata": "Q1852046",
+   "discoveredAt": "2026-11-21"
+  },
+    {"name": "Balaram Ambaji Wildlife Sanctuary", "wiki": "Balaram Ambaji Wildlife Sanctuary", "wikiUrl": "https://en.wikipedia.org/wiki/Balaram_Ambaji_Wildlife_Sanctuary", "district": "Banaskantha", "category": "Wildlife", "desc": "Balaram Ambaji Wildlife Sanctuary Banaskantha district (Gujarat) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 24.3561, "lon": 72.6427, "image": "AViewOfPeaksOnTheWayToAmbaji.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "વિહંગ", "imagePage": "https://commons.wikimedia.org/wiki/File:AViewOfPeaksOnTheWayToAmbaji.JPG", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q19833696", "discoveredAt": "2026-11-29"},
+    {"name": "Blackbuck National Park, Velavadar", "wiki": "Blackbuck National Park, Velavadar", "wikiUrl": "https://en.wikipedia.org/wiki/Blackbuck_National_Park,_Velavadar", "district": "Bhavnagar", "category": "Wildlife", "desc": "Blackbuck National Park, Velavadar Bhavnagar district (Gujarat) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 22.03333, "lon": 72.05, "image": "Blackbuck in Velavadar National Park Gujarat India.jpg", "imageLicense": "CC BY-SA 2.0", "imageCredit": "Rohit Varma", "imagePage": "https://commons.wikimedia.org/wiki/File:Blackbuck_in_Velavadar_National_Park_Gujarat_India.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q880724", "discoveredAt": "2026-11-29"},
+    {"name": "Gop Temple", "wiki": "Gop Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Gop_Temple", "district": "Jamnagar", "category": "Temple", "desc": "Gop Temple Jamnagar district (Gujarat) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 22.02861, "lon": 69.92889, "image": "Gop Gupta-Tempel 1999.JPG", "imageLicense": "Public domain", "imageCredit": "Arnold Betten", "imagePage": "https://commons.wikimedia.org/wiki/File:Gop_Gupta-Tempel_1999.JPG", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q26708817", "discoveredAt": "2026-11-29"},
+    {"name": "Hanuman temple, Salangpur", "wiki": "Hanuman temple, Salangpur", "wikiUrl": "https://en.wikipedia.org/wiki/Hanuman_temple,_Salangpur", "district": "Botad", "category": "Temple", "desc": "Hanuman temple, Salangpur Botad district (Gujarat) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 22.15639, "lon": 71.77194, "image": "Entrance of Kashtabhanjan Dev Hanuman Temple, Salangpur.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Rahilarious", "imagePage": "https://commons.wikimedia.org/wiki/File:Entrance_of_Kashtabhanjan_Dev_Hanuman_Temple,_Salangpur.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q2776618", "discoveredAt": "2026-11-29"},
+    {"name": "Jambughoda Wildlife Sanctuary", "wiki": "Jambughoda Wildlife Sanctuary", "wikiUrl": "https://en.wikipedia.org/wiki/Jambughoda_Wildlife_Sanctuary", "district": "Panchmahal", "category": "Wildlife", "desc": "Jambughoda Wildlife Sanctuary Panchmahal district (Gujarat) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 22.3667, "lon": 73.7167, "image": "Jambughoda Wildlife Sanctuary,Gujarat.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Sagar Parmar", "imagePage": "https://commons.wikimedia.org/wiki/File:Jambughoda_Wildlife_Sanctuary,Gujarat.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q2757724", "discoveredAt": "2026-11-29"},
+    {"name": "Mahudi Jain Temple", "wiki": "Mahudi Jain Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Mahudi_Jain_Temple", "district": "Gandhinagar", "category": "Monument", "desc": "Mahudi Jain Temple Gandhinagar district (Gujarat) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 23.49333, "lon": 72.78333, "image": "Mahudi Jain Temple.jpg", "imageLicense": "CC BY 2.0", "imageCredit": "Emmanuel DYAN", "imagePage": "https://commons.wikimedia.org/wiki/File:Mahudi_Jain_Temple.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q30589540", "discoveredAt": "2026-11-29"}
+ ]
+}

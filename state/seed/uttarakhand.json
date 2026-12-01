@@ -1,0 +1,124 @@
+{
+  "state": "Uttarakhand",
+  "slug": "uttarakhand",
+  "places": [
+    {
+      "name": "Valley of Flowers",
+      "wiki": "Valley of Flowers National Park",
+      "district": "Chamoli",
+      "category": "Nature",
+      "desc": "Valley of Flowers, Chamoli district (Uttarakhand) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Nainital",
+      "wiki": "Nainital",
+      "district": "Nainital",
+      "category": "Lake",
+      "desc": "Nainital, Nainital district (Uttarakhand) ka ek known tourist spot hai. Yahan shaam ki walk, views aur boating ke liye acchi jagah hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Lake",
+        "Sunset",
+        "Boating"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Jim Corbett National Park",
+      "wiki": "Jim Corbett National Park",
+      "district": "Nainital",
+      "category": "Wildlife",
+      "desc": "Jim Corbett National Park, Nainital district (Uttarakhand) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Rishikesh",
+      "wiki": "Rishikesh",
+      "district": "Dehradun",
+      "category": "Temple",
+      "desc": "Rishikesh, Dehradun district (Uttarakhand) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Haridwar",
+      "wiki": "Haridwar",
+      "district": "Haridwar",
+      "category": "Temple",
+      "desc": "Haridwar, Haridwar district (Uttarakhand) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Mussoorie",
+      "wiki": "Mussoorie",
+      "district": "Dehradun",
+      "category": "Hill Station",
+      "desc": "Mussoorie, Dehradun district (Uttarakhand) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Kedarnath Temple",
+      "wiki": "Kedarnath Temple",
+      "district": "Rudraprayag",
+      "category": "Temple",
+      "desc": "Kedarnath Temple, Rudraprayag district (Uttarakhand) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Badrinath Temple",
+      "wiki": "Badrinath Temple",
+      "district": "Chamoli",
+      "category": "Temple",
+      "desc": "Badrinath Temple, Chamoli district (Uttarakhand) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {"name": "Bhimtal Lake", "wiki": "Bhimtal Lake", "wikiUrl": "https://en.wikipedia.org/wiki/Bhimtal_Lake", "district": "Nainital", "category": "Monument", "desc": "Bhimtal Lake Nainital district (Uttarakhand) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 29.34306, "lon": 79.55917, "image": "Temple on the Bhimtal Lake, Bhimtal, 1864.jpg", "imageLicense": "Public domain", "imageCredit": "Samuel Bourne", "imagePage": "https://commons.wikimedia.org/wiki/File:Temple_on_the_Bhimtal_Lake,_Bhimtal,_1864.jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q4901799", "discoveredAt": "2026-11-29"},
+    {"name": "Binsar Wildlife Sanctuary", "wiki": "Binsar Wildlife Sanctuary", "wikiUrl": "https://en.wikipedia.org/wiki/Binsar_Wildlife_Sanctuary", "district": "Bageshwar", "category": "Wildlife", "desc": "Binsar Wildlife Sanctuary Bageshwar district (Uttarakhand) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 29.70639, "lon": 79.75611, "image": "Binsar Oak Forests.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "SudiptoDutta", "imagePage": "https://commons.wikimedia.org/wiki/File:Binsar_Oak_Forests.JPG", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q3635045", "discoveredAt": "2026-11-29"},
+    {"name": "Chandi Devi Temple, Haridwar", "wiki": "Chandi Devi Temple, Haridwar", "wikiUrl": "https://en.wikipedia.org/wiki/Chandi_Devi_Temple,_Haridwar", "district": "Haridwar", "category": "Temple", "desc": "Chandi Devi Temple, Haridwar Haridwar district (Uttarakhand) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 29.93417, "lon": 78.17944, "image": "Ropeway to Chandi Devi Temple, Haridwar.jpg", "imageLicense": "CC BY 2.0", "imageCredit": "Mahatma4711", "imagePage": "https://commons.wikimedia.org/wiki/File:Ropeway_to_Chandi_Devi_Temple,_Haridwar.jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q5071047", "discoveredAt": "2026-11-29"},
+    {"name": "Dhari Devi", "wiki": "Dhari Devi", "wikiUrl": "https://en.wikipedia.org/wiki/Dhari_Devi", "district": "Pauri Garhwal", "category": "Temple", "desc": "Dhari Devi Pauri Garhwal district (Uttarakhand) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 30.25808, "lon": 78.87738, "image": "Dhari Devi.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Aloak1", "imagePage": "https://commons.wikimedia.org/wiki/File:Dhari_Devi.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q5269186", "discoveredAt": "2026-11-29"},
+    {"name": "Dodital", "wiki": "Dodital", "wikiUrl": "https://en.wikipedia.org/wiki/Dodital", "district": "Uttarkashi", "category": "Lake", "desc": "Dodital Uttarkashi district (Uttarakhand) mein ek lake hai — shaam ki walk aur sunset ke liye acchi jagah. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 30.8978, "lon": 78.5253, "image": "Dodital by Nikhil.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Nikhilchandra81", "imagePage": "https://commons.wikimedia.org/wiki/File:Dodital_by_Nikhil.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q5287947", "discoveredAt": "2026-11-29"},
+    {"name": "Garjiya Devi", "wiki": "Garjiya Devi", "wikiUrl": "https://en.wikipedia.org/wiki/Garjiya_Devi", "district": "Nainital", "category": "Temple", "desc": "Garjiya Devi Nainital district (Uttarakhand) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 29.4941, "lon": 79.14123, "image": "Garjiya Devi Temple.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Aviral.rastogi007", "imagePage": "https://commons.wikimedia.org/wiki/File:Garjiya_Devi_Temple.JPG", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q2721642", "discoveredAt": "2026-11-29"}
+  ]
+}

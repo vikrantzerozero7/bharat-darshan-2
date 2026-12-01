@@ -1,0 +1,124 @@
+{
+  "state": "Odisha",
+  "slug": "odisha",
+  "places": [
+    {
+      "name": "Konark Sun Temple",
+      "wiki": "Konark Sun Temple",
+      "district": "Puri",
+      "category": "Temple",
+      "desc": "Konark Sun Temple, Puri district (Odisha) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Jagannath Temple, Puri",
+      "wiki": "Jagannath Temple, Puri",
+      "district": "Puri",
+      "category": "Temple",
+      "desc": "Jagannath Temple, Puri, Puri district (Odisha) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Lingaraja Temple",
+      "wiki": "Lingaraja Temple",
+      "district": "Khordha",
+      "category": "Temple",
+      "desc": "Lingaraja Temple, Khordha district (Odisha) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Chilika Lake",
+      "wiki": "Chilika Lake",
+      "district": "Puri",
+      "category": "Lake",
+      "desc": "Chilika Lake, Puri district (Odisha) ka ek known tourist spot hai. Yahan shaam ki walk, views aur boating ke liye acchi jagah hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Lake",
+        "Sunset",
+        "Boating"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Simlipal National Park",
+      "wiki": "Simlipal National Park",
+      "district": "Mayurbhanj",
+      "category": "Wildlife",
+      "desc": "Simlipal National Park, Mayurbhanj district (Odisha) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Bhitarkanika National Park",
+      "wiki": "Bhitarkanika National Park",
+      "district": "Kendrapara",
+      "category": "Wildlife",
+      "desc": "Bhitarkanika National Park, Kendrapara district (Odisha) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Bhubaneswar",
+      "wiki": "Bhubaneswar",
+      "district": "Khordha",
+      "category": "Heritage Town",
+      "desc": "Bhubaneswar, Khordha district (Odisha) ka ek known tourist spot hai. Yahan purani galiyan, local food aur heritage buildings dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Heritage",
+        "Local Food",
+        "Old Town"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Udayagiri and Khandagiri Caves",
+      "wiki": "Udayagiri and Khandagiri Caves",
+      "district": "Khordha",
+      "category": "Cave",
+      "desc": "Udayagiri and Khandagiri Caves, Khordha district (Odisha) ka ek known tourist spot hai. Yahan rock-cut structure, carvings aur andar ki cooling exploring ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Caves",
+        "Carvings",
+        "Guided Tour"
+      ],
+      "source": "curated"
+    },
+    {"name": "Anshupa Lake", "wiki": "Anshupa Lake", "wikiUrl": "https://en.wikipedia.org/wiki/Anshupa_Lake", "district": "Cuttack", "category": "Lake", "desc": "Anshupa Lake Cuttack district (Odisha) mein ek lake hai — shaam ki walk aur sunset ke liye acchi jagah. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 20.4591, "lon": 85.6037, "image": "Anshupa Lake, Cuttack.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Rkrajat", "imagePage": "https://commons.wikimedia.org/wiki/File:Anshupa_Lake,_Cuttack.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q4770683", "discoveredAt": "2026-11-29"},
+    {"name": "Barehipani Falls", "wiki": "Barehipani Falls", "wikiUrl": "https://en.wikipedia.org/wiki/Barehipani_Falls", "district": "Mayurbhanj", "category": "Waterfall", "desc": "Barehipani Falls Mayurbhanj district (Odisha) mein ek waterfall hai — monsoon ke baad paani bhar jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Jul–Feb", "highlights": [], "lat": 21.93358, "lon": 86.38034, "image": "Barehipani Falls.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Samarth Joel Ram", "imagePage": "https://commons.wikimedia.org/wiki/File:Barehipani_Falls.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q38797", "discoveredAt": "2026-11-29"},
+    {"name": "Chausath Yogini Temple, Hirapur", "wiki": "Chausath Yogini Temple, Hirapur", "wikiUrl": "https://en.wikipedia.org/wiki/Chausath_Yogini_Temple,_Hirapur", "district": "Khordha", "category": "Temple", "desc": "Chausath Yogini Temple, Hirapur Khordha district (Odisha) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 20.22651, "lon": 85.87559, "image": "Chausath Yogini temple (Hirapur).jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Krishnan Iyer", "imagePage": "https://commons.wikimedia.org/wiki/File:Chausath_Yogini_temple_(Hirapur).jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q11058991", "discoveredAt": "2026-11-29"},
+    {"name": "Debrigarh Wildlife Sanctuary", "wiki": "Debrigarh Wildlife Sanctuary", "wikiUrl": "https://en.wikipedia.org/wiki/Debrigarh_Wildlife_Sanctuary", "district": "Bargarh", "category": "Wildlife", "desc": "Debrigarh Wildlife Sanctuary Bargarh district (Odisha) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 21.5571, "lon": 83.64611, "image": "Debrigarh Wildlife sanctuary (38509512300).jpg", "imageLicense": "CC BY-SA 2.0", "imageCredit": "Amudha HariHaran", "imagePage": "https://commons.wikimedia.org/wiki/File:Debrigarh_Wildlife_sanctuary_(38509512300).jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q18111621", "discoveredAt": "2026-11-29"},
+    {"name": "Gandahati Waterfall", "wiki": "Gandahati Waterfall", "wikiUrl": "https://en.wikipedia.org/wiki/Gandahati_Waterfall", "district": "Gajapati", "category": "Waterfall", "desc": "Gandahati Waterfall Gajapati district (Odisha) mein ek waterfall hai — monsoon ke baad paani bhar jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Jul–Feb", "highlights": [], "lat": 18.88925, "lon": 84.27014, "image": "Gandahati Waterfall.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Subhamsahoo2008", "imagePage": "https://commons.wikimedia.org/wiki/File:Gandahati_Waterfall.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q12423476", "discoveredAt": "2026-11-29"},
+    {"name": "Joranda Falls", "wiki": "Joranda Falls", "wikiUrl": "https://en.wikipedia.org/wiki/Joranda_Falls", "district": "Mayurbhanj", "category": "Waterfall", "desc": "Joranda Falls Mayurbhanj district (Odisha) mein ek waterfall hai — monsoon ke baad paani bhar jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Jul–Feb", "highlights": [], "lat": 21.93722, "lon": 86.40417, "image": "Joranda waterfall, Simlipal Biosphere Reserve.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Nihar.race", "imagePage": "https://commons.wikimedia.org/wiki/File:Joranda_waterfall,_Simlipal_Biosphere_Reserve.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q6276257", "discoveredAt": "2026-11-29"}
+  ]
+}

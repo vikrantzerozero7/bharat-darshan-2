@@ -1,0 +1,124 @@
+{
+  "state": "Uttar Pradesh",
+  "slug": "uttar-pradesh",
+  "places": [
+    {
+      "name": "Taj Mahal",
+      "wiki": "Taj Mahal",
+      "district": "Agra",
+      "category": "Monument",
+      "desc": "Taj Mahal, Agra district (Uttar Pradesh) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Monument",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Agra Fort",
+      "wiki": "Agra Fort",
+      "district": "Agra",
+      "category": "Fort",
+      "desc": "Agra Fort, Agra district (Uttar Pradesh) ka ek known tourist spot hai. Yahan purani deewarein, darwaze aur historical architecture dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Fort",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Varanasi",
+      "wiki": "Varanasi",
+      "district": "Varanasi",
+      "category": "Heritage Town",
+      "desc": "Varanasi, Varanasi district (Uttar Pradesh) ka ek known tourist spot hai. Yahan purani galiyan, local food aur heritage buildings dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Heritage",
+        "Local Food",
+        "Old Town"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Kashi Vishwanath Temple",
+      "wiki": "Kashi Vishwanath Temple",
+      "district": "Varanasi",
+      "category": "Temple",
+      "desc": "Kashi Vishwanath Temple, Varanasi district (Uttar Pradesh) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Krishna Janmabhoomi",
+      "wiki": "Krishna Janmabhoomi",
+      "district": "Mathura",
+      "category": "Temple",
+      "desc": "Krishna Janmabhoomi, Mathura district (Uttar Pradesh) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Bara Imambara",
+      "wiki": "Bara Imambara",
+      "district": "Lucknow",
+      "category": "Monument",
+      "desc": "Bara Imambara, Lucknow district (Uttar Pradesh) ka ek known tourist spot hai. Yahan ki history, architecture aur nearby stories dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Monument",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Dudhwa National Park",
+      "wiki": "Dudhwa National Park",
+      "district": "Lakhimpur Kheri",
+      "category": "Wildlife",
+      "desc": "Dudhwa National Park, Lakhimpur Kheri district (Uttar Pradesh) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Fatehpur Sikri",
+      "wiki": "Fatehpur Sikri",
+      "district": "Agra",
+      "category": "Heritage Town",
+      "desc": "Fatehpur Sikri, Agra district (Uttar Pradesh) ka ek known tourist spot hai. Yahan purani galiyan, local food aur heritage buildings dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Heritage",
+        "Local Food",
+        "Old Town"
+      ],
+      "source": "curated"
+    },
+    {"name": "Aligarh Fort", "wiki": "Aligarh Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Aligarh_Fort", "district": "Aligarh", "category": "Fort", "desc": "Aligarh Fort Aligarh district (Uttar Pradesh) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 27.9301, "lon": 78.0635, "image": "Aligarh fort, Aligarh.jpg", "imageLicense": "Public domain", "imageCredit": "Saadakhtar at English Wikipedia", "imagePage": "https://commons.wikimedia.org/wiki/File:Aligarh_fort,_Aligarh.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q4726558", "discoveredAt": "2026-11-29"},
+    {"name": "Allahabad Fort", "wiki": "Allahabad Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Allahabad_Fort", "district": "Prayagraj", "category": "Fort", "desc": "Allahabad Fort Prayagraj district (Uttar Pradesh) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 25.43, "lon": 81.87667, "image": "Fort of Akbar, Allahabad, 1850s.jpg", "imageLicense": "Public domain", "imageCredit": "Anonymous Unknown author", "imagePage": "https://commons.wikimedia.org/wiki/File:Fort_of_Akbar,_Allahabad,_1850s.jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "wikipedia"], "wikidata": "Q771105", "discoveredAt": "2026-11-29"},
+    {"name": "Allahabad Museum", "wiki": "Allahabad Museum", "wikiUrl": "https://en.wikipedia.org/wiki/Allahabad_Museum", "district": "Prayagraj", "category": "Museum", "desc": "Allahabad Museum Prayagraj district (Uttar Pradesh) mein ek museum hai — yahan ki history aur collection dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 25.4551, "lon": 81.8462, "image": "Anand Bhavan (Nehru House) with Plaque - Allahabad - Uttar Pradesh - India (12567379484).jpg", "imageLicense": "CC BY-SA 2.0", "imageCredit": "Adam Jones from Kelowna, BC, Canada", "imagePage": "https://commons.wikimedia.org/wiki/File:Anand_Bhavan_(Nehru_House)_with_Plaque_-_Allahabad_-_Uttar_Pradesh_-_India_(12567379484).jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "wikipedia"], "wikidata": "Q4730343", "discoveredAt": "2026-11-29"},
+    {"name": "Aram Bagh, Agra", "wiki": "Aram Bagh, Agra", "wikiUrl": "https://en.wikipedia.org/wiki/Aram_Bagh,_Agra", "district": "Agra", "category": "Garden", "desc": "Aram Bagh, Agra Agra district (Uttar Pradesh) mein ek garden hai — yahan ki greenery aur layout dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 27.20565, "lon": 78.03775, "image": "Pavilions of Aram Bagh 1.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Rangan Datta Wiki", "imagePage": "https://commons.wikimedia.org/wiki/File:Pavilions_of_Aram_Bagh_1.jpg", "source": "wikidata-auto", "sources": ["category", "geosearch", "wikipedia"], "wikidata": "Q7288428", "discoveredAt": "2026-11-29"},
+    {"name": "Aryabhatt Planetarium", "wiki": "Aryabhatt Planetarium", "wikiUrl": "https://en.wikipedia.org/wiki/Aryabhatt_Planetarium", "district": "Rampur", "category": "Monument", "desc": "Aryabhatt Planetarium Rampur district (Uttar Pradesh) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 28.81894, "lon": 79.03358, "image": "Aryabhatt Planetarium Rampur.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "J ansari", "imagePage": "https://commons.wikimedia.org/wiki/File:Aryabhatt_Planetarium_Rampur.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q130693478", "discoveredAt": "2026-11-29"},
+    {"name": "Awagarh", "wiki": "Awagarh", "wikiUrl": "https://en.wikipedia.org/wiki/Awagarh", "district": "Etah", "category": "Fort", "desc": "Awagarh Etah district (Uttar Pradesh) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 27.45722, "lon": 78.48722, "image": "Awagarh.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Akshay123pratap", "imagePage": "https://commons.wikimedia.org/wiki/File:Awagarh.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q583105", "discoveredAt": "2026-11-29"}
+  ]
+}

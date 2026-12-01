@@ -1,0 +1,124 @@
+{
+  "state": "Jammu and Kashmir",
+  "slug": "jammu-kashmir",
+  "places": [
+    {
+      "name": "Vaishno Devi",
+      "wiki": "Vaishno Devi",
+      "district": "Reasi",
+      "category": "Temple",
+      "desc": "Vaishno Devi, Reasi district (Jammu and Kashmir) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Dal Lake",
+      "wiki": "Dal Lake",
+      "district": "Srinagar",
+      "category": "Lake",
+      "desc": "Dal Lake, Srinagar district (Jammu and Kashmir) ka ek known tourist spot hai. Yahan shaam ki walk, views aur boating ke liye acchi jagah hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Lake",
+        "Sunset",
+        "Boating"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Pahalgam",
+      "wiki": "Pahalgam",
+      "district": "Anantnag",
+      "category": "Hill Station",
+      "desc": "Pahalgam, Anantnag district (Jammu and Kashmir) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Gulmarg",
+      "wiki": "Gulmarg",
+      "district": "Baramulla",
+      "category": "Hill Station",
+      "desc": "Gulmarg, Baramulla district (Jammu and Kashmir) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Kishtwar National Park",
+      "wiki": "Kishtwar National Park",
+      "district": "Kishtwar",
+      "category": "Wildlife",
+      "desc": "Kishtwar National Park, Kishtwar district (Jammu and Kashmir) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Amarnath Temple",
+      "wiki": "Amarnath Temple",
+      "district": "Anantnag",
+      "category": "Temple",
+      "desc": "Amarnath Temple, Anantnag district (Jammu and Kashmir) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Shankaracharya Temple",
+      "wiki": "Shankaracharya Temple",
+      "district": "Srinagar",
+      "category": "Temple",
+      "desc": "Shankaracharya Temple, Srinagar district (Jammu and Kashmir) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Martand Sun Temple",
+      "wiki": "Martand Sun Temple",
+      "district": "Anantnag",
+      "category": "Temple",
+      "desc": "Martand Sun Temple, Anantnag district (Jammu and Kashmir) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {"name": "Akhnoor Fort", "wiki": "Akhnoor Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Akhnoor_Fort", "district": "Jammu district", "category": "Fort", "desc": "Akhnoor Fort Jammu district district (Jammu and Kashmir) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 32.8963, "lon": 74.7407, "image": "Fort at Akhnoor 2013-09-05 12-15-20.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "vinodksharma001", "imagePage": "https://commons.wikimedia.org/wiki/File:Fort_at_Akhnoor_2013-09-05_12-15-20.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q15178737", "discoveredAt": "2026-11-29"},
+    {"name": "Ancient Temple, Ladhoo", "wiki": "Ancient Temple, Ladhoo", "wikiUrl": "https://en.wikipedia.org/wiki/Ancient_Temple,_Ladhoo", "district": "Pulwama", "category": "Temple", "desc": "Ancient Temple, Ladhoo Pulwama district (Jammu and Kashmir) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 33.99222, "lon": 74.99358, "image": "The Ancient Temple,Ladhoo.png", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Archaeological survey of India, circle Srinagar", "imagePage": "https://commons.wikimedia.org/wiki/File:The_Ancient_Temple,Ladhoo.png", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q59657898", "discoveredAt": "2026-11-29"},
+    {"name": "Avantiswami Temple", "wiki": "Avantiswami Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Avantiswami_Temple", "district": "Pulwama", "category": "Temple", "desc": "Avantiswami Temple Pulwama district (Jammu and Kashmir) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 33.92326, "lon": 75.01285, "image": "Ruins of Avantiswami Temple , Awantipora, J&K,India.jpg", "imageLicense": "CC BY 4.0", "imageCredit": "Harvinder Chandigarh", "imagePage": "https://commons.wikimedia.org/wiki/File:Ruins_of_Avantiswami_Temple_,_Awantipora,_J%26K,India.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q24950973", "discoveredAt": "2026-11-29"},
+    {"name": "Chashme Shahi", "wiki": "Chashme Shahi", "wikiUrl": "https://en.wikipedia.org/wiki/Chashme_Shahi", "district": "Srinagar", "category": "Garden", "desc": "Chashme Shahi Srinagar district (Jammu and Kashmir) mein ek garden hai — yahan ki greenery aur layout dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 34.08615, "lon": 74.88716, "image": "Cheshma Shahi , Srinagar, Jammu and Kashmir India image 1.jpg", "imageLicense": "CC0", "imageCredit": "GharWapsi", "imagePage": "https://commons.wikimedia.org/wiki/File:Cheshma_Shahi_,_Srinagar,_Jammu_and_Kashmir_India_image_1.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q5087284", "discoveredAt": "2026-11-29"},
+    {"name": "Dachigam National Park", "wiki": "Dachigam National Park", "wikiUrl": "https://en.wikipedia.org/wiki/Dachigam_National_Park", "district": "Srinagar", "category": "Wildlife", "desc": "Dachigam National Park Srinagar district (Jammu and Kashmir) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 34.13722, "lon": 75.03778, "image": "Sarband-kashmir.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Nadeem Hassan", "imagePage": "https://commons.wikimedia.org/wiki/File:Sarband-kashmir.JPG", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q1156717", "discoveredAt": "2026-11-29"},
+    {"name": "Gadsar Lake", "wiki": "Gadsar Lake", "wikiUrl": "https://en.wikipedia.org/wiki/Gadsar_Lake", "district": "Bandipore", "category": "Lake", "desc": "Gadsar Lake Bandipore district (Jammu and Kashmir) mein ek lake hai — shaam ki walk aur sunset ke liye acchi jagah. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 34.42167, "lon": 75.05727, "image": "Gadsar lake.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Mehrajmir13", "imagePage": "https://commons.wikimedia.org/wiki/File:Gadsar_lake.jpg", "source": "wikidata-auto", "sources": ["category", "hiwiki", "wikidata", "wikipedia"], "wikidata": "Q4991444", "discoveredAt": "2026-11-29"}
+  ]
+}

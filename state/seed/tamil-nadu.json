@@ -1,0 +1,124 @@
+{
+  "state": "Tamil Nadu",
+  "slug": "tamil-nadu",
+  "places": [
+    {
+      "name": "Meenakshi Amman Temple",
+      "wiki": "Meenakshi Amman Temple",
+      "district": "Madurai",
+      "category": "Temple",
+      "desc": "Meenakshi Amman Temple, Madurai district (Tamil Nadu) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Marina Beach",
+      "wiki": "Marina Beach",
+      "district": "Chennai",
+      "category": "Nature",
+      "desc": "Marina Beach, Chennai district (Tamil Nadu) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Ooty",
+      "wiki": "Ooty",
+      "district": "Nilgiris",
+      "category": "Hill Station",
+      "desc": "Ooty, Nilgiris district (Tamil Nadu) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Kodaikanal",
+      "wiki": "Kodaikanal",
+      "district": "Dindigul",
+      "category": "Hill Station",
+      "desc": "Kodaikanal, Dindigul district (Tamil Nadu) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Brihadeeswarar Temple",
+      "wiki": "Brihadeeswarar Temple, Thanjavur",
+      "district": "Thanjavur",
+      "category": "Temple",
+      "desc": "Brihadeeswarar Temple, Thanjavur district (Tamil Nadu) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Ramanathaswamy Temple",
+      "wiki": "Ramanathaswamy Temple, Rameswaram",
+      "district": "Ramanathapuram",
+      "category": "Temple",
+      "desc": "Ramanathaswamy Temple, Ramanathapuram district (Tamil Nadu) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Fort St George",
+      "wiki": "Fort St George",
+      "district": "Chennai",
+      "category": "Fort",
+      "desc": "Fort St George, Chennai district (Tamil Nadu) ka ek known tourist spot hai. Yahan purani deewarein, darwaze aur historical architecture dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Fort",
+        "History",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Mudumalai National Park",
+      "wiki": "Mudumalai National Park",
+      "district": "Nilgiris",
+      "category": "Wildlife",
+      "desc": "Mudumalai National Park, Nilgiris district (Tamil Nadu) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {"name": "Adi Srinivasa Perumal Temple", "wiki": "Adi Srinivasa Perumal Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Adi_Srinivasa_Perumal_Temple", "district": "Dharmapuri", "category": "Temple", "desc": "Adi Srinivasa Perumal Temple Dharmapuri district (Tamil Nadu) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 12.1386, "lon": 78.2577, "image": "Adimoolaperumal.j.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Venkatasubramaniyaiyer", "imagePage": "https://commons.wikimedia.org/wiki/File:Adimoolaperumal.j.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q121091000", "discoveredAt": "2026-11-29"},
+    {"name": "Agaya Gangai", "wiki": "Agaya Gangai", "wikiUrl": "https://en.wikipedia.org/wiki/Agaya_Gangai", "district": "Namakkal", "category": "Waterfall", "desc": "Agaya Gangai Namakkal district (Tamil Nadu) mein ek waterfall hai — monsoon ke baad paani bhar jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Jul–Feb", "highlights": [], "lat": 11.26694, "lon": 78.39389, "image": "Stairs Agaya Gangai.jpg", "imageLicense": "CC BY 4.0", "imageCredit": "Chinchu.c", "imagePage": "https://commons.wikimedia.org/wiki/File:Stairs_Agaya_Gangai.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q38097", "discoveredAt": "2026-11-29"},
+    {"name": "Alamparai Fort", "wiki": "Alamparai Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Alamparai_Fort", "district": "Chengalpattu", "category": "Fort", "desc": "Alamparai Fort Chengalpattu district (Tamil Nadu) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 12.2659, "lon": 80.0101, "image": "Alamparai fort.jpg", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Senthilmohan", "imagePage": "https://commons.wikimedia.org/wiki/File:Alamparai_fort.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q468734", "discoveredAt": "2026-11-29"},
+    {"name": "Anamalai Tiger Reserve", "wiki": "Anamalai Tiger Reserve", "wikiUrl": "https://en.wikipedia.org/wiki/Anamalai_Tiger_Reserve", "district": "Tiruppur", "category": "Wildlife", "desc": "Anamalai Tiger Reserve Tiruppur district (Tamil Nadu) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 10.417, "lon": 77.0567, "image": "Male sambar in Anamalai Tiger Reserve, Valparai.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Rohini", "imagePage": "https://commons.wikimedia.org/wiki/File:Male_sambar_in_Anamalai_Tiger_Reserve,_Valparai.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q1661434", "discoveredAt": "2026-11-29"},
+    {"name": "Armamalai Cave", "wiki": "Armamalai Cave", "wikiUrl": "https://en.wikipedia.org/wiki/Armamalai_Cave", "district": "Tirupattur", "category": "Monument", "desc": "Armamalai Cave Tirupattur district (Tamil Nadu) mein ek historical monument hai — yahan ki architecture aur history dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 12.75862, "lon": 78.64273, "image": "Armamalai Cave Paintings.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Hariwebtech", "imagePage": "https://commons.wikimedia.org/wiki/File:Armamalai_Cave_Paintings.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q16868981", "discoveredAt": "2026-11-29"},
+    {"name": "Attur Fort", "wiki": "Attur Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Attur_Fort", "district": "Salem", "category": "Fort", "desc": "Attur Fort Salem district (Tamil Nadu) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 11.60353, "lon": 78.60087, "image": "\"A Construction of Fort of Attur\".JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Thamizhpparithi Maari", "imagePage": "https://commons.wikimedia.org/wiki/File:%22A_Construction_of_Fort_of_Attur%22.JPG", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q15193894", "discoveredAt": "2026-11-29"}
+  ]
+}

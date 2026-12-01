@@ -1,0 +1,126 @@
+{
+  "state": "Kerala",
+  "slug": "kerala",
+  "places": [
+    {
+      "name": "Munnar",
+      "wiki": "Munnar",
+      "district": "Idukki",
+      "category": "Hill Station",
+      "desc": "Munnar, Idukki district (Kerala) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Periyar National Park",
+      "wiki": "Periyar National Park",
+      "district": "Idukki",
+      "category": "Wildlife",
+      "desc": "Periyar National Park, Idukki district (Kerala) ka ek known tourist spot hai. Yahan jungle safari, birdwatching aur nature trails ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Safari",
+        "Birdwatching",
+        "Nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Alleppey Backwaters",
+      "wiki": "Alappuzha",
+      "district": "Alappuzha",
+      "category": "Nature",
+      "desc": "Alleppey Backwaters, Alappuzha district (Kerala) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Kovalam Beach",
+      "wiki": "Kovalam",
+      "district": "Thiruvananthapuram",
+      "category": "Nature",
+      "desc": "Kovalam Beach, Thiruvananthapuram district (Kerala) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Fort Kochi",
+      "wiki": "Fort Kochi",
+      "district": "Ernakulam",
+      "category": "Heritage Town",
+      "desc": "Fort Kochi, Ernakulam district (Kerala) ka ek known tourist spot hai. Yahan purani galiyan, local food aur heritage buildings dekhne layak hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Heritage",
+        "Local Food",
+        "Old Town"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Wayanad",
+      "wiki": "Wayanad",
+      "district": "Wayanad",
+      "category": "Hill Station",
+      "desc": "Wayanad, Wayanad district (Kerala) ka ek known tourist spot hai. Yahan thanda mausam, views aur trekking ke liye famous hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Nov–Apr",
+      "highlights": [
+        "Hills",
+        "Views",
+        "Cool Climate"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Kumarakom",
+      "wiki": "Kumarakom",
+      "district": "Kottayam",
+      "category": "Nature",
+      "desc": "Kumarakom, Kottayam district (Kerala) ka ek known tourist spot hai. Yahan scenery, fresh air aur shaanti ke liye jaana jata hai. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Scenery",
+        "Nature",
+        "Photography"
+      ],
+      "source": "curated"
+    },
+    {
+      "name": "Padmanabhaswamy Temple",
+      "wiki": "Padmanabhaswamy Temple",
+      "district": "Thiruvananthapuram",
+      "category": "Temple",
+      "desc": "Padmanabhaswamy Temple, Thiruvananthapuram district (Kerala) ka ek known tourist spot hai. Yahan spiritual atmosphere, architecture aur local traditions yahan milte hain. Photos, best time aur directions neeche diye gaye hain.",
+      "best": "Oct–Mar",
+      "highlights": [
+        "Temple",
+        "Darshan",
+        "Architecture"
+      ],
+      "source": "curated"
+    },
+    {"name": "Kadampuzha Devi Temple", "wiki": "Kadampuzha Devi Temple", "wikiUrl": "https://en.wikipedia.org/wiki/Kadampuzha_Devi_Temple", "district": "Malappuram", "category": "Temple", "desc": "Kadampuzha Devi Temple Malappuram district (Kerala) mein ek prasiddh temple hai — darshan ke liye log door-door se aate hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 10.943935, "lon": 76.043513, "image": "KadampuzhaTempleFrontGate.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Sabarinathcnair", "imagePage": "https://commons.wikimedia.org/wiki/File:KadampuzhaTempleFrontGate.jpg", "source": "wikidata-auto", "sources": ["geosearch", "wikipedia"], "wikidata": "Q6345127", "discoveredAt": "2026-11-25"},
+    {"name": "Maniyar Dam", "wiki": "Maniyar Dam", "wikiUrl": "https://en.wikipedia.org/wiki/Maniyar_Dam", "district": "Pathanamthitta", "category": "Lake", "desc": "Maniyar Dam Pathanamthitta district (Kerala) mein ek lake hai — shaam ki walk aur sunset ke liye acchi jagah. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 9.3296, "lon": 76.8797, "image": "Maniyar Dam Kerala.jpg", "imageLicense": "CC BY 4.0", "imageCredit": "Dr. Chinchu C.", "imagePage": "https://commons.wikimedia.org/wiki/File:Maniyar_Dam_Kerala.jpg", "source": "wikidata-auto", "sources": ["geosearch", "wikipedia"], "wikidata": "Q48725617", "discoveredAt": "2026-11-25"},
+    {"name": "Adyanpara Falls", "wiki": "Adyanpara Falls", "wikiUrl": "https://en.wikipedia.org/wiki/Adyanpara_Falls", "district": "Malappuram", "category": "Waterfall", "desc": "Adyanpara Falls Malappuram district (Kerala) mein ek waterfall hai — monsoon ke baad paani bhar jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Jul–Feb", "highlights": [], "lat": 11.35444, "lon": 76.20333, "image": "Adyanpara 125.JPG", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Dvellakat", "imagePage": "https://commons.wikimedia.org/wiki/File:Adyanpara_125.JPG", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q3595210", "discoveredAt": "2026-11-29"},
+    {"name": "Akalapuzha Lake", "wiki": "Akalapuzha Lake", "wikiUrl": "https://en.wikipedia.org/wiki/Akalapuzha_Lake", "district": "Kozhikode", "category": "Lake", "desc": "Akalapuzha Lake Kozhikode district (Kerala) mein ek lake hai — shaam ki walk aur sunset ke liye acchi jagah. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 11.5125, "lon": 75.65639, "image": "Akalapuzha Nelliyadi Kadavu Bridge, Keezhariyur.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Mithun Keezhariyur", "imagePage": "https://commons.wikimedia.org/wiki/File:Akalapuzha_Nelliyadi_Kadavu_Bridge,_Keezhariyur.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q4700206", "discoveredAt": "2026-11-29"},
+    {"name": "Ambanad Hills", "wiki": "Ambanad Hills", "wikiUrl": "https://en.wikipedia.org/wiki/Ambanad_Hills", "district": "Kollam", "category": "Hill Station", "desc": "Ambanad Hills Kollam district (Kerala) mein ek hill station hai — thanda mausam aur views ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Sep–Mar", "highlights": [], "lat": 8.99208, "lon": 77.0846, "image": "Ambanad Hills.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Radhakrishnancdlm", "imagePage": "https://commons.wikimedia.org/wiki/File:Ambanad_Hills.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q27634596", "discoveredAt": "2026-11-29"},
+    {"name": "Anamudi Shola National Park", "wiki": "Anamudi Shola National Park", "wikiUrl": "https://en.wikipedia.org/wiki/Anamudi_Shola_National_Park", "district": "Idukki", "category": "Wildlife", "desc": "Anamudi Shola National Park Idukki district (Kerala) mein ek wildlife area hai — jungle safari aur birdwatching ke liye jaana jata hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Nov–Apr", "highlights": [], "lat": 10.20833, "lon": 77.08333, "image": "Leucas lamiifolia at Mannavan Shola, Anamudi Shola National Park, Kerala (2).jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "Vinayaraj", "imagePage": "https://commons.wikimedia.org/wiki/File:Leucas_lamiifolia_at_Mannavan_Shola,_Anamudi_Shola_National_Park,_Kerala_(2).jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q3333420", "discoveredAt": "2026-11-29"},
+    {"name": "Anchuthengu Fort", "wiki": "Anchuthengu Fort", "wikiUrl": "https://en.wikipedia.org/wiki/Anchuthengu_Fort", "district": "Thiruvananthapuram", "category": "Fort", "desc": "Anchuthengu Fort Thiruvananthapuram district (Kerala) mein ek historical fort hai — deewarein, darwaze aur purani architecture dekhne layak hain. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 8.66278, "lon": 76.76444, "image": "Anchuthengu, varkala.jpg", "imageLicense": "CC BY-SA 4.0", "imageCredit": "BHAVAPRIYA J U", "imagePage": "https://commons.wikimedia.org/wiki/File:Anchuthengu,_varkala.jpg", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q4752774", "discoveredAt": "2026-11-29"},
+    {"name": "Arakkal Museum", "wiki": "Arakkal Museum", "wikiUrl": "https://en.wikipedia.org/wiki/Arakkal_Museum", "district": "Kannur", "category": "Museum", "desc": "Arakkal Museum Kannur district (Kerala) mein ek museum hai — yahan ki history aur collection dekhne layak hai. Yeh entry Wikipedia/Wikidata ke open data se automatically add hui hai — photos, exact location aur directions neeche diye hain.", "best": "Oct–Mar", "highlights": [], "lat": 11.8594, "lon": 75.3784, "image": "Adharapetti at Arakkal Museum.JPG", "imageLicense": "CC BY-SA 3.0", "imageCredit": "Shijaz at English Wikipedia", "imagePage": "https://commons.wikimedia.org/wiki/File:Adharapetti_at_Arakkal_Museum.JPG", "source": "wikidata-auto", "sources": ["category", "wikipedia"], "wikidata": "Q4783845", "discoveredAt": "2026-11-29"}
+  ]
+}
