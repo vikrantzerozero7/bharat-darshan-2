@@ -2,6 +2,30 @@
  "updated": "2026-12-01",
  "states": [
   {
+   "state": "Andaman and Nicobar Islands",
+   "slug": "andaman-nicobar",
+   "kind": "UT",
+   "count": 27,
+   "center": [
+    11.35,
+    92.75
+   ],
+   "districts": [
+    "Nicobar",
+    "North and Middle Andaman",
+    "Port Blair",
+    "South Andaman"
+   ],
+   "categories": [
+    "Heritage Town",
+    "Hill Station",
+    "Monument",
+    "Nature",
+    "Temple",
+    "Wildlife"
+   ]
+  },
+  {
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
    "kind": "State",
@@ -164,6 +188,27 @@
    ]
   },
   {
+   "state": "Chandigarh",
+   "slug": "chandigarh",
+   "kind": "UT",
+   "count": 20,
+   "center": [
+    30.73,
+    76.76
+   ],
+   "districts": [
+    "Chandigarh"
+   ],
+   "categories": [
+    "Fort",
+    "Garden",
+    "Lake",
+    "Monument",
+    "Museum",
+    "Wildlife"
+   ]
+  },
+  {
    "state": "Chhattisgarh",
    "slug": "chhattisgarh",
    "kind": "State",
@@ -207,6 +252,54 @@
     "Palace",
     "Temple",
     "Waterfall",
+    "Wildlife"
+   ]
+  },
+  {
+   "state": "Dadra and Nagar Haveli and Daman and Diu",
+   "slug": "dadra-nagar-haveli-daman-diu",
+   "kind": "UT",
+   "count": 11,
+   "center": [
+    20.45,
+    72.85
+   ],
+   "districts": [
+    "Dadra and Nagar Haveli",
+    "Daman",
+    "Diu"
+   ],
+   "categories": [
+    "Cave",
+    "Fort",
+    "Heritage Town",
+    "Monument",
+    "Nature",
+    "Palace",
+    "Wildlife"
+   ]
+  },
+  {
+   "state": "Delhi",
+   "slug": "delhi",
+   "kind": "UT",
+   "count": 44,
+   "center": [
+    28.65,
+    77.05
+   ],
+   "districts": [
+    "Delhi",
+    "New Delhi",
+    "Old Delhi"
+   ],
+   "categories": [
+    "Fort",
+    "Lake",
+    "Monument",
+    "Museum",
+    "Stepwell",
+    "Temple",
     "Wildlife"
    ]
   },
@@ -355,6 +448,44 @@
    ]
   },
   {
+   "state": "Jammu and Kashmir",
+   "slug": "jammu-kashmir",
+   "kind": "UT",
+   "count": 44,
+   "center": [
+    34.1,
+    76.5
+   ],
+   "districts": [
+    "Anantnag",
+    "Bandipore",
+    "Baramulla",
+    "Budgam",
+    "Ganderbal",
+    "Jammu district",
+    "Kathua district",
+    "Kishtwar",
+    "Kulgam",
+    "Pulwama",
+    "Reasi",
+    "Reasi district",
+    "Samba district",
+    "Srinagar",
+    "Udhampur district"
+   ],
+   "categories": [
+    "Fort",
+    "Garden",
+    "Hill Station",
+    "Lake",
+    "Monument",
+    "Museum",
+    "Palace",
+    "Temple",
+    "Wildlife"
+   ]
+  },
+  {
    "state": "Jharkhand",
    "slug": "jharkhand",
    "kind": "State",
@@ -444,7 +575,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 64,
+   "count": 70,
    "center": [
     10.55,
     76.2
@@ -474,6 +605,31 @@
     "Nature",
     "Temple",
     "Waterfall",
+    "Wildlife"
+   ]
+  },
+  {
+   "state": "Ladakh",
+   "slug": "ladakh",
+   "kind": "UT",
+   "count": 14,
+   "center": [
+    34.3,
+    77.6
+   ],
+   "districts": [
+    "Kargil district",
+    "Leh",
+    "Leh district"
+   ],
+   "categories": [
+    "Heritage Town",
+    "Hill Station",
+    "Lake",
+    "Monument",
+    "Nature",
+    "Palace",
+    "Temple",
     "Wildlife"
    ]
   },
@@ -545,7 +701,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 64,
+   "count": 65,
    "center": [
     18.8,
     77.0
@@ -740,6 +896,27 @@
     "Temple",
     "Waterfall",
     "Wildlife"
+   ]
+  },
+  {
+   "state": "Puducherry",
+   "slug": "puducherry",
+   "kind": "UT",
+   "count": 12,
+   "center": [
+    11.55,
+    77.75
+   ],
+   "districts": [
+    "Karaikal District",
+    "Puducherry"
+   ],
+   "categories": [
+    "Heritage Town",
+    "Lake",
+    "Museum",
+    "Nature",
+    "Temple"
    ]
   },
   {
@@ -1100,184 +1277,7 @@
     "Temple",
     "Wildlife"
    ]
-  },
-  {
-   "state": "Andaman and Nicobar Islands",
-   "slug": "andaman-nicobar",
-   "kind": "UT",
-   "count": 27,
-   "center": [
-    11.35,
-    92.75
-   ],
-   "districts": [
-    "Nicobar",
-    "North and Middle Andaman",
-    "Port Blair",
-    "South Andaman"
-   ],
-   "categories": [
-    "Heritage Town",
-    "Hill Station",
-    "Monument",
-    "Nature",
-    "Temple",
-    "Wildlife"
-   ]
-  },
-  {
-   "state": "Chandigarh",
-   "slug": "chandigarh",
-   "kind": "UT",
-   "count": 20,
-   "center": [
-    30.73,
-    76.76
-   ],
-   "districts": [
-    "Chandigarh"
-   ],
-   "categories": [
-    "Fort",
-    "Garden",
-    "Lake",
-    "Monument",
-    "Museum",
-    "Wildlife"
-   ]
-  },
-  {
-   "state": "Dadra and Nagar Haveli and Daman and Diu",
-   "slug": "dadra-nagar-haveli-daman-diu",
-   "kind": "UT",
-   "count": 11,
-   "center": [
-    20.45,
-    72.85
-   ],
-   "districts": [
-    "Dadra and Nagar Haveli",
-    "Daman",
-    "Diu"
-   ],
-   "categories": [
-    "Cave",
-    "Fort",
-    "Heritage Town",
-    "Monument",
-    "Nature",
-    "Palace",
-    "Wildlife"
-   ]
-  },
-  {
-   "state": "Delhi",
-   "slug": "delhi",
-   "kind": "UT",
-   "count": 44,
-   "center": [
-    28.65,
-    77.05
-   ],
-   "districts": [
-    "Delhi",
-    "New Delhi",
-    "Old Delhi"
-   ],
-   "categories": [
-    "Fort",
-    "Lake",
-    "Monument",
-    "Museum",
-    "Stepwell",
-    "Temple",
-    "Wildlife"
-   ]
-  },
-  {
-   "state": "Jammu and Kashmir",
-   "slug": "jammu-kashmir",
-   "kind": "UT",
-   "count": 44,
-   "center": [
-    34.1,
-    76.5
-   ],
-   "districts": [
-    "Anantnag",
-    "Bandipore",
-    "Baramulla",
-    "Budgam",
-    "Ganderbal",
-    "Jammu district",
-    "Kathua district",
-    "Kishtwar",
-    "Kulgam",
-    "Pulwama",
-    "Reasi",
-    "Reasi district",
-    "Samba district",
-    "Srinagar",
-    "Udhampur district"
-   ],
-   "categories": [
-    "Fort",
-    "Garden",
-    "Hill Station",
-    "Lake",
-    "Monument",
-    "Museum",
-    "Palace",
-    "Temple",
-    "Wildlife"
-   ]
-  },
-  {
-   "state": "Ladakh",
-   "slug": "ladakh",
-   "kind": "UT",
-   "count": 14,
-   "center": [
-    34.3,
-    77.6
-   ],
-   "districts": [
-    "Kargil district",
-    "Leh",
-    "Leh district"
-   ],
-   "categories": [
-    "Heritage Town",
-    "Hill Station",
-    "Lake",
-    "Monument",
-    "Nature",
-    "Palace",
-    "Temple",
-    "Wildlife"
-   ]
-  },
-  {
-   "state": "Puducherry",
-   "slug": "puducherry",
-   "kind": "UT",
-   "count": 12,
-   "center": [
-    11.55,
-    77.75
-   ],
-   "districts": [
-    "Karaikal District",
-    "Puducherry"
-   ],
-   "categories": [
-    "Heritage Town",
-    "Lake",
-    "Museum",
-    "Nature",
-    "Temple"
-   ]
   }
  ],
- "total": 1423
+ "total": 1430
 }
