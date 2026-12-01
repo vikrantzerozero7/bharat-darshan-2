@@ -1,8 +1,5 @@
 name: Watermark OCR refresh
 
-# MANUAL ONLY — koi schedule nahi.
-# Sirf photo watermark (OCR + crop/blur). Discovery aur dataset build ISME NAHI —
-# wo "Tourism data refresh" karta hai. Code private repo se runtime me aata hai.
 
 on:
   workflow_dispatch:
@@ -100,6 +97,5 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          # Bot push se deploy trigger nahi hota — workflow_dispatch se bhejo.
           gh workflow run cloudflare-pages-deploy.yml
           echo "cloudflare-pages-deploy dispatched"

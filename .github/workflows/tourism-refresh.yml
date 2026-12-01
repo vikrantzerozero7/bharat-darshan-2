@@ -1,13 +1,9 @@
 name: Tourism data refresh
 
-# Ye public repo me chalata hai — standard GitHub-hosted runners par unlimited minutes.
-# Asli code private repo se runtime me checkout hota hai; seed/cache/progress public
-# repo ke `state/` me rehte hain taake har run wahin se resume kare.
-# Original `bharat-darshan` repo se koi lena-dena nahi.
 
 on:
   schedule:
-    - cron: "30 2 * * 0"   # 02:30 UTC = 08:00 IST, har Sunday (weekly only)
+    - cron: "30 2 * * 0"
   workflow_dispatch:
     inputs:
       discover_limit:
@@ -49,14 +45,10 @@ permissions:
   contents: write
   actions: write
 
-# Concurrency jaan-boojh kar hatai hui hai: lambe run ke chalte scheduled run
-# queue me gir kar drop ho jata tha. git checkpoint rebase/retry sambhalta hai.
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    # GitHub hosted runner ka hard cap 6h hai. Isliye 359 — deadline se pehle
-    # data push ho jata hai aur agla run wahin se resume karta hai.
     timeout-minutes: 359
 
     steps:
@@ -133,8 +125,6 @@ jobs:
           PYTHONIOENCODING: utf-8
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
-          # 5 ghante baad discovery rukti hai aur build/upload shuru hota hai.
-          # Hard cap 359 min hai — isliye upload ke liye ~59 min bachta hai.
           BD_DEADLINE_MIN: "300"
         run: |
           if [ -n "$CROP_STATE" ]; then
@@ -182,8 +172,6 @@ jobs:
       - name: Remove runtime scripts data from index
         if: ${{ always() }}
         run: |
-          # Code checkpoints scripts/* me likhte hain; public tree me sirf state/ chahiye.
-          # Data pehle state/ me copy ho chuka hai — ab index se hata do.
           git rm -r --cached --quiet scripts/seed scripts/cache 2>/dev/null || true
           for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
             git rm --cached --quiet "scripts/$f" 2>/dev/null || true
@@ -251,9 +239,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          # GITHUB_TOKEN se kiye gaye `push` events doosre workflows ko trigger NAHI karte.
-          # `workflow_dispatch` is rule se exempt hai — isliye deploy ko seedha dispatch karo.
-          # Warna bot commit ke baad live site purana data dikhati rehti hai.
           gh workflow run cloudflare-pages-deploy.yml
           echo "cloudflare-pages-deploy dispatched"
 
@@ -264,7 +249,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           echo "tourism-refresh khatam (${{ job.status }}) — alive-refresh ko signal"
-          # Alive chain ab band hai (workflow disabled). 422 aaye to run red mat karo.
           gh workflow run alive-refresh.yml \
             -f reason="finished" \
             -f run_id="${{ github.run_id }}" || echo "alive-refresh disabled — chain band (expected)"
