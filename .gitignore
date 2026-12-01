@@ -1,6 +1,9 @@
 # Runtime me private repo se code yahan copy hota hai — public me commit nahi.
 _code/
 
+# Checkpoint merge ke dauran cache ka temporary backup (discover.py).
+_runtime_cache_backup/
+
 # Sirf code files ignore karo. Data paths (scripts/seed, scripts/cache aur
 # progress JSON) checkpoint ke liye tracked rahte hain — warna private code ka
 # `git add -- scripts/seed ...` fail ho jata tha. Har run ke end me workflow inhe
