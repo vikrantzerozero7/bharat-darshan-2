@@ -1,16 +1,13 @@
 name: Cloudflare Pages deploy
 
-# `tourism/**` badlate hi Cloudflare Pages par deploy.
+# Har push par Cloudflare Pages par deploy (refresh commits bhi include hain).
 # Secrets: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID (dono set hain).
 # Project name: bharat-darshan-2 — pehle ensure kiya jata hai, phir deploy.
 
 on:
+  # Path filter hata diya: state-only commits ke baad bhi deploy guaranteed chalta hai.
   push:
     branches: [main]
-    paths:
-      - 'tourism/**'
-      - '_redirects'
-      - '.github/workflows/cloudflare-pages-deploy.yml'
   workflow_dispatch:
 
 permissions:
