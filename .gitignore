@@ -1,5 +1,14 @@
 # Runtime me private repo se code yahan copy hota hai — public me commit nahi.
 _code/
-scripts/
-__pycache__/
+
+# Sirf code files ignore karo. Data paths (scripts/seed, scripts/cache aur
+# progress JSON) checkpoint ke liye tracked rahte hain — warna private code ka
+# `git add -- scripts/seed ...` fail ho jata tha. Har run ke end me workflow inhe
+# state/ me copy karke index se hata deta hai, taaki public tree me sirf state/ rahe.
+scripts/*.py
+scripts/requirements.txt
+scripts/discover_sources.json
+scripts/install_schedule.ps1
+scripts/__pycache__/
+**/__pycache__/
 *.pyc

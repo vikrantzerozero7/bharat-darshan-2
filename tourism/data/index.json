@@ -5,7 +5,7 @@
    "state": "Andaman and Nicobar Islands",
    "slug": "andaman-nicobar",
    "kind": "UT",
-   "count": 17,
+   "count": 27,
    "center": [
     11.35,
     92.75
@@ -110,7 +110,7 @@
    "state": "Assam",
    "slug": "assam",
    "kind": "State",
-   "count": 38,
+   "count": 42,
    "center": [
     26.2,
     92.75
@@ -148,7 +148,7 @@
    "state": "Bihar",
    "slug": "bihar",
    "kind": "State",
-   "count": 36,
+   "count": 38,
    "center": [
     25.65,
     85.35
@@ -164,20 +164,24 @@
     "Jehanabad",
     "Kaimur",
     "Lakhisarai",
+    "Madhubani",
     "Munger",
     "Nalanda",
     "Nawada",
     "Patna",
     "Purnia",
     "Rohtas",
+    "Saharsa",
     "West Champaran"
    ],
    "categories": [
     "Cave",
     "Fort",
     "Heritage Town",
+    "Lake",
     "Monument",
     "Museum",
+    "Palace",
     "Temple",
     "Waterfall",
     "Wildlife"
@@ -187,7 +191,7 @@
    "state": "Chandigarh",
    "slug": "chandigarh",
    "kind": "UT",
-   "count": 16,
+   "count": 20,
    "center": [
     30.73,
     76.76
@@ -279,7 +283,7 @@
    "state": "Delhi",
    "slug": "delhi",
    "kind": "UT",
-   "count": 20,
+   "count": 44,
    "center": [
     28.65,
     77.05
@@ -291,8 +295,10 @@
    ],
    "categories": [
     "Fort",
+    "Lake",
     "Monument",
     "Museum",
+    "Stepwell",
     "Temple",
     "Wildlife"
    ]
@@ -301,7 +307,7 @@
    "state": "Goa",
    "slug": "goa",
    "kind": "State",
-   "count": 32,
+   "count": 51,
    "center": [
     15.4,
     74.05
@@ -312,7 +318,9 @@
     "South Goa"
    ],
    "categories": [
+    "Cave",
     "Fort",
+    "Lake",
     "Monument",
     "Museum",
     "Nature",
@@ -325,33 +333,48 @@
    "state": "Gujarat",
    "slug": "gujarat",
    "kind": "State",
-   "count": 21,
+   "count": 51,
    "center": [
     22.3,
     71.4
    ],
    "districts": [
     "Ahmedabad",
+    "Amreli",
+    "Anand",
     "Banaskantha",
+    "Bharuch",
     "Bhavnagar",
     "Botad",
     "Dahod",
     "Dang",
     "Devbhoomi Dwarka",
+    "Devbhumi Dwaraka",
     "Gandhinagar",
     "Gir Somnath",
     "Jamnagar",
     "Junagadh",
     "Kachchh",
     "Mahesana",
+    "Mahisagar",
     "Mehsana",
     "Panchmahal",
-    "Patan"
+    "Patan",
+    "Porbandar",
+    "Rajkot",
+    "Sabarkantha",
+    "Surat",
+    "Vadodara"
    ],
    "categories": [
+    "Cave",
     "Desert",
     "Fort",
+    "Lake",
     "Monument",
+    "Museum",
+    "Palace",
+    "Stepwell",
     "Temple",
     "Wildlife"
    ]
@@ -360,7 +383,7 @@
    "state": "Haryana",
    "slug": "haryana",
    "kind": "State",
-   "count": 21,
+   "count": 26,
    "center": [
     29.15,
     76.0
@@ -372,8 +395,10 @@
     "Hisar",
     "Jhajjar",
     "Jind",
+    "Kaithal",
     "Karnal",
     "Kurukshetra",
+    "Nuh",
     "Panchkula",
     "Panipat",
     "Rewari",
@@ -386,6 +411,7 @@
     "Hill Station",
     "Lake",
     "Monument",
+    "Museum",
     "Palace",
     "Temple",
     "Wildlife"
@@ -395,7 +421,7 @@
    "state": "Himachal Pradesh",
    "slug": "himachal-pradesh",
    "kind": "State",
-   "count": 22,
+   "count": 52,
    "center": [
     31.65,
     77.35
@@ -405,6 +431,7 @@
     "Kangra",
     "Kinnaur",
     "Kullu",
+    "Lahaul and Spiti",
     "Mandi",
     "Shimla",
     "Sirmaur",
@@ -413,6 +440,8 @@
    "categories": [
     "Hill Station",
     "Lake",
+    "Monument",
+    "Museum",
     "Temple",
     "Wildlife"
    ]
@@ -421,7 +450,7 @@
    "state": "Jammu and Kashmir",
    "slug": "jammu-kashmir",
    "kind": "UT",
-   "count": 20,
+   "count": 38,
    "center": [
     34.1,
     76.5
@@ -436,13 +465,18 @@
     "Kulgam",
     "Pulwama",
     "Reasi",
-    "Srinagar"
+    "Reasi district",
+    "Samba district",
+    "Srinagar",
+    "Udhampur district"
    ],
    "categories": [
     "Fort",
     "Garden",
     "Hill Station",
     "Lake",
+    "Monument",
+    "Museum",
     "Temple",
     "Wildlife"
    ]
@@ -451,14 +485,16 @@
    "state": "Jharkhand",
    "slug": "jharkhand",
    "kind": "State",
-   "count": 20,
+   "count": 36,
    "center": [
     23.35,
     85.3
    ],
    "districts": [
     "Bokaro",
+    "Deoghar",
     "Dhanbad",
+    "East Singhbhum",
     "Giridih",
     "Hazaribagh",
     "Khunti",
@@ -467,6 +503,7 @@
     "Ramgarh",
     "Ranchi",
     "Seraikela Kharsawan",
+    "Simdega",
     "West Singhbhum"
    ],
    "categories": [
@@ -474,6 +511,7 @@
     "Hill Station",
     "Lake",
     "Monument",
+    "Museum",
     "Temple",
     "Waterfall",
     "Wildlife"
@@ -483,26 +521,36 @@
    "state": "Karnataka",
    "slug": "karnataka",
    "kind": "State",
-   "count": 22,
+   "count": 52,
    "center": [
     15.3,
     76.5
    ],
    "districts": [
     "Bagalkote",
+    "Belagavi",
     "Bengaluru",
+    "Bengaluru North",
+    "Bengaluru Urban",
     "Bidar",
     "Chamarajanagar",
     "Chikkamagaluru",
     "Chitradurga",
     "Coorg",
     "Dakshina Kannada",
+    "Hassan",
     "Haveri",
+    "Kalaburagi",
     "Kodagu",
+    "Kolar",
+    "Koppal",
     "Mandya",
     "Mysuru",
+    "Mysuru District",
     "Raichur",
+    "Shimoga",
     "Shivamogga",
+    "Udupi",
     "Uttara Kannada",
     "Vijayanagara"
    ],
@@ -522,7 +570,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 22,
+   "count": 52,
    "center": [
     10.55,
     76.2
@@ -537,8 +585,10 @@
     "Kottayam",
     "Kozhikode",
     "Malappuram",
+    "Palakkad",
     "Pathanamthitta",
     "Thiruvananthapuram",
+    "Thrissur",
     "Wayanad"
    ],
    "categories": [
@@ -582,7 +632,7 @@
    "state": "Madhya Pradesh",
    "slug": "madhya-pradesh",
    "kind": "State",
-   "count": 90,
+   "count": 103,
    "center": [
     23.3,
     78.0
@@ -591,17 +641,20 @@
     "Agar Malwa",
     "Anuppur",
     "Ashoknagar",
+    "Betul",
     "Bhind",
     "Bhopal",
     "Burhanpur",
     "Chhatarpur",
     "Chhindwara",
+    "Damoh",
     "Datia",
     "Dhar",
     "Guna",
     "Gwalior",
     "Indore",
     "Jabalpur",
+    "Katni",
     "Khandwa",
     "Khargone",
     "Mandla",
@@ -619,6 +672,7 @@
     "Shahdol",
     "Sheopur",
     "Shivpuri",
+    "Singrauli",
     "Ujjain",
     "Umaria",
     "Vidisha"
@@ -642,23 +696,33 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 22,
+   "count": 52,
    "center": [
     18.8,
     77.0
    ],
    "districts": [
     "Ahilyanagar District",
+    "Akola District",
+    "Buldhana District",
     "Chandrapur",
     "Chhatrapati Sambhajinagar",
+    "Chhatrapati Sambhajinagar District",
     "Dharashiv District",
+    "Dhule District",
     "Kolhapur District",
+    "Latur District",
     "Mumbai",
+    "Mumbai City District",
+    "Nagpur",
     "Nashik District",
     "Palghar",
     "Pune",
+    "Pune District",
     "Raigad",
+    "Ratnagiri",
     "Satara",
+    "Solapur District",
     "Thane"
    ],
    "categories": [
@@ -674,7 +738,7 @@
    "state": "Manipur",
    "slug": "manipur",
    "kind": "State",
-   "count": 18,
+   "count": 19,
    "center": [
     25.3,
     94.0
@@ -706,7 +770,7 @@
    "state": "Meghalaya",
    "slug": "meghalaya",
    "kind": "State",
-   "count": 18,
+   "count": 21,
    "center": [
     25.65,
     91.3
@@ -786,22 +850,32 @@
    "state": "Odisha",
    "slug": "odisha",
    "kind": "State",
-   "count": 20,
+   "count": 50,
    "center": [
     20.15,
     84.45
    ],
    "districts": [
+    "Angul",
+    "Balangir",
     "Baleshwar",
     "Bargarh",
+    "Boudh",
     "Cuttack",
+    "Dhenkanal",
     "Gajapati",
+    "Ganjam",
+    "Jajpur",
     "Kalahandi",
     "Kendrapara",
+    "Kendujhar",
     "Khordha",
     "Mayurbhanj",
     "Nayagarh",
     "Puri",
+    "Rayagada",
+    "Sambalpur",
+    "Subarnapur",
     "Sundargarh"
    ],
    "categories": [
@@ -809,6 +883,8 @@
     "Fort",
     "Heritage Town",
     "Lake",
+    "Monument",
+    "Museum",
     "Temple",
     "Waterfall",
     "Wildlife"
@@ -839,7 +915,7 @@
    "state": "Punjab",
    "slug": "punjab",
    "kind": "State",
-   "count": 17,
+   "count": 40,
    "center": [
     31.05,
     75.35
@@ -847,10 +923,17 @@
    "districts": [
     "Amritsar",
     "Bathinda",
+    "Fatehgarh Sahib",
+    "Firozpur",
+    "Gujranwala Division",
+    "Gujrat Division",
+    "Gurdaspur",
+    "Hoshiarpur",
     "Jalandhar",
     "Lahore District",
     "Patiala",
     "Rupnagar",
+    "Sahibzada Ajit Singh Nagar",
     "Tarn Taran"
    ],
    "categories": [
@@ -867,7 +950,7 @@
    "state": "Rajasthan",
    "slug": "rajasthan",
    "kind": "State",
-   "count": 112,
+   "count": 119,
    "center": [
     26.6,
     73.8
@@ -878,12 +961,14 @@
     "Balotra",
     "Barmer",
     "Bharatpur",
+    "Bhilwara",
     "Bikaner",
     "Bundi",
     "Chittorgarh",
     "Churu",
     "Dausa",
     "Deeg",
+    "Didwana-Kuchaman",
     "Dungarpur",
     "Jaipur",
     "Jaisalmer",
@@ -951,7 +1036,7 @@
    "state": "Tamil Nadu",
    "slug": "tamil-nadu",
    "kind": "State",
-   "count": 20,
+   "count": 30,
    "center": [
     10.75,
     78.15
@@ -962,6 +1047,7 @@
     "Coimbatore",
     "Dharmapuri",
     "Dindigul",
+    "Erode",
     "Kanniyakumari",
     "Madurai",
     "Namakkal",
@@ -971,6 +1057,8 @@
     "Tenkasi",
     "Thanjavur",
     "Theni",
+    "Thoothukudi",
+    "Tirunelveli",
     "Tirupattur",
     "Tiruppur"
    ],
@@ -988,7 +1076,7 @@
    "state": "Telangana",
    "slug": "telangana",
    "kind": "State",
-   "count": 20,
+   "count": 50,
    "center": [
     17.85,
     79.25
@@ -996,19 +1084,30 @@
    "districts": [
     "Adilabad",
     "Bhadradri Kothagudem",
+    "Hanumakonda",
     "Hyderabad",
     "Jogulamba Gadwal",
+    "Khammam",
+    "Kumuram Bheem Asifabad",
+    "Mancherial",
+    "Medak",
     "Mulugu",
     "Nagarkurnool",
+    "Nalgonda",
+    "Nirmal",
+    "Nizamabad",
     "Rangareddy",
+    "Sangareddy",
     "Siddipet",
     "Suryapet",
     "Vikarabad",
+    "Wanaparthy",
     "Warangal",
     "Yadadri Bhuvanagiri"
    ],
    "categories": [
     "Fort",
+    "Lake",
     "Monument",
     "Museum",
     "Nature",
@@ -1050,7 +1149,7 @@
    "state": "Uttar Pradesh",
    "slug": "uttar-pradesh",
    "kind": "State",
-   "count": 20,
+   "count": 43,
    "center": [
     26.85,
     80.95
@@ -1059,24 +1158,35 @@
     "Agra",
     "Aligarh",
     "Ayodhya",
+    "Baghpat",
     "Etah",
+    "Gorakhpur",
     "Hathras",
+    "Jaunpur",
     "Jhansi",
+    "Kanpur Dehat",
     "Lakhimpur Kheri",
     "Lalitpur",
     "Lucknow",
     "Mathura",
+    "Meerut",
     "Mirzapur",
+    "Pratapgarh",
     "Prayagraj",
     "Rampur",
+    "Saharanpur",
+    "Sant Ravidas Nagar",
+    "Sonbhadra",
     "Varanasi"
    ],
    "categories": [
     "Fort",
     "Garden",
     "Heritage Town",
+    "Lake",
     "Monument",
     "Museum",
+    "Palace",
     "Temple",
     "Wildlife"
    ]
@@ -1085,7 +1195,7 @@
    "state": "Uttarakhand",
    "slug": "uttarakhand",
    "kind": "State",
-   "count": 20,
+   "count": 50,
    "center": [
     30.1,
     79.25
@@ -1094,6 +1204,7 @@
     "Almora",
     "Bageshwar",
     "Chamoli",
+    "Champawat",
     "Dehradun",
     "Haridwar",
     "Nainital",
@@ -1116,36 +1227,47 @@
    "state": "West Bengal",
    "slug": "west-bengal",
    "kind": "State",
-   "count": 20,
+   "count": 50,
    "center": [
     24.35,
     87.85
    ],
    "districts": [
+    "Alipurduar",
     "Bankura",
     "Birbhum",
     "Cooch Behar",
     "Darjeeling",
+    "Hooghly",
     "Howrah",
     "Jalpaiguri",
+    "Jalpaiguri District",
+    "Jhargram",
+    "Kalimpong",
     "Kolkata",
     "Murshidabad",
     "Nadia",
     "North 24 Parganas",
+    "Paschim Bardhaman",
+    "Paschim Medinipur",
     "Purba Bardhaman",
     "Purba Medinipur",
     "Purulia",
-    "South 24 Parganas"
+    "South 24 Parganas",
+    "Uttar Dinajpur"
    ],
    "categories": [
+    "Fort",
     "Heritage Town",
     "Hill Station",
+    "Lake",
     "Monument",
+    "Museum",
     "Nature",
     "Temple",
     "Wildlife"
    ]
   }
  ],
- "total": 916
+ "total": 1368
 }
