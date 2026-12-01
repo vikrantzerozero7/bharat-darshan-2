@@ -1,10 +1,7 @@
 {
- "done": [
-  "andhra-pradesh",
-  "arunachal-pradesh",
-  "assam"
- ],
+ "done": [],
  "in_progress": "",
  "in_progress_count": 0,
- "started": ""
+ "started": "2026-12-01T12:48:12",
+ "cycles": 1
 }

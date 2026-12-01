@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "states": [
   {
    "state": "Andaman and Nicobar Islands",
@@ -70,7 +70,7 @@
    "state": "Arunachal Pradesh",
    "slug": "arunachal-pradesh",
    "kind": "State",
-   "count": 26,
+   "count": 27,
    "center": [
     28.22,
     94.73
@@ -108,7 +108,7 @@
    "state": "Assam",
    "slug": "assam",
    "kind": "State",
-   "count": 27,
+   "count": 32,
    "center": [
     26.2,
     92.75
@@ -119,6 +119,7 @@
     "Dibrugarh",
     "Golaghat",
     "Guwahati",
+    "Hojai",
     "Jorhat",
     "Kamrup",
     "Kamrup Metropolitan",
@@ -1084,5 +1085,5 @@
    ]
   }
  ],
- "total": 742
+ "total": 748
 }
