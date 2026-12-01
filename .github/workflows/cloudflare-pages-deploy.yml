@@ -1,8 +1,8 @@
 name: Cloudflare Pages deploy
 
 # `tourism/**` badlate hi Cloudflare Pages par deploy.
-# Secrets (abhi add karne honge): CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID.
-# Project name: bharat-darshan-2
+# Secrets: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID (dono set hain).
+# Project name: bharat-darshan-2 — pehle ensure kiya jata hai, phir deploy.
 
 on:
   push:
@@ -25,6 +25,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Ensure Pages project exists
+        uses: cloudflare/wrangler-action@v3
+        # Agar project pehle se hai to command fail karegi — ignore karke deploy par aage badhte hain.
+        continue-on-error: true
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create bharat-darshan-2 --production-branch=main
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
