@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "andhra-pradesh",
- "in_progress_district": "West Godavari",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -31,7 +31,22 @@
    "Srikakulam",
    "Tirupati",
    "Visakhapatnam",
-   "Vizianagaram"
+   "Vizianagaram",
+   "West Godavari"
+  ],
+  "arunachal-pradesh": [
+   "Anjaw",
+   "Bichom",
+   "Changlang",
+   "Dibang Valley",
+   "East Kameng",
+   "East Siang",
+   "Kamle",
+   "Keyi Panyor",
+   "Kra Daadi",
+   "Kurung Kumey",
+   "Lepa Rada",
+   "Lohit"
   ]
  },
  "started": "2026-12-02T22:25:52"

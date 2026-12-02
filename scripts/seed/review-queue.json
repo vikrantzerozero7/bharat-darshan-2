@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:36:49",
+ "updated": "2026-12-02T22:38:50",
  "count": 784,
  "items": [
   {
@@ -2705,10 +2705,9 @@
    "wikidata": "Q2763748",
    "lat": 27.8775,
    "lon": 96.35917,
-   "category": "Temple",
+   "category": "Stepwell",
    "district": "Anjaw",
    "signals": [
-    "category",
     "geosearch",
     "wikipedia"
    ],
@@ -2730,9 +2729,7 @@
    "category": "Wildlife",
    "district": "Lower Dibang Valley",
    "signals": [
-    "category",
     "geosearch",
-    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-02",
