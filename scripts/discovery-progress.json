@@ -35,7 +35,7 @@
   "jammu-kashmir"
  ],
  "in_progress": "andhra-pradesh",
- "in_progress_district": "Palnadu",
+ "in_progress_district": "Prakasam",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -56,7 +56,10 @@
    "Markapuram",
    "Nandyal",
    "Nellore",
-   "NTR"
+   "NTR",
+   "Palnadu",
+   "Parvathipuram Manyam",
+   "Polavaram"
   ]
  },
  "started": "2026-11-29T22:17:06"
