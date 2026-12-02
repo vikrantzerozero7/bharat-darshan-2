@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T22:29:03",
- "count": 782,
+ "updated": "2026-12-02T22:31:48",
+ "count": 783,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -880,11 +880,10 @@
    "wikidata": "Q104867029",
    "lat": 16.93822,
    "lon": 82.07378,
-   "category": "Monument",
+   "category": "Temple",
    "district": "Kakinada",
    "signals": [
     "category",
-    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-02",
@@ -1282,6 +1281,27 @@
    "lon": 79.11028,
    "category": "Monument",
    "district": "Markapuram",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "kanaka-durga-temple",
+   "name": "Kanaka Durga Temple",
+   "wiki": "Kanaka Durga Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple",
+   "wikidata": "Q6360375",
+   "lat": 16.51903,
+   "lon": 80.62149,
+   "category": "Temple",
+   "district": "NTR",
    "signals": [
     "category",
     "wikipedia"
