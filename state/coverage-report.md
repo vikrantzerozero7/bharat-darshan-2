@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-02T21:07:03
+Generated: 2026-12-02T22:09:12
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -8,26 +8,26 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---:|---:|---:|---:|---:|---:|
 | Andhra Pradesh | 70 | 70 | 20/28 | 11 | 88 | 34/238 |
 | Arunachal Pradesh | 27 | 26 | 14/27 | 9 | 37 | 17/78 |
-| Assam | 42 | 42 | 17/35 | 7 | 26 | 18/153 |
-| Bihar | 38 | 38 | 19/34 | 10 | 23 | 22/84 |
+| Assam | 46 | 46 | 17/35 | 7 | 26 | 18/153 |
+| Bihar | 39 | 39 | 19/34 | 10 | 23 | 22/84 |
 | Chhattisgarh | 51 | 46 | 20/30 | 13 | 22 | 24/126 |
-| Goa | 51 | 51 | 3/3 | 9 | 23 | 5/6 |
-| Gujarat | 53 | 53 | 26/33 | 10 | 13 | 36/130 |
+| Goa | 53 | 53 | 3/3 | 9 | 23 | 5/6 |
+| Gujarat | 55 | 55 | 26/33 | 10 | 13 | 36/130 |
 | Haryana | 26 | 26 | 15/23 | 9 | 17 | 14/56 |
-| Himachal Pradesh | 53 | 53 | 9/10 | 6 | 15 | 15/48 |
+| Himachal Pradesh | 54 | 54 | 9/10 | 6 | 15 | 15/48 |
 | Jharkhand | 36 | 36 | 14/24 | 8 | 14 | 16/54 |
-| Karnataka | 56 | 55 | 26/29 | 9 | 54 | 30/150 |
-| Kerala | 82 | 82 | 14/14 | 9 | 12 | 15/60 |
+| Karnataka | 61 | 60 | 26/29 | 9 | 54 | 30/150 |
+| Kerala | 84 | 84 | 14/14 | 9 | 12 | 15/60 |
 | Madhya Pradesh | 103 | 100 | 38/56 | 12 | 17 | 49/247 |
-| Maharashtra | 71 | 70 | 23/35 | 6 | 51 | 39/221 |
+| Maharashtra | 71 | 70 | 23/35 | 6 | 50 | 39/221 |
 | Manipur | 19 | 19 | 9/16 | 8 | 34 | 5/35 |
 | Meghalaya | 21 | 21 | 7/12 | 8 | 34 | 8/28 |
-| Mizoram | 14 | 13 | 6/12 | 3 | 26 | 8/32 |
+| Mizoram | 19 | 18 | 6/12 | 3 | 25 | 9/32 |
 | Nagaland | 15 | 14 | 6/17 | 7 | 24 | 6/20 |
-| Odisha | 55 | 55 | 22/30 | 9 | 9 | 28/130 |
+| Odisha | 61 | 61 | 22/30 | 9 | 9 | 28/130 |
 | Punjab | 40 | 40 | 14/14 | 7 | 13 | 13/49 |
-| Rajasthan | 118 | 115 | 31/49 | 15 | 12 | 41/285 |
-| Sikkim | 19 | 19 | 4/6 | 8 | 26 | 6/6 |
+| Rajasthan | 119 | 116 | 31/49 | 15 | 12 | 41/285 |
+| Sikkim | 20 | 20 | 4/6 | 8 | 26 | 6/6 |
 | Tamil Nadu | 30 | 30 | 19/38 | 7 | 16 | 20/99 |
 | Telangana | 62 | 62 | 22/31 | 10 | 13 | 23/81 |
 | Tripura | 15 | 15 | 6/8 | 7 | 30 | 6/12 |
@@ -352,17 +352,17 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Mumba Devi Temple | Mumbai | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Sion Hillock Fort | Mumbai City | Fort | category, geosearch, hiwiki, wikidata, wikipedia |
-| Amruteshwar Temple | Ahilyanagar | Temple | category, geosearch, wikidata, wikipedia |
-| Anjanvel Fort | Ratnagiri | Fort | category, geosearch, wikidata, wikipedia |
+| Sion Hillock Fort | Mumbai Suburban | Fort | category, geosearch, hiwiki, wikidata, wikipedia |
+| Amruteshwar Temple | Ahilyanagar District | Temple | category, geosearch, wikidata, wikipedia |
 | Riwa Fort | — | Fort | category, hiwiki, wikidata, wikipedia |
 | Shri Dev Rameshwar Temple | — | Temple | category, hiwiki, wikidata, wikipedia |
-| Bahadur Fort | — | Fort | category, wikidata, wikipedia |
 | Birla Mandir, Shahad | — | Temple | category, wikidata, wikipedia |
 | Changdeva Temple | — | Temple | category, wikidata, wikipedia |
 | Gambhirgad | — | Fort | category, wikidata, wikipedia |
 | Hargad Fort | — | Fort | category, wikidata, wikipedia |
 | Jamalapuram Temple | — | Temple | hiwiki, wikidata, wikipedia |
+| 2004 Jalna Mosque bomb attack | Jalna | Monument | geosearch, wikipedia |
+| Aga Khan's Maqbara | Mumbai Suburban | Dargah | geosearch, wikipedia |
 
 ## Manipur
 
@@ -468,11 +468,11 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Badaghagara Waterfall | Kendujhar | Waterfall | category, geosearch, hiwiki, wikidata, wikipedia |
 | Sanaghagara Waterfall | Kendujhar | Waterfall | category, geosearch, hiwiki, wikidata, wikipedia |
-| Chateshwar Temple | Cuttack | Temple | category, geosearch, wikidata, wikipedia |
 | Chintamanisvara Siva Temple | Khordha | Temple | geosearch, hiwiki, wikidata, wikipedia |
 | Dhabaleswar Temple | Cuttack | Temple | category, geosearch, wikidata, wikipedia |
 | Sisupalgarh | Khordha | Fort | category, geosearch, wikidata, wikipedia |
 | Gupteswar Cave | — | Monument | category, hiwiki, wikidata, wikipedia |
+| Chateshwar Temple | — | Temple | category, wikidata, wikipedia |
 | Lakhmi Varaha Temple | — | Temple | category, wikidata, wikipedia |
 | Madhava Temple | — | Temple | category, wikidata, wikipedia |
 

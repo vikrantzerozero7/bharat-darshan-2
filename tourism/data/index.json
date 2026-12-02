@@ -111,7 +111,7 @@
    "state": "Assam",
    "slug": "assam",
    "kind": "State",
-   "count": 42,
+   "count": 46,
    "center": [
     26.2,
     92.75
@@ -149,7 +149,7 @@
    "state": "Bihar",
    "slug": "bihar",
    "kind": "State",
-   "count": 38,
+   "count": 39,
    "center": [
     25.65,
     85.35
@@ -309,7 +309,7 @@
    "state": "Goa",
    "slug": "goa",
    "kind": "State",
-   "count": 51,
+   "count": 53,
    "center": [
     15.4,
     74.05
@@ -335,7 +335,7 @@
    "state": "Gujarat",
    "slug": "gujarat",
    "kind": "State",
-   "count": 53,
+   "count": 55,
    "center": [
     22.3,
     71.4
@@ -423,7 +423,7 @@
    "state": "Himachal Pradesh",
    "slug": "himachal-pradesh",
    "kind": "State",
-   "count": 53,
+   "count": 54,
    "center": [
     31.65,
     77.35
@@ -527,7 +527,7 @@
    "state": "Karnataka",
    "slug": "karnataka",
    "kind": "State",
-   "count": 56,
+   "count": 61,
    "center": [
     15.3,
     76.5
@@ -576,7 +576,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 82,
+   "count": 84,
    "center": [
     10.55,
     76.2
@@ -804,7 +804,7 @@
    "state": "Mizoram",
    "slug": "mizoram",
    "kind": "State",
-   "count": 14,
+   "count": 19,
    "center": [
     22.9,
     92.8
@@ -854,7 +854,7 @@
    "state": "Odisha",
    "slug": "odisha",
    "kind": "State",
-   "count": 55,
+   "count": 61,
    "center": [
     20.15,
     84.45
@@ -955,7 +955,7 @@
    "state": "Rajasthan",
    "slug": "rajasthan",
    "kind": "State",
-   "count": 118,
+   "count": 119,
    "center": [
     26.6,
     73.8
@@ -1015,7 +1015,7 @@
    "state": "Sikkim",
    "slug": "sikkim",
    "kind": "State",
-   "count": 19,
+   "count": 20,
    "center": [
     27.6,
     88.5
@@ -1272,5 +1272,5 @@
    ]
   }
  ],
- "total": 1504
+ "total": 1534
 }

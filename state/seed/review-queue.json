@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T20:57:05",
- "count": 783,
+ "updated": "2026-12-02T22:05:03",
+ "count": 781,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -9100,28 +9100,6 @@
   },
   {
    "state": "maharashtra",
-   "slug": "bahadur-fort",
-   "name": "Bahadur Fort",
-   "wiki": "Bahadur Fort",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Bahadur_Fort",
-   "wikidata": "Q76834606",
-   "lat": 18.50795,
-   "lon": 74.70413,
-   "category": "Fort",
-   "district": "",
-   "signals": [
-    "category",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "state": "maharashtra",
    "slug": "birla-mandir-shahad",
    "name": "Birla Mandir, Shahad",
    "wiki": "Birla Mandir, Shahad",
@@ -9286,7 +9264,7 @@
    "lat": 19.51774,
    "lon": 73.72298,
    "category": "Temple",
-   "district": "Ahilyanagar",
+   "district": "Ahilyanagar District",
    "signals": [
     "category",
     "geosearch",
@@ -9619,30 +9597,6 @@
   },
   {
    "state": "maharashtra",
-   "slug": "sion-hillock-fort",
-   "name": "Sion Hillock Fort",
-   "wiki": "Sion Hillock Fort",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Sion_Hillock_Fort",
-   "wikidata": "Q7525357",
-   "lat": 19.0467,
-   "lon": 72.8677,
-   "category": "Fort",
-   "district": "Mumbai City",
-   "signals": [
-    "category",
-    "geosearch",
-    "hiwiki",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-25"
-  },
-  {
-   "state": "maharashtra",
    "slug": "walkeshwar-temple",
    "name": "Walkeshwar Temple",
    "wiki": "Walkeshwar Temple",
@@ -9958,18 +9912,40 @@
   },
   {
    "state": "maharashtra",
-   "slug": "anjanvel-fort",
-   "name": "Anjanvel Fort",
-   "wiki": "Anjanvel Fort",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Anjanvel_Fort",
-   "wikidata": "Q38251240",
-   "lat": 17.57147,
-   "lon": 73.15181,
+   "slug": "siddhivinayak-temple-mumbai",
+   "name": "Siddhivinayak Temple, Mumbai",
+   "wiki": "Siddhivinayak Temple, Mumbai",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Siddhivinayak_Temple,_Mumbai",
+   "wikidata": "Q13115097",
+   "lat": 19.01692,
+   "lon": 72.830409,
+   "category": "Temple",
+   "district": "Mumbai Suburban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-11-25",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "sion-hillock-fort",
+   "name": "Sion Hillock Fort",
+   "wiki": "Sion Hillock Fort",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sion_Hillock_Fort",
+   "wikidata": "Q7525357",
+   "lat": 19.0467,
+   "lon": 72.8677,
    "category": "Fort",
-   "district": "Ratnagiri",
+   "district": "Mumbai Suburban",
    "signals": [
     "category",
     "geosearch",
+    "hiwiki",
     "wikidata",
     "wikipedia"
    ],
@@ -9977,7 +9953,7 @@
    "reasons": [
     "no reusable photo"
    ],
-   "firstSeen": "2026-12-02"
+   "firstSeen": "2026-11-25"
   },
   {
    "state": "maharashtra",
@@ -12157,27 +12133,6 @@
   },
   {
    "state": "mizoram",
-   "slug": "tipaimukh-dam",
-   "name": "Tipaimukh Dam",
-   "wiki": "Tipaimukh Dam",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Tipaimukh_Dam",
-   "wikidata": "Q2884997",
-   "lat": 24.23472,
-   "lon": 93.02028,
-   "category": "Lake",
-   "district": "Aizawl",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "state": "mizoram",
    "slug": "tlawng-dam",
    "name": "Tlawng Dam",
    "wiki": "Tlawng Dam",
@@ -12701,6 +12656,28 @@
   },
   {
    "state": "odisha",
+   "slug": "chateshwar-temple",
+   "name": "Chateshwar Temple",
+   "wiki": "Chateshwar Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chateshwar_Temple",
+   "wikidata": "Q5087591",
+   "lat": 20.50335,
+   "lon": 86.04864,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "category",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "odisha",
    "slug": "gupteswar-cave",
    "name": "Gupteswar Cave",
    "wiki": "Gupteswar Cave",
@@ -12757,29 +12734,6 @@
    "district": "",
    "signals": [
     "category",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "state": "odisha",
-   "slug": "chateshwar-temple",
-   "name": "Chateshwar Temple",
-   "wiki": "Chateshwar Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Chateshwar_Temple",
-   "wikidata": "Q5087591",
-   "lat": 20.50335,
-   "lon": 86.04864,
-   "category": "Temple",
-   "district": "Cuttack",
-   "signals": [
-    "category",
-    "geosearch",
     "wikidata",
     "wikipedia"
    ],

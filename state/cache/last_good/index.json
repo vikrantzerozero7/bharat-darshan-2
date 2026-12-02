@@ -29,35 +29,37 @@
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
    "kind": "State",
-   "count": 35,
+   "count": 70,
    "center": [
     15.91,
     79.6
    ],
    "districts": [
     "Alluri Sitharama Raju",
-    "Anantapuramu District",
+    "Anakapalli",
+    "Anantapur",
     "Annamayya",
+    "Bapatla",
+    "Chittoor",
     "Eluru",
     "Kadapa",
-    "Kakinada District",
-    "Kurnool District",
+    "Kakinada",
+    "Kurnool",
     "Markapuram",
     "NTR",
-    "NTR District",
     "Nandyal",
-    "Nandyal District",
-    "Palnadu District",
-    "Sri Sathya Sai District",
+    "Palnadu",
+    "Prakasam",
+    "Sri Sathya Sai",
     "Srikakulam",
     "Tirupati",
-    "Tirupati District",
     "Visakhapatnam",
-    "Visakhapatnam District"
+    "Vizianagaram"
    ],
    "categories": [
     "Cave",
     "Fort",
+    "Garden",
     "Hill Station",
     "Lake",
     "Monument",
@@ -79,7 +81,7 @@
    ],
    "districts": [
     "Changlang",
-    "East Siang district",
+    "East Siang",
     "Kra Daadi",
     "Lohit",
     "Lower Dibang Valley",
@@ -90,8 +92,7 @@
     "Papum Pare",
     "Shi Yomi",
     "Tawang",
-    "Tawang district",
-    "Upper Siang district",
+    "Upper Siang",
     "West Kameng"
    ],
    "categories": [
@@ -110,7 +111,7 @@
    "state": "Assam",
    "slug": "assam",
    "kind": "State",
-   "count": 47,
+   "count": 42,
    "center": [
     26.2,
     92.75
@@ -148,7 +149,7 @@
    "state": "Bihar",
    "slug": "bihar",
    "kind": "State",
-   "count": 39,
+   "count": 38,
    "center": [
     25.65,
     85.35
@@ -226,7 +227,7 @@
     "Dhamtari",
     "Durg",
     "Gariaband",
-    "Janjgir-Champa",
+    "Janjgir–Champa",
     "Kabirdham",
     "Kanker",
     "Korba",
@@ -307,7 +308,7 @@
    "state": "Goa",
    "slug": "goa",
    "kind": "State",
-   "count": 54,
+   "count": 51,
    "center": [
     15.4,
     74.05
@@ -333,7 +334,7 @@
    "state": "Gujarat",
    "slug": "gujarat",
    "kind": "State",
-   "count": 55,
+   "count": 53,
    "center": [
     22.3,
     71.4
@@ -421,7 +422,7 @@
    "state": "Himachal Pradesh",
    "slug": "himachal-pradesh",
    "kind": "State",
-   "count": 54,
+   "count": 53,
    "center": [
     31.65,
     77.35
@@ -461,16 +462,15 @@
     "Baramulla",
     "Budgam",
     "Ganderbal",
-    "Jammu district",
-    "Kathua district",
+    "Jammu",
+    "Kathua",
     "Kishtwar",
     "Kulgam",
     "Pulwama",
     "Reasi",
-    "Reasi district",
-    "Samba district",
+    "Samba",
     "Srinagar",
-    "Udhampur district"
+    "Udhampur"
    ],
    "categories": [
     "Fort",
@@ -524,7 +524,7 @@
    "state": "Karnataka",
    "slug": "karnataka",
    "kind": "State",
-   "count": 61,
+   "count": 56,
    "center": [
     15.3,
     76.5
@@ -573,7 +573,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 84,
+   "count": 82,
    "center": [
     10.55,
     76.2
@@ -616,9 +616,8 @@
     77.6
    ],
    "districts": [
-    "Kargil district",
-    "Leh",
-    "Leh district"
+    "Kargil",
+    "Leh"
    ],
    "categories": [
     "Heritage Town",
@@ -699,7 +698,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 71,
+   "count": 65,
    "center": [
     18.8,
     77.0
@@ -716,7 +715,6 @@
     "Latur",
     "Mumbai",
     "Mumbai City",
-    "Mumbai Suburban",
     "Nagpur",
     "Nanded",
     "Nashik",
@@ -749,14 +747,13 @@
    ],
    "districts": [
     "Bishnupur",
-    "Bishnupur district",
     "Imphal East",
     "Imphal West",
-    "Kakching district",
+    "Kakching",
     "Senapati",
     "Tamenglong",
     "Tengnoupal",
-    "Thoubal district",
+    "Thoubal",
     "Ukhrul"
    ],
    "categories": [
@@ -803,7 +800,7 @@
    "state": "Mizoram",
    "slug": "mizoram",
    "kind": "State",
-   "count": 19,
+   "count": 14,
    "center": [
     22.9,
     92.8
@@ -835,7 +832,7 @@
     "Chümoukedima",
     "Dimapur",
     "Kohima",
-    "Meluri district",
+    "Meluri",
     "Mokokchung",
     "Phek"
    ],
@@ -853,7 +850,7 @@
    "state": "Odisha",
    "slug": "odisha",
    "kind": "State",
-   "count": 61,
+   "count": 55,
    "center": [
     20.15,
     84.45
@@ -904,7 +901,7 @@
     77.75
    ],
    "districts": [
-    "Karaikal District",
+    "Karaikal",
     "Puducherry"
    ],
    "categories": [
@@ -934,7 +931,7 @@
     "Gurdaspur",
     "Hoshiarpur",
     "Jalandhar",
-    "Lahore District",
+    "Lahore",
     "Patiala",
     "Rupnagar",
     "Sahibzada Ajit Singh Nagar",
@@ -954,7 +951,7 @@
    "state": "Rajasthan",
    "slug": "rajasthan",
    "kind": "State",
-   "count": 120,
+   "count": 118,
    "center": [
     26.6,
     73.8
@@ -1014,7 +1011,7 @@
    "state": "Sikkim",
    "slug": "sikkim",
    "kind": "State",
-   "count": 20,
+   "count": 19,
    "center": [
     27.6,
     88.5
@@ -1052,7 +1049,7 @@
     "Dharmapuri",
     "Dindigul",
     "Erode",
-    "Kanniyakumari",
+    "Kanyakumari",
     "Madurai",
     "Namakkal",
     "Nilgiris",
@@ -1063,7 +1060,7 @@
     "Theni",
     "Thoothukudi",
     "Tirunelveli",
-    "Tirupattur",
+    "Tirupathur",
     "Tiruppur"
    ],
    "categories": [
@@ -1088,11 +1085,11 @@
    "districts": [
     "Adilabad",
     "Bhadradri Kothagudem",
-    "Hanumakonda",
+    "Hanamkonda",
     "Hyderabad",
     "Jogulamba Gadwal",
     "Khammam",
-    "Kumuram Bheem Asifabad",
+    "Komaram Bheem Asifabad",
     "Mancherial",
     "Medak",
     "Mulugu",
@@ -1101,7 +1098,6 @@
     "Nirmal",
     "Nizamabad",
     "Ranga Reddy",
-    "Rangareddy",
     "Sangareddy",
     "Siddipet",
     "Suryapet",
@@ -1135,7 +1131,6 @@
    "districts": [
     "Gomati",
     "North Tripura",
-    "Sepahijala",
     "Sipahijala",
     "South Tripura",
     "Unakoti",
@@ -1164,7 +1159,7 @@
     "Agra",
     "Aligarh",
     "Ayodhya",
-    "Baghpat",
+    "Bagpat",
     "Etah",
     "Gorakhpur",
     "Hathras",
@@ -1247,7 +1242,6 @@
     "Hooghly",
     "Howrah",
     "Jalpaiguri",
-    "Jalpaiguri District",
     "Jhargram",
     "Kalimpong",
     "Kolkata",
@@ -1259,7 +1253,6 @@
     "Purba Bardhaman",
     "Purba Medinipur",
     "Purulia",
-    "South 24 Parganas",
     "Uttar Dinajpur"
    ],
    "categories": [
@@ -1275,5 +1268,5 @@
    ]
   }
  ],
- "total": 1480
+ "total": 1476
 }

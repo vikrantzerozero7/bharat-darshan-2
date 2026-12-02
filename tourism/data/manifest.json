@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-02T21:08:46+0000",
+ "generatedAt": "2026-12-02T22:11:10+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 1504,
-  "photos": 1484,
+  "places": 1534,
+  "photos": 1514,
   "states": 35,
-  "reviewQueue": 782,
+  "reviewQueue": 780,
   "districtsCovered": 488,
   "districtsReference": 768
  },
@@ -27,16 +27,16 @@
   {
    "slug": "assam",
    "state": "Assam",
-   "count": 42,
-   "photos": 42,
-   "sha256": "0ade0195bb26b089"
+   "count": 46,
+   "photos": 46,
+   "sha256": "bbe094d4e58b47eb"
   },
   {
    "slug": "bihar",
    "state": "Bihar",
-   "count": 38,
-   "photos": 38,
-   "sha256": "11678fa325b94fed"
+   "count": 39,
+   "photos": 39,
+   "sha256": "a77f9ab8669d1af9"
   },
   {
    "slug": "chhattisgarh",
@@ -48,16 +48,16 @@
   {
    "slug": "goa",
    "state": "Goa",
-   "count": 51,
-   "photos": 51,
-   "sha256": "d666f1116cc67985"
+   "count": 53,
+   "photos": 53,
+   "sha256": "d54b7301be7ebd30"
   },
   {
    "slug": "gujarat",
    "state": "Gujarat",
-   "count": 53,
-   "photos": 53,
-   "sha256": "31cc279430232b3f"
+   "count": 55,
+   "photos": 55,
+   "sha256": "f68b6b8c8ff7e2a7"
   },
   {
    "slug": "haryana",
@@ -69,9 +69,9 @@
   {
    "slug": "himachal-pradesh",
    "state": "Himachal Pradesh",
-   "count": 53,
-   "photos": 53,
-   "sha256": "87ab363b79810f31"
+   "count": 54,
+   "photos": 54,
+   "sha256": "fc2dd418e5b2c370"
   },
   {
    "slug": "jharkhand",
@@ -83,16 +83,16 @@
   {
    "slug": "karnataka",
    "state": "Karnataka",
-   "count": 56,
-   "photos": 55,
-   "sha256": "c63eb4d13db65c52"
+   "count": 61,
+   "photos": 60,
+   "sha256": "6d3d2085bf479c39"
   },
   {
    "slug": "kerala",
    "state": "Kerala",
-   "count": 82,
-   "photos": 82,
-   "sha256": "93b5f2f4da074b79"
+   "count": 84,
+   "photos": 84,
+   "sha256": "8d75dda5c3f015e4"
   },
   {
    "slug": "madhya-pradesh",
@@ -106,7 +106,7 @@
    "state": "Maharashtra",
    "count": 71,
    "photos": 70,
-   "sha256": "2287a1acebcb0b2f"
+   "sha256": "b9244ffa4e402866"
   },
   {
    "slug": "manipur",
@@ -125,9 +125,9 @@
   {
    "slug": "mizoram",
    "state": "Mizoram",
-   "count": 14,
-   "photos": 13,
-   "sha256": "ef4f2ca54666d3c4"
+   "count": 19,
+   "photos": 18,
+   "sha256": "b701574a9ba95443"
   },
   {
    "slug": "nagaland",
@@ -139,9 +139,9 @@
   {
    "slug": "odisha",
    "state": "Odisha",
-   "count": 55,
-   "photos": 55,
-   "sha256": "469a2e5988963918"
+   "count": 61,
+   "photos": 61,
+   "sha256": "f5f455895fb85b6f"
   },
   {
    "slug": "punjab",
@@ -153,16 +153,16 @@
   {
    "slug": "rajasthan",
    "state": "Rajasthan",
-   "count": 118,
-   "photos": 115,
-   "sha256": "15787046862da2c9"
+   "count": 119,
+   "photos": 116,
+   "sha256": "ae65c14641b388af"
   },
   {
    "slug": "sikkim",
    "state": "Sikkim",
-   "count": 19,
-   "photos": 19,
-   "sha256": "571d314824847d4c"
+   "count": 20,
+   "photos": 20,
+   "sha256": "a094ac2d1184c2a9"
   },
   {
    "slug": "tamil-nadu",
@@ -190,7 +190,7 @@
    "state": "Uttar Pradesh",
    "count": 49,
    "photos": 48,
-   "sha256": "226622ad6ce6ed50"
+   "sha256": "a5cfd3f9a9f2de36"
   },
   {
    "slug": "uttarakhand",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-02T21:08:46+0000",
-  "added": 63,
-  "removed": 36,
-  "updated": 500,
-  "photosBefore": 1436,
-  "photosAfter": 1484
+  "at": "2026-12-02T22:11:10+0000",
+  "added": 58,
+  "removed": 0,
+  "updated": 304,
+  "photosBefore": 1457,
+  "photosAfter": 1514
  }
 }

@@ -66,7 +66,7 @@
    "addedAt": "2026-11-16"
   }
  ],
- "updated": "2026-12-02T20:54:02",
+ "updated": "2026-12-02T22:02:01",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -542,32 +542,6 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/St._Cajetan_Church",
    "wikidata": "Q20053751",
    "source": "Tourist attractions in North Goa district",
-   "addedAt": "2026-12-02"
-  },
-  {
-   "parent": "goa-panaji",
-   "parentName": "Panaji",
-   "name": "Adil Shah Palace",
-   "lat": 15.50002,
-   "lon": 73.82993,
-   "category": "Palace",
-   "distanceKm": 0.26,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Adil_Shah_Palace",
-   "wikidata": "Q139676426",
-   "source": "Wikidata",
-   "addedAt": "2026-12-02"
-  },
-  {
-   "parent": "goa-panaji",
-   "parentName": "Panaji",
-   "name": "Our Lady of the Immaculate Conception Church",
-   "lat": 15.49833,
-   "lon": 73.82944,
-   "category": "Monument",
-   "distanceKm": 0.19,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Immaculate_Conception_Church,_Goa",
-   "wikidata": "Q7111015",
-   "source": "Wikidata",
    "addedAt": "2026-12-02"
   },
   {
@@ -1477,13 +1451,13 @@
    "addedAt": "2026-11-30"
   },
   {
-   "parent": "sikkim-tashi-namgyal-academy",
-   "parentName": "Tashi Namgyal Academy",
+   "parent": "sikkim-gangtok",
+   "parentName": "Gangtok",
    "name": "Enchey Monastery",
    "lat": 27.33583,
    "lon": 88.61917,
    "category": "Hill Station",
-   "distanceKm": 0.33,
+   "distanceKm": 0.65,
    "wikiUrl": "https://en.wikipedia.org/wiki/Enchey_Monastery",
    "wikidata": "Q5375417",
    "source": "Gangtok",
