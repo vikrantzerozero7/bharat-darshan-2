@@ -1,6 +1,138 @@
 {
  "entries": [
   {
+   "at": "2026-12-02T22:42:41+0000",
+   "added": 15,
+   "removed": 0,
+   "updated": 37,
+   "photosBefore": 1528,
+   "photosAfter": 1543,
+   "addedList": [
+    {
+     "id": "andhra-pradesh-andhra-shiridi",
+     "name": "Andhra Shiridi",
+     "state": "Andhra Pradesh",
+     "category": "Temple",
+     "district": "East Godavari",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-andhra-pradesh-secretariat",
+     "name": "Andhra Pradesh Secretariat",
+     "state": "Andhra Pradesh",
+     "category": "Monument",
+     "district": "Guntur",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-jinnah-tower",
+     "name": "Jinnah Tower",
+     "state": "Andhra Pradesh",
+     "category": "Monument",
+     "district": "Guntur",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-lakshmi-narasimha-temple-mangalagiri",
+     "name": "Lakshmi Narasimha Temple, Mangalagiri",
+     "state": "Andhra Pradesh",
+     "category": "Temple",
+     "district": "Guntur",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-undavalli-caves",
+     "name": "Undavalli Caves",
+     "state": "Andhra Pradesh",
+     "category": "Monument",
+     "district": "Guntur",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-vinukonda",
+     "name": "Vinukonda",
+     "state": "Andhra Pradesh",
+     "category": "Monument",
+     "district": "Palnadu",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-gambheeram-reservoir",
+     "name": "Gambheeram Reservoir",
+     "state": "Andhra Pradesh",
+     "category": "Lake",
+     "district": "Visakhapatnam",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-hawa-mahal-visakhapatnam",
+     "name": "Hawa Mahal, Visakhapatnam",
+     "state": "Andhra Pradesh",
+     "category": "Monument",
+     "district": "Visakhapatnam",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-ins-dega",
+     "name": "INS Dega",
+     "state": "Andhra Pradesh",
+     "category": "Monument",
+     "district": "Visakhapatnam",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-ins-kursura",
+     "name": "INS Kursura",
+     "state": "Andhra Pradesh",
+     "category": "Museum",
+     "district": "Visakhapatnam",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-indira-gandhi-zoological-park",
+     "name": "Indira Gandhi Zoological Park",
+     "state": "Andhra Pradesh",
+     "category": "Garden",
+     "district": "Visakhapatnam",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-kailasagiri",
+     "name": "Kailasagiri",
+     "state": "Andhra Pradesh",
+     "category": "Garden",
+     "district": "Visakhapatnam",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-ksheerarama",
+     "name": "Ksheerarama",
+     "state": "Andhra Pradesh",
+     "category": "Temple",
+     "district": "West Godavari",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-sivadevuni-chikkala",
+     "name": "Sivadevuni Chikkala",
+     "state": "Andhra Pradesh",
+     "category": "Temple",
+     "district": "West Godavari",
+     "auto": true
+    },
+    {
+     "id": "andhra-pradesh-somarama",
+     "name": "Somarama",
+     "state": "Andhra Pradesh",
+     "category": "Temple",
+     "district": "West Godavari",
+     "auto": true
+    }
+   ],
+   "removedList": [],
+   "durationSec": 827.9
+  },
+  {
    "at": "2026-12-02T22:27:48+0000",
    "added": 14,
    "removed": 0,
@@ -4664,5 +4796,5 @@
    "durationSec": 193.1
   }
  ],
- "updated": "2026-12-02T22:27:48+0000"
+ "updated": "2026-12-02T22:42:41+0000"
 }
