@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T22:33:39",
- "count": 783,
+ "updated": "2026-12-02T22:36:49",
+ "count": 784,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -1946,6 +1946,48 @@
   },
   {
    "state": "andhra-pradesh",
+   "slug": "lic-building-visakhapatnam",
+   "name": "LIC Building, Visakhapatnam",
+   "wiki": "LIC Building, Visakhapatnam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/LIC_Building,_Visakhapatnam",
+   "wikidata": "Q48726986",
+   "lat": 17.72262,
+   "lon": 83.30354,
+   "category": "Monument",
+   "district": "Visakhapatnam",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "meghadri-gedda-reservoir",
+   "name": "Meghadri Gedda Reservoir",
+   "wiki": "Meghadri Gedda Reservoir",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Meghadri_Gedda_Reservoir",
+   "wikidata": "Q48729346",
+   "lat": 17.77138,
+   "lon": 83.18377,
+   "category": "Lake",
+   "district": "Visakhapatnam",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
    "slug": "bobbili-fort",
    "name": "Bobbili Fort",
    "wiki": "Bobbili Fort",
@@ -2017,27 +2059,6 @@
    "lat": 18.16791,
    "lon": 83.49506,
    "category": "Temple",
-   "district": "Vizianagaram",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "state": "andhra-pradesh",
-   "slug": "vizianagaram-estate",
-   "name": "Vizianagaram Estate",
-   "wiki": "Vizianagaram Estate",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Vizianagaram_Estate",
-   "wikidata": "Q7938018",
-   "lat": 18.11667,
-   "lon": 83.41667,
-   "category": "Monument",
    "district": "Vizianagaram",
    "signals": [
     "category",

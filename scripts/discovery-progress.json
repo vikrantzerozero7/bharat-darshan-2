@@ -1,7 +1,7 @@
 {
  "done": [],
  "in_progress": "andhra-pradesh",
- "in_progress_district": "Visakhapatnam",
+ "in_progress_district": "West Godavari",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -29,7 +29,9 @@
    "Prakasam",
    "Sri Sathya Sai",
    "Srikakulam",
-   "Tirupati"
+   "Tirupati",
+   "Visakhapatnam",
+   "Vizianagaram"
   ]
  },
  "started": "2026-12-02T22:25:52"
