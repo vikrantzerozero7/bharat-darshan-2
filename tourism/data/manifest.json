@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-02T22:11:10+0000",
+ "generatedAt": "2026-12-02T22:27:48+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 1534,
-  "photos": 1514,
+  "places": 1548,
+  "photos": 1528,
   "states": 35,
-  "reviewQueue": 780,
-  "districtsCovered": 488,
+  "reviewQueue": 781,
+  "districtsCovered": 489,
   "districtsReference": 768
  },
  "states": [
@@ -50,7 +50,7 @@
    "state": "Goa",
    "count": 53,
    "photos": 53,
-   "sha256": "d54b7301be7ebd30"
+   "sha256": "e2afdff604f81193"
   },
   {
    "slug": "gujarat",
@@ -104,9 +104,9 @@
   {
    "slug": "maharashtra",
    "state": "Maharashtra",
-   "count": 71,
-   "photos": 70,
-   "sha256": "b9244ffa4e402866"
+   "count": 77,
+   "photos": 76,
+   "sha256": "1922f50b126670d1"
   },
   {
    "slug": "manipur",
@@ -162,7 +162,7 @@
    "state": "Sikkim",
    "count": 20,
    "photos": 20,
-   "sha256": "a094ac2d1184c2a9"
+   "sha256": "3fe6da9607fd9d51"
   },
   {
    "slug": "tamil-nadu",
@@ -174,9 +174,9 @@
   {
    "slug": "telangana",
    "state": "Telangana",
-   "count": 62,
-   "photos": 62,
-   "sha256": "3c4a99609109ad5b"
+   "count": 63,
+   "photos": 63,
+   "sha256": "042360ec7082b497"
   },
   {
    "slug": "tripura",
@@ -188,9 +188,9 @@
   {
    "slug": "uttar-pradesh",
    "state": "Uttar Pradesh",
-   "count": 49,
-   "photos": 48,
-   "sha256": "a5cfd3f9a9f2de36"
+   "count": 50,
+   "photos": 49,
+   "sha256": "2cf5f0926c79acaf"
   },
   {
    "slug": "uttarakhand",
@@ -202,9 +202,9 @@
   {
    "slug": "west-bengal",
    "state": "West Bengal",
-   "count": 62,
-   "photos": 61,
-   "sha256": "d7f235c6f6fabcf8"
+   "count": 68,
+   "photos": 67,
+   "sha256": "6651a5c893eae2ca"
   },
   {
    "slug": "andaman-nicobar",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-02T22:11:10+0000",
-  "added": 58,
+  "at": "2026-12-02T22:27:48+0000",
+  "added": 14,
   "removed": 0,
-  "updated": 304,
-  "photosBefore": 1457,
-  "photosAfter": 1514
+  "updated": 92,
+  "photosBefore": 1514,
+  "photosAfter": 1528
  }
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:09:12",
+ "generatedAt": "2026-12-02T22:26:03",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -6229,30 +6229,30 @@
   "maharashtra": {
    "state": "Maharashtra",
    "slug": "maharashtra",
-   "places": 71,
-   "photos": 70,
+   "places": 77,
+   "photos": 76,
    "districtsCovered": 23,
    "districtsReference": 35,
    "districts": {
-    "Pune": 9,
+    "Pune": 12,
     "Thane": 9,
+    "Raigad": 7,
     "Nashik": 6,
-    "Raigad": 6,
     "Ahilyanagar": 5,
+    "Satara": 5,
     "Chhatrapati Sambhajinagar": 4,
     "Palghar": 4,
     "Ratnagiri": 4,
-    "Satara": 4,
     "Dharashiv": 3,
     "Kolhapur": 3,
     "Mumbai": 2,
     "Mumbai City": 2,
+    "Mumbai Suburban": 2,
     "Akola": 1,
     "Buldhana": 1,
     "Chandrapur": 1,
     "Dhule": 1,
     "Latur": 1,
-    "Mumbai Suburban": 1,
     "Nagpur": 1,
     "Nanded": 1,
     "Sindhudurg": 1,
@@ -6283,8 +6283,8 @@
     "Mumbai"
    ],
    "categories": {
-    "Fort": 32,
-    "Temple": 31,
+    "Fort": 37,
+    "Temple": 32,
     "Monument": 3,
     "Cave": 2,
     "Hill Station": 2,
@@ -6304,14 +6304,14 @@
    ],
    "matrix": {
     "Fort": {
-     "Raigad": 5,
+     "Pune": 7,
+     "Raigad": 6,
      "Thane": 5,
      "Ahilyanagar": 4,
-     "Pune": 4,
      "Nashik": 3,
      "Palghar": 3,
+     "Satara": 3,
      "Dharashiv": 2,
-     "Satara": 2,
      "Akola": 1,
      "Latur": 1,
      "Nanded": 1,
@@ -6324,12 +6324,12 @@
      "Ratnagiri": 3,
      "Chhatrapati Sambhajinagar": 2,
      "Mumbai City": 2,
+     "Mumbai Suburban": 2,
      "Nashik": 2,
      "Ahilyanagar": 1,
      "Buldhana": 1,
      "Dharashiv": 1,
      "Dhule": 1,
-     "Mumbai Suburban": 1,
      "Nagpur": 1,
      "Palghar": 1,
      "Raigad": 1,
@@ -6356,9 +6356,9 @@
     "cellDeg": 0.5,
     "totalCells": 221,
     "cellsWithPlaces": 39,
-    "cellsWithCandidates": 44
+    "cellsWithCandidates": 45
    },
-   "reviewQueue": 50,
+   "reviewQueue": 51,
    "famousGaps": [
     {
      "name": "Mumba Devi Temple",
@@ -6381,7 +6381,7 @@
     },
     {
      "name": "Sion Hillock Fort",
-     "district": "Mumbai Suburban",
+     "district": "Mumbai City",
      "category": "Fort",
      "reasons": [
       "no reusable photo"
@@ -6400,7 +6400,7 @@
     },
     {
      "name": "Amruteshwar Temple",
-     "district": "Ahilyanagar District",
+     "district": "Ahilyanagar",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
@@ -6415,6 +6415,24 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Amruteshwar_Temple",
      "lat": 19.51774,
      "lon": 73.72298
+    },
+    {
+     "name": "Anjanvel Fort",
+     "district": "Ratnagiri",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 8,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anjanvel_Fort",
+     "lat": 17.57147,
+     "lon": 73.15181
     },
     {
      "name": "Riwa Fort",
@@ -6451,6 +6469,23 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Shri_Dev_Rameshwar_Temple",
      "lat": 16.07444,
      "lon": 73.66861
+    },
+    {
+     "name": "Bahadur Fort",
+     "district": "",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bahadur_Fort",
+     "lat": 18.50795,
+     "lon": 74.70413
     },
     {
      "name": "Birla Mandir, Shahad",
@@ -6824,38 +6859,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Kadeshwari_Devi_Temple",
      "lat": 19.04244444,
      "lon": 72.81981667
-    },
-    {
-     "name": "Kali Masjid, Jalna",
-     "district": "Jalna",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kali_Masjid,_Jalna",
-     "lat": 19.8403,
-     "lon": 75.8764
-    },
-    {
-     "name": "Kanheri Caves",
-     "district": "Thane",
-     "category": "Cave",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kanheri_Caves",
-     "lat": 19.20833333,
-     "lon": 72.90638889
     }
    ]
   },
@@ -8111,7 +8114,7 @@
     "cellsWithPlaces": 9,
     "cellsWithCandidates": 17
    },
-   "reviewQueue": 25,
+   "reviewQueue": 26,
    "famousGaps": [
     {
      "name": "Palak Dil",
@@ -8310,6 +8313,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Tinap_Saitar_Waterfall",
      "lat": 22.86,
      "lon": 92.28664
+    },
+    {
+     "name": "Tipaimukh Dam",
+     "district": "Aizawl",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tipaimukh_Dam",
+     "lat": 24.23472,
+     "lon": 93.02028
     },
     {
      "name": "Tlawng Dam",
@@ -9154,6 +9173,24 @@
      "lon": 85.55688
     },
     {
+     "name": "Chateshwar Temple",
+     "district": "Cuttack",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 8,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chateshwar_Temple",
+     "lat": 20.50335,
+     "lon": 86.04864
+    },
+    {
      "name": "Chintamanisvara Siva Temple",
      "district": "Khordha",
      "category": "Temple",
@@ -9224,23 +9261,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Gupteswar_Cave",
      "lat": 18.82257,
      "lon": 82.16733
-    },
-    {
-     "name": "Chateshwar Temple",
-     "district": "",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Chateshwar_Temple",
-     "lat": 20.50335,
-     "lon": 86.04864
     },
     {
      "name": "Lakhmi Varaha Temple",
@@ -10906,12 +10926,12 @@
   "telangana": {
    "state": "Telangana",
    "slug": "telangana",
-   "places": 62,
-   "photos": 62,
+   "places": 63,
+   "photos": 63,
    "districtsCovered": 22,
    "districtsReference": 31,
    "districts": {
-    "Hyderabad": 21,
+    "Hyderabad": 22,
     "Hanamkonda": 4,
     "Mulugu": 4,
     "Ranga Reddy": 4,
@@ -10953,7 +10973,7 @@
    ],
    "categories": {
     "Temple": 24,
-    "Monument": 12,
+    "Monument": 13,
     "Fort": 6,
     "Wildlife": 5,
     "Museum": 4,
@@ -10989,7 +11009,7 @@
      "Yadadri Bhuvanagiri": 1
     },
     "Monument": {
-     "Hyderabad": 5,
+     "Hyderabad": 6,
      "Mulugu": 2,
      "Bhadradri Kothagudem": 1,
      "Komaram Bheem Asifabad": 1,
@@ -11041,7 +11061,7 @@
     "cellsWithPlaces": 23,
     "cellsWithCandidates": 25
    },
-   "reviewQueue": 13,
+   "reviewQueue": 12,
    "famousGaps": [
     {
      "name": "Kasu Brahmananda Reddy National Park",
@@ -11100,6 +11120,24 @@
      "lon": 78.4744
     },
     {
+     "name": "Chilkoor Balaji Temple",
+     "district": "Ranga Reddy",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 8,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chilkoor_Balaji_Temple",
+     "lat": 17.35833,
+     "lon": 78.29861
+    },
+    {
      "name": "Katta Maisamma Temple",
      "district": "Yadadri Bhuvanagiri",
      "category": "Temple",
@@ -11118,24 +11156,6 @@
      "lon": 78.8
     },
     {
-     "name": "Khajaguda Lake",
-     "district": "Hyderabad",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Khajaguda_Lake",
-     "lat": 17.4148,
-     "lon": 78.35737
-    },
-    {
      "name": "Sanghi Temple",
      "district": "Ranga Reddy",
      "category": "Temple",
@@ -11152,23 +11172,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Sanghi_Temple",
      "lat": 17.2668,
      "lon": 78.6758
-    },
-    {
-     "name": "Chilkoor Balaji Temple",
-     "district": "",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Chilkoor_Balaji_Temple",
-     "lat": 17.35833,
-     "lon": 78.29861
     },
     {
      "name": "Eturnagaram Wildlife Sanctuary",
@@ -11835,9 +11838,9 @@
   "uttar-pradesh": {
    "state": "Uttar Pradesh",
    "slug": "uttar-pradesh",
-   "places": 49,
-   "photos": 48,
-   "districtsCovered": 23,
+   "places": 50,
+   "photos": 49,
+   "districtsCovered": 24,
    "districtsReference": 70,
    "districts": {
     "Varanasi": 10,
@@ -11851,6 +11854,7 @@
     "Sant Ravidas Nagar": 2,
     "Aligarh": 1,
     "Bagpat": 1,
+    "Chandauli": 1,
     "Etah": 1,
     "Gorakhpur": 1,
     "Hathras": 1,
@@ -11879,7 +11883,6 @@
     "Bijnor",
     "Budaun",
     "Bulandshahr",
-    "Chandauli",
     "Chitrakoot",
     "Deoria",
     "Etawah",
@@ -11922,7 +11925,7 @@
     "Sant Ravidas Nagar"
    ],
    "categories": {
-    "Temple": 24,
+    "Temple": 25,
     "Fort": 10,
     "Museum": 4,
     "Monument": 3,
@@ -11949,6 +11952,7 @@
      "Ayodhya": 2,
      "Sant Ravidas Nagar": 2,
      "Bagpat": 1,
+     "Chandauli": 1,
      "Gorakhpur": 1,
      "Kanpur Dehat": 1,
      "Lakhimpur Kheri": 1,
@@ -12593,23 +12597,23 @@
   "west-bengal": {
    "state": "West Bengal",
    "slug": "west-bengal",
-   "places": 62,
-   "photos": 61,
+   "places": 68,
+   "photos": 67,
    "districtsCovered": 20,
    "districtsReference": 22,
    "districts": {
+    "Bankura": 8,
+    "North 24 Parganas": 8,
     "Darjeeling": 6,
     "Kolkata": 6,
-    "North 24 Parganas": 6,
-    "Bankura": 5,
     "Cooch Behar": 5,
     "Kalimpong": 5,
     "Purba Bardhaman": 4,
     "Alipurduar": 3,
+    "Birbhum": 3,
     "Murshidabad": 3,
     "Paschim Medinipur": 3,
     "Purba Medinipur": 3,
-    "Birbhum": 2,
     "Howrah": 2,
     "Jalpaiguri": 2,
     "Nadia": 2,
@@ -12625,10 +12629,10 @@
    ],
    "extraDistricts": [],
    "categories": {
-    "Temple": 28,
+    "Temple": 33,
     "Wildlife": 13,
     "Hill Station": 7,
-    "Museum": 5,
+    "Museum": 6,
     "Fort": 3,
     "Lake": 2,
     "Monument": 2,
@@ -12646,15 +12650,15 @@
    ],
    "matrix": {
     "Temple": {
-     "Bankura": 4,
+     "Bankura": 7,
      "Cooch Behar": 4,
+     "North 24 Parganas": 3,
      "Purba Bardhaman": 3,
+     "Birbhum": 2,
      "Kolkata": 2,
      "Murshidabad": 2,
-     "North 24 Parganas": 2,
      "Paschim Medinipur": 2,
      "Purba Medinipur": 2,
-     "Birbhum": 1,
      "Hooghly": 1,
      "Howrah": 1,
      "Jhargram": 1,
@@ -12680,7 +12684,8 @@
     "Museum": {
      "Kolkata": 3,
      "Darjeeling": 1,
-     "Murshidabad": 1
+     "Murshidabad": 1,
+     "North 24 Parganas": 1
     },
     "Fort": {
      "Alipurduar": 1,
@@ -12705,8 +12710,8 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 108,
-    "cellsWithPlaces": 27,
-    "cellsWithCandidates": 29
+    "cellsWithPlaces": 28,
+    "cellsWithCandidates": 30
    },
    "reviewQueue": 14,
    "famousGaps": [
@@ -14958,10 +14963,10 @@
   }
  },
  "totals": {
-  "places": 1534,
-  "photos": 1514,
-  "reviewQueue": 780,
-  "districtsCovered": 488,
+  "places": 1548,
+  "photos": 1528,
+  "reviewQueue": 781,
+  "districtsCovered": 489,
   "districtsReference": 768
  }
 }
