@@ -1,6 +1,66 @@
 {
  "entries": [
   {
+   "at": "2026-12-02T12:58:47+0000",
+   "added": 6,
+   "removed": 0,
+   "updated": 46,
+   "photosBefore": 1394,
+   "photosAfter": 1401,
+   "addedList": [
+    {
+     "id": "kerala-evoor-major-sri-krishnaswamy-temple",
+     "name": "Evoor Major Sri krishnaswamy temple",
+     "state": "Kerala",
+     "category": "Temple",
+     "district": "Alappuzha",
+     "auto": true
+    },
+    {
+     "id": "kerala-haripad-sree-subrahmanya-swamy-temple",
+     "name": "Haripad Sree Subrahmanya Swamy temple",
+     "state": "Kerala",
+     "category": "Temple",
+     "district": "Alappuzha",
+     "auto": true
+    },
+    {
+     "id": "kerala-ernakulam-shiva-temple",
+     "name": "Ernakulam Shiva Temple",
+     "state": "Kerala",
+     "category": "Temple",
+     "district": "Ernakulam",
+     "auto": true
+    },
+    {
+     "id": "kerala-erumely-sree-dharmasastha-temple",
+     "name": "Erumely Sree Dharmasastha Temple",
+     "state": "Kerala",
+     "category": "Temple",
+     "district": "Kottayam",
+     "auto": true
+    },
+    {
+     "id": "kerala-ettumanoor-mahadevar-temple",
+     "name": "Ettumanoor Mahadevar Temple",
+     "state": "Kerala",
+     "category": "Temple",
+     "district": "Kottayam",
+     "auto": true
+    },
+    {
+     "id": "kerala-gandhari-amman-kovil",
+     "name": "Gandhari Amman Kovil",
+     "state": "Kerala",
+     "category": "Temple",
+     "district": "Thiruvananthapuram",
+     "auto": true
+    }
+   ],
+   "removedList": [],
+   "durationSec": 19052.5
+  },
+  {
    "at": "2026-12-02T07:39:44+0000",
    "added": 6,
    "removed": 0,
@@ -3675,5 +3735,5 @@
    "durationSec": 193.1
   }
  ],
- "updated": "2026-12-02T07:39:44+0000"
+ "updated": "2026-12-02T12:58:47+0000"
 }
