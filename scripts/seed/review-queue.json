@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:31:48",
+ "updated": "2026-12-02T22:33:39",
  "count": 783,
  "items": [
   {
@@ -1574,11 +1574,10 @@
    "wikidata": "Q3764606",
    "lat": 16.25446,
    "lon": 80.26387,
-   "category": "Fort",
+   "category": "Monument",
    "district": "Palnadu",
    "signals": [
     "category",
-    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-02",

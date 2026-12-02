@@ -1,7 +1,7 @@
 {
  "done": [],
  "in_progress": "andhra-pradesh",
- "in_progress_district": "Palnadu",
+ "in_progress_district": "Visakhapatnam",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -22,7 +22,14 @@
    "Markapuram",
    "Nandyal",
    "Nellore",
-   "NTR"
+   "NTR",
+   "Palnadu",
+   "Parvathipuram Manyam",
+   "Polavaram",
+   "Prakasam",
+   "Sri Sathya Sai",
+   "Srikakulam",
+   "Tirupati"
   ]
  },
  "started": "2026-12-02T22:25:52"
