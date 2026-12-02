@@ -29,7 +29,7 @@
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
    "kind": "State",
-   "count": 68,
+   "count": 71,
    "center": [
     15.91,
     79.6
@@ -53,7 +53,8 @@
     "Sri Sathya Sai",
     "Srikakulam",
     "Tirupati",
-    "Visakhapatnam"
+    "Visakhapatnam",
+    "Vizianagaram"
    ],
    "categories": [
     "Cave",
@@ -1280,5 +1281,5 @@
    ]
   }
  ],
- "total": 1475
+ "total": 1478
 }
