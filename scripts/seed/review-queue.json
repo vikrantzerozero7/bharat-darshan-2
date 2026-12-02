@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:31:06",
+ "updated": "2026-12-02T14:41:01",
  "count": 675,
  "items": [
   {
@@ -4162,10 +4162,12 @@
    "category": "Museum",
    "district": "Hisar",
    "signals": [
+    "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-11-21",
+   "lastSeen": "2026-12-02",
    "reasons": [
     "no reusable photo"
    ],
