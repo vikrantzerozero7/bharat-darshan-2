@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-02T07:33:07
+Generated: 2026-12-02T12:53:08
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -17,7 +17,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Himachal Pradesh | 53 | 53 | 9/10 | 6 | 15 | 15/48 |
 | Jharkhand | 36 | 36 | 14/24 | 8 | 14 | 16/54 |
 | Karnataka | 56 | 55 | 27/29 | 9 | 47 | 30/150 |
-| Kerala | 76 | 76 | 14/14 | 9 | 12 | 15/60 |
+| Kerala | 82 | 82 | 14/14 | 9 | 12 | 15/60 |
 | Madhya Pradesh | 103 | 100 | 38/56 | 12 | 17 | 49/247 |
 | Maharashtra | 65 | 64 | 24/35 | 6 | 49 | 38/221 |
 | Manipur | 19 | 19 | 10/16 | 8 | 34 | 5/35 |
@@ -31,7 +31,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Tamil Nadu | 30 | 30 | 19/38 | 7 | 15 | 20/99 |
 | Telangana | 56 | 56 | 23/31 | 10 | 7 | 23/81 |
 | Tripura | 15 | 15 | 7/8 | 7 | 30 | 6/12 |
-| Uttar Pradesh | 43 | 42 | 23/70 | 9 | 13 | 27/224 |
+| Uttar Pradesh | 43 | 42 | 23/70 | 9 | 14 | 27/224 |
 | Uttarakhand | 50 | 50 | 11/13 | 7 | 14 | 16/56 |
 | West Bengal | 56 | 48 | 22/22 | 9 | 10 | 27/108 |
 | Andaman and Nicobar Islands | 27 | 27 | 4/4 | 6 | 8 | 7/102 |

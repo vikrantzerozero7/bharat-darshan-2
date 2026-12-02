@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "states": [
   {
    "state": "Andaman and Nicobar Islands",
@@ -575,7 +575,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 70,
+   "count": 76,
    "center": [
     10.55,
     76.2
@@ -1279,5 +1279,5 @@
    ]
   }
  ],
- "total": 1430
+ "total": 1436
 }

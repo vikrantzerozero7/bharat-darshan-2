@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T02:27:33",
+ "at": "2026-12-02T07:41:15",
  "sources": [
   "category",
   "geo",
@@ -29,6 +29,11 @@
    ],
    "review": 6,
    "rejected": [
+    {
+     "title": "Draupadi Ratha",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
     {
      "title": "Ekambareswarar Temple",
      "reason": "outside state (Tamil Nadu)",
@@ -321,11 +326,6 @@
     },
     {
      "title": "Adhiparasakthi Siddhar Peetam",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Adikesava Perumal temple, Mylapore",
      "reason": "outside state (Tamil Nadu)",
      "category": "Wikidata"
     }
@@ -1331,7 +1331,7 @@
    ]
   },
   "chhattisgarh": {
-   "candidates": 368,
+   "candidates": 374,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -3832,45 +3832,19 @@
    ]
   },
   "kerala": {
-   "candidates": 974,
+   "candidates": 975,
    "considered": 80,
-   "accepted": 12,
+   "accepted": 8,
    "picked": 6,
-   "seedTotal": 76,
+   "seedTotal": 82,
    "added": [
     {
-     "name": "Choorakkottukavu Bhagavathy Temple",
-     "district": "Thrissur",
-     "category": "Temple",
-     "wikidata": "Q13426231",
-     "lat": 10.55957,
-     "lon": 76.17738,
-     "sources": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Chowalloor Siva Temple",
-     "district": "Thrissur",
-     "category": "Temple",
-     "wikidata": "Q13112094",
-     "lat": 10.60577,
-     "lon": 76.07282,
-     "sources": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Chowara Chidambaraswamy Temple",
+     "name": "Ernakulam Shiva Temple",
      "district": "Ernakulam",
      "category": "Temple",
-     "wikidata": "Q13112093",
-     "lat": 10.12605,
-     "lon": 76.3865,
+     "wikidata": "Q5392594",
+     "lat": 9.96853,
+     "lon": 76.28244,
      "sources": [
       "geosearch",
       "wikidata",
@@ -3878,38 +3852,65 @@
      ]
     },
     {
-     "name": "Cochin Thirumala Devaswom",
-     "district": "Ernakulam",
-     "category": "Temple",
-     "wikidata": "Q24944046",
-     "lat": 9.95625,
-     "lon": 76.25015,
-     "sources": [
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Dakshina Mookambika Temple, North Paravur",
-     "district": "Ernakulam",
-     "category": "Temple",
-     "wikidata": "Q5210086",
-     "lat": 10.14662,
-     "lon": 76.232,
-     "sources": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Elamgulam Sree Dharma Sastha Temple",
+     "name": "Erumely Sree Dharmasastha Temple",
      "district": "Kottayam",
      "category": "Temple",
-     "wikidata": "Q5353368",
-     "lat": 9.59424,
-     "lon": 76.73014,
+     "wikidata": "Q24265929",
+     "lat": 9.47109,
+     "lon": 76.76504,
      "sources": [
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Ettumanoor Mahadevar Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q5405064",
+     "lat": 9.67361,
+     "lon": 76.56,
+     "sources": [
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Evoor Major Sri krishnaswamy temple",
+     "district": "Alappuzha",
+     "category": "Temple",
+     "wikidata": "Q15217094",
+     "lat": 9.2305,
+     "lon": 76.4818,
+     "sources": [
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Gandhari Amman Kovil",
+     "district": "Thiruvananthapuram",
+     "category": "Temple",
+     "wikidata": "Q85850652",
+     "lat": 8.49351,
+     "lon": 76.9496,
+     "sources": [
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Haripad Sree Subrahmanya Swamy temple",
+     "district": "Alappuzha",
+     "category": "Temple",
+     "wikidata": "Q13115236",
+     "lat": 9.28344,
+     "lon": 76.45094,
+     "sources": [
+      "geosearch",
       "wikidata",
       "wikipedia"
      ]
@@ -3931,36 +3932,6 @@
    ],
    "review": 4,
    "rejected": [
-    {
-     "title": "Chottanikkara Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Guruvayur Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kasi Viswanathar temple, Tenkasi",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kaviyoor Mahadeva Temple, Kerala",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kodungallur Bhagavathy Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Mangala Devi Temple",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Wikidata"
-    },
     {
      "title": "Mannarasala Temple",
      "reason": "duplicate",
@@ -4230,11 +4201,41 @@
      "title": "Chittoorkavu Devi Temple",
      "reason": "no reusable photo",
      "category": "Wikidata"
+    },
+    {
+     "title": "Choorakkottukavu Bhagavathy Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chowalloor Siva Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chowara Chidambaraswamy Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Cochin Thirumala Devaswom",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dakshina Mookambika Temple, North Paravur",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Elamgulam Sree Dharma Sastha Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
     }
    ]
   },
   "madhya-pradesh": {
-   "candidates": 936,
+   "candidates": 937,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -4469,11 +4470,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Ater Fort",
-     "reason": "duplicate",
-     "category": "Forts in Madhya Pradesh"
-    },
-    {
      "title": "Avari Mata temple",
      "reason": "no reusable photo",
      "category": "Wikidata"
@@ -4687,11 +4683,16 @@
      "title": "Madan Mohan Temple",
      "reason": "outside state (Rajasthan)",
      "category": "Wikidata"
+    },
+    {
+     "title": "Mahakaleshwar Jyotirlinga",
+     "reason": "duplicate",
+     "category": "Wikidata"
     }
    ]
   },
   "maharashtra": {
-   "candidates": 1010,
+   "candidates": 1013,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -4735,8 +4736,23 @@
      "source": "Wikidata"
     }
    ],
-   "review": 7,
+   "review": 6,
    "rejected": [
+    {
+     "title": "Vajreshwari Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Vithoba Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Yamai Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
+    },
     {
      "title": "Ajanta Caves",
      "reason": "duplicate",
@@ -4873,11 +4889,6 @@
      "category": "Hindu temples in Maharashtra"
     },
     {
-     "title": "Chauler Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Maharashtra"
-    },
-    {
      "title": "Dagadusheth Halwai Ganapati Temple",
      "reason": "merged into Shaniwar Wada",
      "category": "Wikidata"
@@ -4968,11 +4979,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Hargad Fort",
-     "reason": "no reusable photo",
-     "category": "Forts in Maharashtra"
-    },
-    {
      "title": "Harihar Fort",
      "reason": "duplicate",
      "category": "Wikidata"
@@ -5030,11 +5036,6 @@
     {
      "title": "Karmanghat Hanuman Temple",
      "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Karnala Fort",
-     "reason": "duplicate",
      "category": "Wikidata"
     }
    ]
@@ -9162,7 +9163,7 @@
      "source": "Wikidata"
     }
    ],
-   "review": 8,
+   "review": 9,
    "rejected": [
     {
      "title": "Sikri Mata Temple",
@@ -9461,7 +9462,7 @@
     },
     {
      "title": "Jagannath Temple",
-     "reason": "outside state (Delhi)",
+     "reason": "no reusable photo",
      "category": "Wikidata"
     }
    ]
@@ -9469,5 +9470,5 @@
  },
  "written": 6,
  "merged": 104,
- "review": 671
+ "review": 672
 }

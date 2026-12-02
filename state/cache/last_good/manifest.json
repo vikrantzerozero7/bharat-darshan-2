@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-01T19:14:33+0000",
+ "generatedAt": "2026-12-02T07:39:44+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 1430,
-  "photos": 1389,
+  "places": 1436,
+  "photos": 1395,
   "states": 35,
   "reviewQueue": 671,
   "districtsCovered": 498,
@@ -90,9 +90,9 @@
   {
    "slug": "kerala",
    "state": "Kerala",
-   "count": 70,
-   "photos": 70,
-   "sha256": "5a5b210e70fcc01a"
+   "count": 76,
+   "photos": 76,
+   "sha256": "a1150179745d4178"
   },
   {
    "slug": "madhya-pradesh",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-01T19:14:33+0000",
-  "added": 7,
+  "at": "2026-12-02T07:39:44+0000",
+  "added": 6,
   "removed": 0,
-  "updated": 94,
-  "photosBefore": 1373,
-  "photosAfter": 1389
+  "updated": 31,
+  "photosBefore": 1388,
+  "photosAfter": 1395
  }
 }
