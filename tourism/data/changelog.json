@@ -1,6 +1,306 @@
 {
  "entries": [
   {
+   "at": "2026-12-02T18:21:44+0000",
+   "added": 36,
+   "removed": 0,
+   "updated": 334,
+   "photosBefore": 1400,
+   "photosAfter": 1439,
+   "addedList": [
+    {
+     "id": "assam-assam-state-museum",
+     "name": "Assam State Museum",
+     "state": "Assam",
+     "category": "Monument",
+     "district": "Kamrup Metropolitan",
+     "auto": true
+    },
+    {
+     "id": "assam-bhimeswar-dham",
+     "name": "Bhimeswar Dham",
+     "state": "Assam",
+     "category": "Monument",
+     "district": "Kamrup Metropolitan",
+     "auto": true
+    },
+    {
+     "id": "assam-sukreswar-temple",
+     "name": "Sukreswar Temple",
+     "state": "Assam",
+     "category": "Temple",
+     "district": "Kamrup Metropolitan",
+     "auto": true
+    },
+    {
+     "id": "assam-ugratara-devalaya",
+     "name": "Ugratara Devalaya",
+     "state": "Assam",
+     "category": "Temple",
+     "district": "Kamrup Metropolitan",
+     "auto": true
+    },
+    {
+     "id": "bihar-rajendra-smriti-sangrahalaya",
+     "name": "Rajendra Smriti Sangrahalaya",
+     "state": "Bihar",
+     "category": "Monument",
+     "district": "Patna",
+     "auto": true
+    },
+    {
+     "id": "goa-panaji",
+     "name": "Panaji",
+     "state": "Goa",
+     "category": "Monument",
+     "district": "North Goa",
+     "auto": true
+    },
+    {
+     "id": "goa-nagueshi",
+     "name": "Nagueshi",
+     "state": "Goa",
+     "category": "Temple",
+     "district": "South Goa",
+     "auto": true
+    },
+    {
+     "id": "gujarat-ahmedabad-kali-bari",
+     "name": "Ahmedabad Kali Bari",
+     "state": "Gujarat",
+     "category": "Temple",
+     "district": "Ahmedabad",
+     "auto": true
+    },
+    {
+     "id": "gujarat-jagannath-temple-ahmedabad",
+     "name": "Jagannath Temple, Ahmedabad",
+     "state": "Gujarat",
+     "category": "Temple",
+     "district": "Ahmedabad",
+     "auto": true
+    },
+    {
+     "id": "himachal-pradesh-naggar-castle",
+     "name": "Naggar Castle",
+     "state": "Himachal Pradesh",
+     "category": "Hill Station",
+     "district": "Kullu",
+     "auto": true
+    },
+    {
+     "id": "karnataka-hebbal-lake-bengaluru",
+     "name": "Hebbal Lake, Bengaluru",
+     "state": "Karnataka",
+     "category": "Lake",
+     "district": "Bengaluru Urban",
+     "auto": true
+    },
+    {
+     "id": "karnataka-jakkur-lake",
+     "name": "Jakkur Lake",
+     "state": "Karnataka",
+     "category": "Lake",
+     "district": "Bengaluru Urban",
+     "auto": true
+    },
+    {
+     "id": "karnataka-puttenahalli-lake",
+     "name": "Puttenahalli Lake",
+     "state": "Karnataka",
+     "category": "Lake",
+     "district": "Bengaluru Urban",
+     "auto": true
+    },
+    {
+     "id": "karnataka-rachenahalli-lake",
+     "name": "Rachenahalli Lake",
+     "state": "Karnataka",
+     "category": "Lake",
+     "district": "Bengaluru Urban",
+     "auto": true
+    },
+    {
+     "id": "karnataka-karanji-lake",
+     "name": "Karanji Lake",
+     "state": "Karnataka",
+     "category": "Lake",
+     "district": "Mysuru",
+     "auto": true
+    },
+    {
+     "id": "kerala-iringol-kavu-temple",
+     "name": "Iringol Kavu Temple",
+     "state": "Kerala",
+     "category": "Temple",
+     "district": "Ernakulam",
+     "auto": true
+    },
+    {
+     "id": "kerala-iranikulam-mahadeva-temple",
+     "name": "Iranikulam Mahadeva Temple",
+     "state": "Kerala",
+     "category": "Temple",
+     "district": "Thrissur",
+     "auto": true
+    },
+    {
+     "id": "maharashtra-mahalakshmi-temple-mumbai",
+     "name": "Mahalakshmi Temple, Mumbai",
+     "state": "Maharashtra",
+     "category": "Temple",
+     "district": "Mumbai City",
+     "auto": true
+    },
+    {
+     "id": "maharashtra-lalbaugcha-raja",
+     "name": "Lalbaugcha Raja",
+     "state": "Maharashtra",
+     "category": "Temple",
+     "district": "Mumbai Suburban",
+     "auto": true
+    },
+    {
+     "id": "maharashtra-lenyadri",
+     "name": "Lenyadri",
+     "state": "Maharashtra",
+     "category": "Temple",
+     "district": "Pune",
+     "auto": true
+    },
+    {
+     "id": "maharashtra-lohagad",
+     "name": "Lohagad",
+     "state": "Maharashtra",
+     "category": "Fort",
+     "district": "Pune",
+     "auto": true
+    },
+    {
+     "id": "maharashtra-khanderi",
+     "name": "Khanderi",
+     "state": "Maharashtra",
+     "category": "Fort",
+     "district": "Raigad",
+     "auto": true
+    },
+    {
+     "id": "maharashtra-raigad-fort",
+     "name": "Raigad Fort",
+     "state": "Maharashtra",
+     "category": "Fort",
+     "district": "Raigad",
+     "auto": true
+    },
+    {
+     "id": "mizoram-darlawn",
+     "name": "Darlawn",
+     "state": "Mizoram",
+     "category": "Hill Station",
+     "district": "Aizawl",
+     "auto": true
+    },
+    {
+     "id": "mizoram-lok-bhavan-aizawl",
+     "name": "Lok Bhavan, Aizawl",
+     "state": "Mizoram",
+     "category": "Hill Station",
+     "district": "Aizawl",
+     "auto": true
+    },
+    {
+     "id": "mizoram-sairang",
+     "name": "Sairang",
+     "state": "Mizoram",
+     "category": "Hill Station",
+     "district": "Aizawl",
+     "auto": true
+    },
+    {
+     "id": "mizoram-sakawrdai",
+     "name": "Sakawrdai",
+     "state": "Mizoram",
+     "category": "Hill Station",
+     "district": "Aizawl",
+     "auto": true
+    },
+    {
+     "id": "mizoram-saitual",
+     "name": "Saitual",
+     "state": "Mizoram",
+     "category": "Hill Station",
+     "district": "Saitual",
+     "auto": true
+    },
+    {
+     "id": "odisha-bhattarika-temple",
+     "name": "Bhattarika Temple",
+     "state": "Odisha",
+     "category": "Temple",
+     "district": "Cuttack",
+     "auto": true
+    },
+    {
+     "id": "odisha-durga-temple-motia",
+     "name": "Durga Temple, Motia",
+     "state": "Odisha",
+     "category": "Temple",
+     "district": "Cuttack",
+     "auto": true
+    },
+    {
+     "id": "odisha-kataka-chandi-mandir",
+     "name": "Kataka Chandi Mandir",
+     "state": "Odisha",
+     "category": "Temple",
+     "district": "Cuttack",
+     "auto": true
+    },
+    {
+     "id": "odisha-laxminrusingha-temple",
+     "name": "Laxminrusingha Temple",
+     "state": "Odisha",
+     "category": "Temple",
+     "district": "Cuttack",
+     "auto": true
+    },
+    {
+     "id": "odisha-madhabananda-temple",
+     "name": "Madhabananda Temple",
+     "state": "Odisha",
+     "category": "Temple",
+     "district": "Cuttack",
+     "auto": true
+    },
+    {
+     "id": "odisha-leaning-temple-of-huma",
+     "name": "Leaning Temple of Huma",
+     "state": "Odisha",
+     "category": "Monument",
+     "district": "Sambalpur",
+     "auto": true
+    },
+    {
+     "id": "rajasthan-nur-chashma",
+     "name": "Nur Chashma",
+     "state": "Rajasthan",
+     "category": "Monument",
+     "district": "Ajmer",
+     "auto": true
+    },
+    {
+     "id": "sikkim-tashi-namgyal-academy",
+     "name": "Tashi Namgyal Academy",
+     "state": "Sikkim",
+     "category": "Hill Station",
+     "district": "Gangtok",
+     "auto": true
+    }
+   ],
+   "removedList": [],
+   "durationSec": 19295.5
+  },
+  {
    "at": "2026-12-02T12:58:47+0000",
    "added": 6,
    "removed": 0,
@@ -3735,5 +4035,5 @@
    "durationSec": 193.1
   }
  ],
- "updated": "2026-12-02T12:58:47+0000"
+ "updated": "2026-12-02T18:21:44+0000"
 }
