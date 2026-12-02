@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T14:03:25",
+ "at": "2026-12-02T02:27:33",
  "sources": [
   "category",
   "geo",
@@ -7,7 +7,7 @@
  ],
  "states": {
   "andhra-pradesh": {
-   "candidates": 831,
+   "candidates": 830,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -180,11 +180,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Mallela Theertham",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
      "title": "Mallikarjuna Temple",
      "reason": "duplicate",
      "category": "Wikidata"
@@ -196,11 +191,6 @@
     },
     {
      "title": "Manyakheta",
-     "reason": "outside state (Karnataka)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Muthyalamaduvu",
      "reason": "outside state (Karnataka)",
      "category": "Wikidata"
     },
@@ -327,6 +317,16 @@
     {
      "title": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
      "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adhiparasakthi Siddhar Peetam",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adikesava Perumal temple, Mylapore",
+     "reason": "outside state (Tamil Nadu)",
      "category": "Wikidata"
     }
    ]
@@ -3527,18 +3527,8 @@
      "source": "Wikidata"
     }
    ],
-   "review": 4,
+   "review": 5,
    "rejected": [
-    {
-     "title": "Bhagyalakshmi temple",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhutanatha group of temples, Badami",
-     "reason": "merged into Badami cave temples",
-     "category": "Wikidata"
-    },
     {
      "title": "Birla Mandir, Hyderabad",
      "reason": "outside state (Telangana)",
@@ -3828,60 +3818,33 @@
      "title": "Yadgir Fort",
      "reason": "duplicate",
      "category": "Forts in Karnataka"
+    },
+    {
+     "title": "Yamai Temple",
+     "reason": "outside state (Maharashtra)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
     }
    ]
   },
   "kerala": {
-   "candidates": 971,
+   "candidates": 974,
    "considered": 80,
    "accepted": 12,
    "picked": 6,
-   "seedTotal": 70,
+   "seedTotal": 76,
    "added": [
     {
-     "name": "Cheranalloor Mahadeva Temple",
-     "district": "Ernakulam",
-     "category": "Temple",
-     "wikidata": "Q13112071",
-     "lat": 10.17829,
-     "lon": 76.47172,
-     "sources": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Cherthala Karthyayani Temple",
-     "district": "Alappuzha",
-     "category": "Temple",
-     "wikidata": "Q6373544",
-     "lat": 9.686,
-     "lon": 76.3416,
-     "sources": [
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Cheruvally Devi Temple",
-     "district": "Kottayam",
-     "category": "Temple",
-     "wikidata": "Q25588019",
-     "lat": 9.51771,
-     "lon": 76.76394,
-     "sources": [
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Cheruvathur Mahadeva Temple",
+     "name": "Choorakkottukavu Bhagavathy Temple",
      "district": "Thrissur",
      "category": "Temple",
-     "wikidata": "Q13112054",
-     "lat": 10.65849,
-     "lon": 76.07196,
+     "wikidata": "Q13426231",
+     "lat": 10.55957,
+     "lon": 76.17738,
      "sources": [
       "geosearch",
       "wikidata",
@@ -3889,24 +3852,63 @@
      ]
     },
     {
-     "name": "Chettikulangara Devi Temple",
-     "district": "Alappuzha",
+     "name": "Chowalloor Siva Temple",
+     "district": "Thrissur",
      "category": "Temple",
-     "wikidata": "Q5094200",
-     "lat": 9.227,
-     "lon": 76.517,
+     "wikidata": "Q13112094",
+     "lat": 10.60577,
+     "lon": 76.07282,
+     "sources": [
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Chowara Chidambaraswamy Temple",
+     "district": "Ernakulam",
+     "category": "Temple",
+     "wikidata": "Q13112093",
+     "lat": 10.12605,
+     "lon": 76.3865,
+     "sources": [
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Cochin Thirumala Devaswom",
+     "district": "Ernakulam",
+     "category": "Temple",
+     "wikidata": "Q24944046",
+     "lat": 9.95625,
+     "lon": 76.25015,
      "sources": [
       "wikidata",
       "wikipedia"
      ]
     },
     {
-     "name": "Chirakkadavu Sree Mahadeva Temple",
+     "name": "Dakshina Mookambika Temple, North Paravur",
+     "district": "Ernakulam",
+     "category": "Temple",
+     "wikidata": "Q5210086",
+     "lat": 10.14662,
+     "lon": 76.232,
+     "sources": [
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Elamgulam Sree Dharma Sastha Temple",
      "district": "Kottayam",
      "category": "Temple",
-     "wikidata": "Q5101815",
-     "lat": 9.51667,
-     "lon": 76.78333,
+     "wikidata": "Q5353368",
+     "lat": 9.59424,
+     "lon": 76.73014,
      "sources": [
       "wikidata",
       "wikipedia"
@@ -3924,42 +3926,11 @@
      "distanceKm": 0.54,
      "wikiUrl": "https://en.wikipedia.org/wiki/Chirakkal_Mahadeva_temple",
      "wikidata": "Q16137794",
-     "source": "Wikidata",
-     "addedAt": "2026-12-01"
+     "source": "Wikidata"
     }
    ],
    "review": 4,
    "rejected": [
-    {
-     "title": "Aazhimala Shiva Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Adikesava Perumal Temple",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Ambalappuzha Sri Krishna Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Amunthirathu Devi Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Ananthapura Lake Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Attukal Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
     {
      "title": "Chottanikkara Temple",
      "reason": "duplicate",
@@ -4221,6 +4192,36 @@
      "category": "Wikidata"
     },
     {
+     "title": "Cheranalloor Mahadeva Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Cherthala Karthyayani Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Cheruvally Devi Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Cheruvathur Mahadeva Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chettikulangara Devi Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chirakkadavu Sree Mahadeva Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
      "title": "Chirakkal Mahadeva Temple",
      "reason": "merged into Vadakkunnathan Temple, Thrissur",
      "category": "Wikidata"
@@ -4233,7 +4234,7 @@
    ]
   },
   "madhya-pradesh": {
-   "candidates": 935,
+   "candidates": 936,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -4692,24 +4693,10 @@
   "maharashtra": {
    "candidates": 1010,
    "considered": 80,
-   "accepted": 1,
-   "picked": 1,
+   "accepted": 0,
+   "picked": 0,
    "seedTotal": 65,
-   "added": [
-    {
-     "name": "Karnala Fort",
-     "district": "Raigad",
-     "category": "Fort",
-     "wikidata": "Q3827807",
-     "lat": 18.88167,
-     "lon": 73.11806,
-     "sources": [
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ]
-    }
-   ],
+   "added": [],
    "merged": [
     {
      "parent": "maharashtra-shaniwar-wada",
@@ -4750,11 +4737,6 @@
    ],
    "review": 7,
    "rejected": [
-    {
-     "title": "Yamai Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
     {
      "title": "Ajanta Caves",
      "reason": "duplicate",
@@ -5048,6 +5030,11 @@
     {
      "title": "Karmanghat Hanuman Temple",
      "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Karnala Fort",
+     "reason": "duplicate",
      "category": "Wikidata"
     }
    ]
@@ -8037,20 +8024,15 @@
    ]
   },
   "tamil-nadu": {
-   "candidates": 1167,
+   "candidates": 1170,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
    "seedTotal": 30,
    "added": [],
    "merged": [],
-   "review": 8,
+   "review": 9,
    "rejected": [
-    {
-     "title": "Vadakkunnathan Temple, Thrissur",
-     "reason": "outside state (Kerala)",
-     "category": "Wikidata"
-    },
     {
      "title": "Vaikom Temple",
      "reason": "outside state (Kerala)",
@@ -8139,6 +8121,11 @@
     {
      "title": "Anikkattilammakshethram",
      "reason": "outside state (Kerala)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "no reusable photo",
      "category": "Wikidata"
     },
     {
@@ -9143,7 +9130,7 @@
    ]
   },
   "uttar-pradesh": {
-   "candidates": 895,
+   "candidates": 891,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -9175,7 +9162,7 @@
      "source": "Wikidata"
     }
    ],
-   "review": 9,
+   "review": 8,
    "rejected": [
     {
      "title": "Sikri Mata Temple",
@@ -9220,11 +9207,6 @@
     {
      "title": "Aranya Devi Temple, Arrah",
      "reason": "outside state (Bihar)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Asola Bhatti Wildlife Sanctuary",
-     "reason": "no reusable photo",
      "category": "Wikidata"
     },
     {
@@ -9289,11 +9271,6 @@
     },
     {
      "title": "Binsar Devta",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Binsar Wildlife Sanctuary",
      "reason": "outside state (Uttarakhand)",
      "category": "Wikidata"
     },
@@ -9476,11 +9453,21 @@
      "title": "Hindu temples in Varanasi",
      "reason": "merged into Durga Mandir, Varanasi",
      "category": "Wikidata"
+    },
+    {
+     "title": "ISKCON Temple, Vrindavan",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagannath Temple",
+     "reason": "outside state (Delhi)",
+     "category": "Wikidata"
     }
    ]
   }
  },
- "written": 7,
+ "written": 6,
  "merged": 104,
  "review": 671
 }

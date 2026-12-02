@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-01T19:10:04
+Generated: 2026-12-02T07:33:07
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -17,7 +17,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Himachal Pradesh | 53 | 53 | 9/10 | 6 | 15 | 15/48 |
 | Jharkhand | 36 | 36 | 14/24 | 8 | 14 | 16/54 |
 | Karnataka | 56 | 55 | 27/29 | 9 | 47 | 30/150 |
-| Kerala | 70 | 70 | 14/14 | 9 | 12 | 15/60 |
+| Kerala | 76 | 76 | 14/14 | 9 | 12 | 15/60 |
 | Madhya Pradesh | 103 | 100 | 38/56 | 12 | 17 | 49/247 |
 | Maharashtra | 65 | 64 | 24/35 | 6 | 49 | 38/221 |
 | Manipur | 19 | 19 | 10/16 | 8 | 34 | 5/35 |

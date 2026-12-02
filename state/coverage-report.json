@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T19:10:04",
+ "generatedAt": "2026-12-02T07:33:07",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -5010,18 +5010,18 @@
   "kerala": {
    "state": "Kerala",
    "slug": "kerala",
-   "places": 70,
-   "photos": 70,
+   "places": 76,
+   "photos": 76,
    "districtsCovered": 14,
    "districtsReference": 14,
    "districts": {
-    "Thrissur": 12,
+    "Thrissur": 14,
+    "Ernakulam": 9,
     "Pathanamthitta": 8,
     "Thiruvananthapuram": 8,
     "Alappuzha": 7,
     "Kollam": 7,
-    "Ernakulam": 6,
-    "Kottayam": 6,
+    "Kottayam": 7,
     "Malappuram": 6,
     "Idukki": 4,
     "Kasaragod": 2,
@@ -5033,7 +5033,7 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 56,
+    "Temple": 62,
     "Nature": 3,
     "Hill Station": 3,
     "Wildlife": 2,
@@ -5054,13 +5054,13 @@
    ],
    "matrix": {
     "Temple": {
-     "Thrissur": 12,
+     "Thrissur": 14,
+     "Ernakulam": 8,
      "Pathanamthitta": 7,
      "Alappuzha": 6,
      "Kollam": 6,
+     "Kottayam": 6,
      "Thiruvananthapuram": 6,
-     "Ernakulam": 5,
-     "Kottayam": 5,
      "Malappuram": 5,
      "Kasaragod": 2,
      "Idukki": 1,
@@ -14319,8 +14319,8 @@
   }
  },
  "totals": {
-  "places": 1430,
-  "photos": 1389,
+  "places": 1436,
+  "photos": 1395,
   "reviewQueue": 671,
   "districtsCovered": 498,
   "districtsReference": 768
