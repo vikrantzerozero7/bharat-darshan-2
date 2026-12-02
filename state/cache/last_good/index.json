@@ -110,7 +110,7 @@
    "state": "Assam",
    "slug": "assam",
    "kind": "State",
-   "count": 42,
+   "count": 47,
    "center": [
     26.2,
     92.75
@@ -148,7 +148,7 @@
    "state": "Bihar",
    "slug": "bihar",
    "kind": "State",
-   "count": 38,
+   "count": 39,
    "center": [
     25.65,
     85.35
@@ -307,7 +307,7 @@
    "state": "Goa",
    "slug": "goa",
    "kind": "State",
-   "count": 51,
+   "count": 54,
    "center": [
     15.4,
     74.05
@@ -333,7 +333,7 @@
    "state": "Gujarat",
    "slug": "gujarat",
    "kind": "State",
-   "count": 53,
+   "count": 55,
    "center": [
     22.3,
     71.4
@@ -348,8 +348,7 @@
     "Botad",
     "Dahod",
     "Dang",
-    "Devbhoomi Dwarka",
-    "Devbhumi Dwaraka",
+    "Devbhumi Dwarka",
     "Gandhinagar",
     "Gir Somnath",
     "Jamnagar",
@@ -422,7 +421,7 @@
    "state": "Himachal Pradesh",
    "slug": "himachal-pradesh",
    "kind": "State",
-   "count": 53,
+   "count": 54,
    "center": [
     31.65,
     77.35
@@ -525,20 +524,20 @@
    "state": "Karnataka",
    "slug": "karnataka",
    "kind": "State",
-   "count": 56,
+   "count": 61,
    "center": [
     15.3,
     76.5
    ],
    "districts": [
-    "Bagalkote",
+    "Bagalkot",
     "Belagavi",
     "Bengaluru",
     "Bengaluru North",
     "Bengaluru Urban",
     "Bidar",
     "Chamarajanagar",
-    "Chikkamagaluru",
+    "Chikmagalur",
     "Chitradurga",
     "Coorg",
     "Dakshina Kannada",
@@ -550,7 +549,6 @@
     "Koppal",
     "Mandya",
     "Mysuru",
-    "Mysuru District",
     "Raichur",
     "Shimoga",
     "Shivamogga",
@@ -575,7 +573,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 82,
+   "count": 84,
    "center": [
     10.55,
     76.2
@@ -701,35 +699,34 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 65,
+   "count": 71,
    "center": [
     18.8,
     77.0
    ],
    "districts": [
-    "Ahilyanagar District",
-    "Akola District",
-    "Buldhana District",
+    "Ahilyanagar",
+    "Akola",
+    "Buldhana",
     "Chandrapur",
     "Chhatrapati Sambhajinagar",
-    "Chhatrapati Sambhajinagar District",
-    "Dharashiv District",
-    "Dhule District",
-    "Kolhapur District",
-    "Latur District",
+    "Dharashiv",
+    "Dhule",
+    "Kolhapur",
+    "Latur",
     "Mumbai",
-    "Mumbai City District",
+    "Mumbai City",
+    "Mumbai Suburban",
     "Nagpur",
-    "Nanded District",
-    "Nashik District",
+    "Nanded",
+    "Nashik",
     "Palghar",
     "Pune",
-    "Pune District",
     "Raigad",
     "Ratnagiri",
     "Satara",
     "Sindhudurg",
-    "Solapur District",
+    "Solapur",
     "Thane"
    ],
    "categories": [
@@ -806,7 +803,7 @@
    "state": "Mizoram",
    "slug": "mizoram",
    "kind": "State",
-   "count": 14,
+   "count": 19,
    "center": [
     22.9,
     92.8
@@ -814,7 +811,6 @@
    "districts": [
     "Aizawl",
     "Champhai",
-    "Champhai district",
     "Lawngtlai",
     "Mamit",
     "Saitual",
@@ -857,7 +853,7 @@
    "state": "Odisha",
    "slug": "odisha",
    "kind": "State",
-   "count": 55,
+   "count": 61,
    "center": [
     20.15,
     84.45
@@ -872,7 +868,7 @@
     "Dhenkanal",
     "Gajapati",
     "Ganjam",
-    "Jagatsinghapur",
+    "Jagatsinghpur",
     "Jajpur",
     "Kalahandi",
     "Kendrapara",
@@ -884,7 +880,7 @@
     "Rayagada",
     "Sambalpur",
     "Subarnapur",
-    "Sundargarh"
+    "Sundergarh"
    ],
    "categories": [
     "Cave",
@@ -958,7 +954,7 @@
    "state": "Rajasthan",
    "slug": "rajasthan",
    "kind": "State",
-   "count": 119,
+   "count": 120,
    "center": [
     26.6,
     73.8
@@ -1018,7 +1014,7 @@
    "state": "Sikkim",
    "slug": "sikkim",
    "kind": "State",
-   "count": 19,
+   "count": 20,
    "center": [
     27.6,
     88.5
@@ -1279,5 +1275,5 @@
    ]
   }
  ],
- "total": 1442
+ "total": 1480
 }
