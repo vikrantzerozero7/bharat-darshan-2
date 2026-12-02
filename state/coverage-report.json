@@ -1,58 +1,58 @@
 {
- "generatedAt": "2026-12-02T22:26:03",
+ "generatedAt": "2026-12-02T22:40:51",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
-   "places": 70,
-   "photos": 70,
-   "districtsCovered": 20,
+   "places": 85,
+   "photos": 85,
+   "districtsCovered": 23,
    "districtsReference": 28,
    "districts": {
+    "Visakhapatnam": 14,
     "Tirupati": 11,
-    "Visakhapatnam": 8,
     "Eluru": 6,
     "Anantapur": 5,
     "NTR": 5,
+    "Palnadu": 5,
+    "Guntur": 4,
     "Kakinada": 4,
-    "Palnadu": 4,
     "Alluri Sitharama Raju": 3,
     "Anakapalli": 3,
     "Bapatla": 3,
     "Srikakulam": 3,
     "Vizianagaram": 3,
+    "West Godavari": 3,
     "Annamayya": 2,
     "Chittoor": 2,
     "Kurnool": 2,
     "Nandyal": 2,
+    "East Godavari": 1,
     "Kadapa": 1,
     "Markapuram": 1,
     "Prakasam": 1,
     "Sri Sathya Sai": 1
    },
    "missingDistricts": [
-    "East Godavari",
-    "Guntur",
     "Konaseema",
     "Krishna",
     "Nellore",
     "Parvathipuram Manyam",
-    "Polavaram",
-    "West Godavari"
+    "Polavaram"
    ],
    "extraDistricts": [],
    "categories": {
-    "Temple": 26,
-    "Monument": 22,
+    "Temple": 31,
+    "Monument": 28,
     "Fort": 6,
+    "Lake": 4,
     "Waterfall": 3,
-    "Lake": 3,
+    "Museum": 3,
+    "Garden": 3,
     "Cave": 2,
     "Wildlife": 2,
-    "Museum": 2,
     "Nature": 2,
-    "Hill Station": 1,
-    "Garden": 1
+    "Hill Station": 1
    },
    "missingCategories": [
     "Palace",
@@ -65,6 +65,7 @@
     "Temple": {
      "Tirupati": 4,
      "Anantapur": 3,
+     "West Godavari": 3,
      "Chittoor": 2,
      "Eluru": 2,
      "NTR": 2,
@@ -72,6 +73,8 @@
      "Srikakulam": 2,
      "Anakapalli": 1,
      "Annamayya": 1,
+     "East Godavari": 1,
+     "Guntur": 1,
      "Kakinada": 1,
      "Kurnool": 1,
      "Markapuram": 1,
@@ -81,15 +84,17 @@
      "Vizianagaram": 1
     },
     "Monument": {
-     "Visakhapatnam": 5,
+     "Visakhapatnam": 7,
      "Bapatla": 3,
      "Eluru": 3,
+     "Guntur": 3,
      "Kakinada": 2,
      "Tirupati": 2,
      "Vizianagaram": 2,
      "Anakapalli": 1,
      "Anantapur": 1,
      "NTR": 1,
+     "Palnadu": 1,
      "Prakasam": 1,
      "Srikakulam": 1
     },
@@ -101,15 +106,24 @@
      "NTR": 1,
      "Tirupati": 1
     },
+    "Lake": {
+     "Anakapalli": 1,
+     "Eluru": 1,
+     "Tirupati": 1,
+     "Visakhapatnam": 1
+    },
     "Waterfall": {
      "Alluri Sitharama Raju": 1,
      "Palnadu": 1,
      "Tirupati": 1
     },
-    "Lake": {
-     "Anakapalli": 1,
-     "Eluru": 1,
-     "Tirupati": 1
+    "Museum": {
+     "NTR": 1,
+     "Palnadu": 1,
+     "Visakhapatnam": 1
+    },
+    "Garden": {
+     "Visakhapatnam": 3
     },
     "Cave": {
      "Alluri Sitharama Raju": 1,
@@ -119,28 +133,21 @@
      "Kakinada": 1,
      "Tirupati": 1
     },
-    "Museum": {
-     "NTR": 1,
-     "Palnadu": 1
-    },
     "Nature": {
      "Tirupati": 1,
      "Visakhapatnam": 1
     },
     "Hill Station": {
      "Alluri Sitharama Raju": 1
-    },
-    "Garden": {
-     "Visakhapatnam": 1
     }
    },
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 238,
-    "cellsWithPlaces": 34,
+    "cellsWithPlaces": 35,
     "cellsWithCandidates": 61
    },
-   "reviewQueue": 88,
+   "reviewQueue": 89,
    "famousGaps": [
     {
      "name": "Ameen Peer Dargah",
@@ -209,40 +216,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Gupteswar_Cave",
      "lat": 18.82257,
      "lon": 82.16733
-    },
-    {
-     "name": "Kodandarama Temple, Gollala Mamidada",
-     "district": "Kakinada",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Gollala_Mamidada",
-     "lat": 16.93822,
-     "lon": 82.07378
-    },
-    {
-     "name": "Kondaveedu Fort",
-     "district": "Palnadu",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kondaveedu_Fort",
-     "lat": 16.25446,
-     "lon": 80.26387
     },
     {
      "name": "Kotasattemma Temple, Nidadavolu",
@@ -632,6 +605,38 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/ISKCON_Temple,_Bengaluru",
      "lat": 13.00981,
      "lon": 77.55109
+    },
+    {
+     "name": "Jaladheeswara Temple",
+     "district": "Krishna",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jaladheeswara_Temple",
+     "lat": 16.16962,
+     "lon": 80.94436
+    },
+    {
+     "name": "Jegurupadu Combined Cycle Power Plant",
+     "district": "East Godavari",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jegurupadu_Combined_Cycle_Power_Plant",
+     "lat": 16.91699,
+     "lon": 81.85302
     }
    ]
   },
@@ -781,24 +786,6 @@
      "lon": 94.65
     },
     {
-     "name": "Mehao Wildlife Sanctuary",
-     "district": "Lower Dibang Valley",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mehao_Wildlife_Sanctuary",
-     "lat": 28.1575,
-     "lon": 95.94
-    },
-    {
      "name": "Talle Valley Wildlife Sanctuary",
      "district": "Lower Subansiri",
      "category": "Wildlife",
@@ -937,23 +924,6 @@
      "lon": 94.59639
     },
     {
-     "name": "Parshuram Kund",
-     "district": "Anjaw",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Parshuram_Kund",
-     "lat": 27.8775,
-     "lon": 96.35917
-    },
-    {
      "name": "Ringba-Roba Wildlife Sanctuary",
      "district": "",
      "category": "Wildlife",
@@ -1054,6 +1024,22 @@
      "lon": 97.4
     },
     {
+     "name": "Mehao Wildlife Sanctuary",
+     "district": "Lower Dibang Valley",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mehao_Wildlife_Sanctuary",
+     "lat": 28.1575,
+     "lon": 95.94
+    },
+    {
      "name": "Ngagung Tso",
      "district": "",
      "category": "Lake",
@@ -1068,6 +1054,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Ngagung_Tso",
      "lat": 29.36667,
      "lon": 96.83333
+    },
+    {
+     "name": "Parshuram Kund",
+     "district": "Anjaw",
+     "category": "Stepwell",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parshuram_Kund",
+     "lat": 27.8775,
+     "lon": 96.35917
     },
     {
      "name": "Sakteng Wildlife Sanctuary",
@@ -14963,10 +14965,10 @@
   }
  },
  "totals": {
-  "places": 1548,
-  "photos": 1528,
-  "reviewQueue": 781,
-  "districtsCovered": 489,
+  "places": 1563,
+  "photos": 1543,
+  "reviewQueue": 782,
+  "districtsCovered": 492,
   "districtsReference": 768
  }
 }

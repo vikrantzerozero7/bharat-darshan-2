@@ -701,7 +701,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 71,
+   "count": 77,
    "center": [
     18.8,
     77.0
@@ -1081,7 +1081,7 @@
    "state": "Telangana",
    "slug": "telangana",
    "kind": "State",
-   "count": 62,
+   "count": 63,
    "center": [
     17.85,
     79.25
@@ -1154,7 +1154,7 @@
    "state": "Uttar Pradesh",
    "slug": "uttar-pradesh",
    "kind": "State",
-   "count": 49,
+   "count": 50,
    "center": [
     26.85,
     80.95
@@ -1164,6 +1164,7 @@
     "Aligarh",
     "Ayodhya",
     "Bagpat",
+    "Chandauli",
     "Etah",
     "Gorakhpur",
     "Hathras",
@@ -1232,7 +1233,7 @@
    "state": "West Bengal",
    "slug": "west-bengal",
    "kind": "State",
-   "count": 62,
+   "count": 68,
    "center": [
     24.35,
     87.85
@@ -1272,5 +1273,5 @@
    ]
   }
  ],
- "total": 1534
+ "total": 1548
 }
