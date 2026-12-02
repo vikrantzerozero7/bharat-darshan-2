@@ -35,7 +35,7 @@
   "jammu-kashmir"
  ],
  "in_progress": "andhra-pradesh",
- "in_progress_district": "East Godavari",
+ "in_progress_district": "Eluru",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -44,7 +44,8 @@
    "Anantapur",
    "Annamayya",
    "Bapatla",
-   "Chittoor"
+   "Chittoor",
+   "East Godavari"
   ]
  },
  "started": "2026-11-29T22:17:06"

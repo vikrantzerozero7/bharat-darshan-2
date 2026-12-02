@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T16:43:05",
- "count": 683,
+ "updated": "2026-12-02T16:46:08",
+ "count": 686,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -526,6 +526,70 @@
    "district": "Chittoor",
    "signals": [
     "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "chalukya-kumararama-bhimeswara-temple",
+   "name": "Chalukya Kumararama Bhimeswara Temple",
+   "wiki": "Chalukya Kumararama Bhimeswara Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chalukya_Kumararama_Bhimeswara_Temple",
+   "wikidata": "Q17143187",
+   "lat": 17.04222,
+   "lon": 82.17111,
+   "category": "Temple",
+   "district": "East Godavari",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "jegurupadu-combined-cycle-power-plant",
+   "name": "Jegurupadu Combined Cycle Power Plant",
+   "wiki": "Jegurupadu Combined Cycle Power Plant",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Jegurupadu_Combined_Cycle_Power_Plant",
+   "wikidata": "Q11978364",
+   "lat": 16.91699,
+   "lon": 81.85302,
+   "category": "Monument",
+   "district": "East Godavari",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "kotasattemma-temple-nidadavolu",
+   "name": "Kotasattemma Temple, Nidadavolu",
+   "wiki": "Kotasattemma Temple, Nidadavolu",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kotasattemma_Temple,_Nidadavolu",
+   "wikidata": "Q23793239",
+   "lat": 16.971,
+   "lon": 81.773,
+   "category": "Temple",
+   "district": "East Godavari",
+   "signals": [
+    "category",
+    "geosearch",
     "wikipedia"
    ],
    "lastSeen": "2026-12-02",
