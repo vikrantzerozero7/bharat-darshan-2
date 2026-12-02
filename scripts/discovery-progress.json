@@ -1,0 +1,19 @@
+{
+ "done": [],
+ "in_progress": "andhra-pradesh",
+ "in_progress_district": "Guntur",
+ "in_progress_count": 0,
+ "district_done": {
+  "andhra-pradesh": [
+   "Alluri Sitharama Raju",
+   "Anakapalli",
+   "Anantapur",
+   "Annamayya",
+   "Bapatla",
+   "Chittoor",
+   "East Godavari",
+   "Eluru"
+  ]
+ },
+ "started": "2026-12-02T22:25:52"
+}

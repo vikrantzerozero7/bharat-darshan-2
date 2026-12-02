@@ -29,7 +29,7 @@
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
    "kind": "State",
-   "count": 70,
+   "count": 75,
    "center": [
     15.91,
     79.6
@@ -41,7 +41,9 @@
     "Annamayya",
     "Bapatla",
     "Chittoor",
+    "East Godavari",
     "Eluru",
+    "Guntur",
     "Kadapa",
     "Kakinada",
     "Kurnool",
@@ -1273,5 +1275,5 @@
    ]
   }
  ],
- "total": 1548
+ "total": 1553
 }
