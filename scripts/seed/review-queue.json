@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:05:01",
- "count": 714,
+ "updated": "2026-12-02T17:11:06",
+ "count": 731,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -1177,6 +1177,364 @@
    "lon": 80.375,
    "category": "Lake",
    "district": "Krishna",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "chennampalli-fort",
+   "name": "Chennampalli Fort",
+   "wiki": "Chennampalli Fort",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chennampalli_Fort",
+   "wikidata": "Q56275796",
+   "lat": 15.3025,
+   "lon": 77.59444,
+   "category": "Monument",
+   "district": "Kurnool",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "koulutla-chennakesava-temple",
+   "name": "Koulutla Chennakesava Temple",
+   "wiki": "Koulutla Chennakesava Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Koulutla_Chennakesava_Temple",
+   "wikidata": "Q6434587",
+   "lat": 15.85639,
+   "lon": 77.37694,
+   "category": "Temple",
+   "district": "Kurnool",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "kurnool-ultra-mega-solar-park",
+   "name": "Kurnool Ultra Mega Solar Park",
+   "wiki": "Kurnool Ultra Mega Solar Park",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kurnool_Ultra_Mega_Solar_Park",
+   "wikidata": "Q29467237",
+   "lat": 15.68152,
+   "lon": 78.28375,
+   "category": "Monument",
+   "district": "Kurnool",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "rajolibanda-diversion-scheme",
+   "name": "Rajolibanda Diversion Scheme",
+   "wiki": "Rajolibanda Diversion Scheme",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rajolibanda_Diversion_Scheme",
+   "wikidata": "Q7286364",
+   "lat": 15.96222,
+   "lon": 77.18361,
+   "category": "Monument",
+   "district": "Kurnool",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "sanjeevaiah-sagar",
+   "name": "Sanjeevaiah Sagar",
+   "wiki": "Sanjeevaiah Sagar",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sanjeevaiah_Sagar",
+   "wikidata": "Q96404946",
+   "lat": 15.6935,
+   "lon": 77.6191,
+   "category": "Monument",
+   "district": "Kurnool",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "shahi-jamia-mosque",
+   "name": "Shahi Jamia Mosque",
+   "wiki": "Shahi Jamia Mosque",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Shahi_Jamia_Mosque",
+   "wikidata": "Q7461658",
+   "lat": 15.62556,
+   "lon": 77.27222,
+   "category": "Monument",
+   "district": "Kurnool",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "poola-subbaiah-veligonda-project",
+   "name": "Poola Subbaiah Veligonda Project",
+   "wiki": "Poola Subbaiah Veligonda Project",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Poola_Subbaiah_Veligonda_Project",
+   "wikidata": "Q19899139",
+   "lat": 15.64972,
+   "lon": 79.11028,
+   "category": "Monument",
+   "district": "Markapuram",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "srisailam-dam",
+   "name": "Srisailam Dam",
+   "wiki": "Srisailam Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Srisailam_Dam",
+   "wikidata": "Q1552235",
+   "lat": 16.08972,
+   "lon": 78.89833,
+   "category": "Monument",
+   "district": "Nandyal",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "kandaleru-dam",
+   "name": "Kandaleru Dam",
+   "wiki": "Kandaleru Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kandaleru_Dam",
+   "wikidata": "Q6361260",
+   "lat": 14.33528,
+   "lon": 79.62472,
+   "category": "Monument",
+   "district": "Nellore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "kodandarama-temple-buchireddipalem",
+   "name": "Kodandarama Temple, Buchireddipalem",
+   "wiki": "Kodandarama Temple, Buchireddipalem",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Buchireddipalem",
+   "wikidata": "Q17069954",
+   "lat": 14.54556,
+   "lon": 79.88167,
+   "category": "Temple",
+   "district": "Nellore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "krishnapatnam-port",
+   "name": "Krishnapatnam Port",
+   "wiki": "Krishnapatnam Port",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Krishnapatnam_Port",
+   "wikidata": "Q6437585",
+   "lat": 14.25,
+   "lon": 80.13333,
+   "category": "Monument",
+   "district": "Nellore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "meenakshi-power-plant-nellore",
+   "name": "Meenakshi Power Plant Nellore",
+   "wiki": "Meenakshi Power Plant Nellore",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Meenakshi_Power_Plant_Nellore",
+   "wikidata": "Q108821997",
+   "lat": 14.21243,
+   "lon": 80.08988,
+   "category": "Monument",
+   "district": "Nellore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "ramatheertam",
+   "name": "Ramatheertam",
+   "wiki": "Ramatheertam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Ramatheertam",
+   "wikidata": "Q7289109",
+   "lat": 14.6479,
+   "lon": 80.1445,
+   "category": "Monument",
+   "district": "Nellore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "siddalakona",
+   "name": "Siddalakona",
+   "wiki": "Siddalakona",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Siddalakona",
+   "wikidata": "Q19898356",
+   "lat": 14.20377,
+   "lon": 79.72673,
+   "category": "Monument",
+   "district": "Nellore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "somasila-dam",
+   "name": "Somasila Dam",
+   "wiki": "Somasila Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Somasila_Dam",
+   "wikidata": "Q21855118",
+   "lat": 14.48944,
+   "lon": 79.30528,
+   "category": "Monument",
+   "district": "Nellore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "sri-moolastaneswara-swamy-temple-mulapeta",
+   "name": "Sri Moolastaneswara Swamy Temple, Mulapeta",
+   "wiki": "Sri Moolastaneswara Swamy Temple, Mulapeta",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Moolastaneswara_Swamy_Temple,_Mulapeta",
+   "wikidata": "Q16338809",
+   "lat": 14.4483,
+   "lon": 79.9695,
+   "category": "Temple",
+   "district": "Nellore",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "sri-talpagiri-ranganadha-swamy-temple-nellore",
+   "name": "Sri Talpagiri Ranganadha Swamy Temple, Nellore",
+   "wiki": "Sri Talpagiri Ranganadha Swamy Temple, Nellore",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Talpagiri_Ranganadha_Swamy_Temple,_Nellore",
+   "wikidata": "Q133457454",
+   "lat": 14.87885,
+   "lon": 79.29786,
+   "category": "Temple",
+   "district": "Nellore",
    "signals": [
     "category",
     "wikipedia"

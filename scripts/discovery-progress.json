@@ -35,7 +35,7 @@
   "jammu-kashmir"
  ],
  "in_progress": "andhra-pradesh",
- "in_progress_district": "Kurnool",
+ "in_progress_district": "NTR",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -51,7 +51,11 @@
    "Kadapa",
    "Kakinada",
    "Konaseema",
-   "Krishna"
+   "Krishna",
+   "Kurnool",
+   "Markapuram",
+   "Nandyal",
+   "Nellore"
   ]
  },
  "started": "2026-11-29T22:17:06"
