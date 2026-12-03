@@ -152,7 +152,7 @@
    "state": "Bihar",
    "slug": "bihar",
    "kind": "State",
-   "count": 61,
+   "count": 62,
    "center": [
     25.65,
     85.35
@@ -1277,5 +1277,5 @@
    ]
   }
  ],
- "total": 1589
+ "total": 1590
 }
