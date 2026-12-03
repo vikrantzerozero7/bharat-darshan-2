@@ -395,7 +395,7 @@
    "state": "Haryana",
    "slug": "haryana",
    "kind": "State",
-   "count": 38,
+   "count": 39,
    "center": [
     29.15,
     76.0
@@ -1286,5 +1286,5 @@
    ]
   }
  ],
- "total": 1667
+ "total": 1668
 }
