@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T20:50:20",
- "count": 1345,
+ "updated": "2026-12-03T20:52:03",
+ "count": 1347,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -20811,6 +20811,48 @@
    "lon": 80.45013,
    "category": "Lake",
    "district": "Gondia",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "narsi-hingoli",
+   "name": "Narsi, Hingoli",
+   "wiki": "Narsi, Hingoli",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Narsi,_Hingoli",
+   "wikidata": "Q24934741",
+   "lat": 19.79908,
+   "lon": 77.1476,
+   "category": "Monument",
+   "district": "Hingoli",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "siddheshwar-dam",
+   "name": "Siddheshwar Dam",
+   "wiki": "Siddheshwar Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Siddheshwar_Dam",
+   "wikidata": "Q7508153",
+   "lat": 19.59054,
+   "lon": 76.95607,
+   "category": "Lake",
+   "district": "Hingoli",
    "signals": [
     "category",
     "wikipedia"
