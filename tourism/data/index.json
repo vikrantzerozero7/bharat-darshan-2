@@ -659,7 +659,7 @@
    "state": "Madhya Pradesh",
    "slug": "madhya-pradesh",
    "kind": "State",
-   "count": 142,
+   "count": 148,
    "center": [
     23.3,
     78.0
@@ -1299,5 +1299,5 @@
    ]
   }
  ],
- "total": 1977
+ "total": 1983
 }
