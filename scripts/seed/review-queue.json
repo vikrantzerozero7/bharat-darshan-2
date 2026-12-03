@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T17:17:32",
- "count": 1273,
+ "updated": "2026-12-03T17:23:35",
+ "count": 1274,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -19035,6 +19035,27 @@
    "district": "Indore",
    "signals": [
     "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "adhartal",
+   "name": "Adhartal",
+   "wiki": "Adhartal",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Adhartal",
+   "wikidata": "Q24951803",
+   "lat": 23.2,
+   "lon": 79.95,
+   "category": "Lake",
+   "district": "Jabalpur",
+   "signals": [
+    "geosearch",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
