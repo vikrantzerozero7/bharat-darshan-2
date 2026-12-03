@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T01:48:05",
- "count": 832,
+ "updated": "2026-12-03T02:10:01",
+ "count": 833,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -5263,6 +5263,27 @@
   },
   {
    "state": "chhattisgarh",
+   "slug": "hemchand-yadav-vishwavidyalaya",
+   "name": "Hemchand Yadav Vishwavidyalaya",
+   "wiki": "Hemchand Yadav Vishwavidyalaya",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Hemchand_Yadav_Vishwavidyalaya",
+   "wikidata": "Q20552085",
+   "lat": 21.19561,
+   "lon": 81.29977,
+   "category": "Monument",
+   "district": "Durg",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "chhattisgarh",
    "slug": "indal-deul-temple",
    "name": "Indal Deul Temple",
    "wiki": "Indal Deul Temple",
@@ -5299,7 +5320,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-11-22",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5344,7 +5365,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-11-22",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
