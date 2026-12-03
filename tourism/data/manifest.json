@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-03T07:08:11+0000",
+ "generatedAt": "2026-12-03T07:36:52+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 1692,
-  "photos": 1671,
+  "places": 1699,
+  "photos": 1678,
   "states": 35,
-  "reviewQueue": 985,
+  "reviewQueue": 982,
   "districtsCovered": 500,
   "districtsReference": 768
  },
@@ -36,7 +36,7 @@
    "state": "Bihar",
    "count": 63,
    "photos": 63,
-   "sha256": "1df0070a2ecc4f3f"
+   "sha256": "44678ea15b91bcbc"
   },
   {
    "slug": "chhattisgarh",
@@ -57,14 +57,14 @@
    "state": "Gujarat",
    "count": 100,
    "photos": 99,
-   "sha256": "e95275bac2837e8d"
+   "sha256": "21582d524113b1f0"
   },
   {
    "slug": "haryana",
    "state": "Haryana",
    "count": 39,
    "photos": 39,
-   "sha256": "28b9cac3697d4731"
+   "sha256": "a2e43c203486d702"
   },
   {
    "slug": "himachal-pradesh",
@@ -104,9 +104,9 @@
   {
    "slug": "maharashtra",
    "state": "Maharashtra",
-   "count": 77,
-   "photos": 76,
-   "sha256": "5545edcb6b4edfb5"
+   "count": 83,
+   "photos": 82,
+   "sha256": "3ee1dde960aa8b3c"
   },
   {
    "slug": "manipur",
@@ -202,9 +202,9 @@
   {
    "slug": "west-bengal",
    "state": "West Bengal",
-   "count": 68,
-   "photos": 67,
-   "sha256": "08bd9e7b311b8479"
+   "count": 69,
+   "photos": 68,
+   "sha256": "c292c9588173e160"
   },
   {
    "slug": "andaman-nicobar",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-03T07:08:11+0000",
-  "added": 36,
+  "at": "2026-12-03T07:36:52+0000",
+  "added": 7,
   "removed": 0,
-  "updated": 83,
-  "photosBefore": 1635,
-  "photosAfter": 1671
+  "updated": 52,
+  "photosBefore": 1671,
+  "photosAfter": 1678
  }
 }
