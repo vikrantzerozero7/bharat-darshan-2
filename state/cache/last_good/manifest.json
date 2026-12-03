@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-02T22:42:41+0000",
+ "generatedAt": "2026-12-02T23:34:17+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 1563,
-  "photos": 1543,
+  "places": 1566,
+  "photos": 1546,
   "states": 35,
-  "reviewQueue": 782,
+  "reviewQueue": 783,
   "districtsCovered": 492,
   "districtsReference": 768
  },
@@ -27,9 +27,9 @@
   {
    "slug": "assam",
    "state": "Assam",
-   "count": 46,
-   "photos": 46,
-   "sha256": "bbe094d4e58b47eb"
+   "count": 49,
+   "photos": 49,
+   "sha256": "e27cbfc8625881a4"
   },
   {
    "slug": "bihar",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-02T22:42:41+0000",
-  "added": 15,
+  "at": "2026-12-02T23:34:17+0000",
+  "added": 3,
   "removed": 0,
-  "updated": 37,
-  "photosBefore": 1528,
-  "photosAfter": 1543
+  "updated": 21,
+  "photosBefore": 1543,
+  "photosAfter": 1546
  }
 }
