@@ -596,7 +596,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 156,
+   "count": 162,
    "center": [
     10.55,
     76.2
@@ -1295,5 +1295,5 @@
    ]
   }
  ],
- "total": 1926
+ "total": 1932
 }
