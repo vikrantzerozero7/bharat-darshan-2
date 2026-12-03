@@ -100,7 +100,8 @@
    "Tikamgarh",
    "Ujjain",
    "Vidisha"
-  ]
+  ],
+  "maharashtra": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -415,6 +416,9 @@
    "Sidhi",
    "Singrauli",
    "Umaria"
+  ],
+  "maharashtra": [
+   "Ahilyanagar"
   ]
  },
  "started": "2026-12-03T09:03:03"
