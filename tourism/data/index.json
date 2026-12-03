@@ -729,7 +729,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 87,
+   "count": 91,
    "center": [
     18.8,
     77.0
@@ -737,6 +737,7 @@
    "districts": [
     "Ahilyanagar",
     "Akola",
+    "Amravati",
     "Buldhana",
     "Chandrapur",
     "Chhatrapati Sambhajinagar",
@@ -763,6 +764,7 @@
     "Cave",
     "Fort",
     "Hill Station",
+    "Lake",
     "Monument",
     "Temple",
     "Wildlife"
@@ -1301,5 +1303,5 @@
    ]
   }
  ],
- "total": 2015
+ "total": 2019
 }
