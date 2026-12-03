@@ -341,7 +341,7 @@
    "state": "Gujarat",
    "slug": "gujarat",
    "kind": "State",
-   "count": 70,
+   "count": 72,
    "center": [
     22.3,
     71.4
@@ -362,6 +362,7 @@
     "Jamnagar",
     "Junagadh",
     "Kachchh",
+    "Kheda",
     "Mahesana",
     "Mahisagar",
     "Mehsana",
@@ -1279,5 +1280,5 @@
    ]
   }
  ],
- "total": 1625
+ "total": 1627
 }
