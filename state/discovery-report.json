@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T07:09:19",
+ "at": "2026-12-03T07:38:16",
  "sources": [
   "category",
   "geo",
@@ -708,7 +708,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 53,
+   "seedTotal": 54,
    "added": [
     {
      "name": "Lankeshwar Temple",
@@ -1064,8 +1064,7 @@
      "distanceKm": 0.3,
      "wikiUrl": "https://en.wikipedia.org/wiki/Dhua_Kund",
      "wikidata": "Q12434605",
-     "source": "Waterfalls of Bihar",
-     "addedAt": "2026-12-03"
+     "source": "Waterfalls of Bihar"
     },
     {
      "parent": "bihar-son-bhandar-caves",
@@ -1790,7 +1789,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 68,
+   "seedTotal": 69,
    "added": [
     {
      "name": "Mallikarjuna Temple, Goa",
@@ -2276,8 +2275,7 @@
      "distanceKm": 0.34,
      "wikiUrl": "https://en.wikipedia.org/wiki/Kaba_Gandhi_No_Delo",
      "wikidata": "Q6343704",
-     "source": "Museums in Gujarat",
-     "addedAt": "2026-12-03"
+     "source": "Museums in Gujarat"
     },
     {
      "parent": "gujarat-laxmi-vilas-palace",
@@ -2616,8 +2614,7 @@
      "distanceKm": 0.57,
      "wikiUrl": "https://en.wikipedia.org/wiki/Agroha_Dham",
      "wikidata": "Q4694243",
-     "source": "Hindu temples in Haryana",
-     "addedAt": "2026-12-03"
+     "source": "Hindu temples in Haryana"
     },
     {
      "parent": "haryana-firoz-shah-palace-complex",
@@ -4765,62 +4762,32 @@
   "maharashtra": {
    "state": "maharashtra",
    "district": "",
-   "candidates": 1081,
+   "candidates": 1082,
    "considered": 80,
-   "accepted": 10,
-   "picked": 6,
-   "seedTotal": 83,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 87,
    "added": [
     {
-     "name": "Tung Fort",
-     "district": "Pune",
+     "name": "Bankot fort",
+     "district": "Ratnagiri",
      "category": "Fort",
-     "wikidata": "Q7852984",
-     "lat": 18.66027,
-     "lon": 73.46314,
+     "wikidata": "Q38251261",
+     "lat": 17.97322,
+     "lon": 73.04253,
      "sources": [
       "category",
-      "geosearch",
-      "hiwiki",
       "wikidata",
       "wikipedia"
      ]
     },
     {
-     "name": "Visapur Fort",
-     "district": "Pune",
-     "category": "Fort",
-     "wikidata": "Q14238582",
-     "lat": 18.72173,
-     "lon": 73.49017,
-     "sources": [
-      "category",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Worli Fort",
-     "district": "Mumbai Suburban",
-     "category": "Fort",
-     "wikidata": "Q5218318",
-     "lat": 19.0238,
-     "lon": 72.8166,
-     "sources": [
-      "category",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Avandha Fort",
+     "name": "Bhaskargad",
      "district": "Nashik",
      "category": "Fort",
-     "wikidata": "Q55604541",
-     "lat": 19.74633,
-     "lon": 73.83717,
+     "wikidata": "Q28174165",
+     "lat": 19.90397,
+     "lon": 73.43067,
      "sources": [
       "category",
       "wikidata",
@@ -4828,25 +4795,25 @@
      ]
     },
     {
-     "name": "Avchitgad",
-     "district": "Raigad",
-     "category": "Fort",
-     "wikidata": "Q4827896",
-     "lat": 18.47411,
-     "lon": 73.11864,
-     "sources": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Baneshwar",
+     "name": "Bhuleshwar Temple",
      "district": "Pune",
      "category": "Temple",
-     "wikidata": "Q4854842",
-     "lat": 18.34,
-     "lon": 73.47,
+     "wikidata": "Q4902130",
+     "lat": 18.43587,
+     "lon": 74.24108,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Bhushangad",
+     "district": "Satara",
+     "category": "Fort",
+     "wikidata": "Q4902228",
+     "lat": 17.4648,
+     "lon": 74.4063,
      "sources": [
       "category",
       "wikidata",
@@ -4870,36 +4837,6 @@
    ],
    "review": 8,
    "rejected": [
-    {
-     "title": "Harihar fort",
-     "reason": "duplicate",
-     "category": "Forts in Nashik district"
-    },
-    {
-     "title": "Harishchandragad",
-     "reason": "duplicate",
-     "category": "Forts in Ahmednagar district"
-    },
-    {
-     "title": "Jivdhan",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
-    },
-    {
-     "title": "Kalaram Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Karnala Fort",
-     "reason": "duplicate",
-     "category": "Forts in Raigad district"
-    },
-    {
-     "title": "Khanderi",
-     "reason": "duplicate",
-     "category": "Forts in Raigad district"
-    },
     {
      "title": "Kopeshwar Temple",
      "reason": "duplicate",
@@ -5036,6 +4973,11 @@
      "category": "Hindu temples in Maharashtra"
     },
     {
+     "title": "Tung Fort",
+     "reason": "duplicate",
+     "category": "Forts in Pune district"
+    },
+    {
      "title": "Udgir Fort",
      "reason": "duplicate",
      "category": "Forts in Maharashtra"
@@ -5046,9 +4988,19 @@
      "category": "Hindu temples in Maharashtra"
     },
     {
+     "title": "Visapur Fort",
+     "reason": "duplicate",
+     "category": "Forts in Pune district"
+    },
+    {
      "title": "Vithoba Temple",
      "reason": "duplicate",
      "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Worli Fort",
+     "reason": "duplicate",
+     "category": "Forts around Mumbai"
     },
     {
      "title": "Yamai Temple",
@@ -5101,6 +5053,16 @@
      "category": "Forts in Maharashtra"
     },
     {
+     "title": "Avandha Fort",
+     "reason": "duplicate",
+     "category": "Forts in Nashik district"
+    },
+    {
+     "title": "Avchitgad",
+     "reason": "duplicate",
+     "category": "Forts in Raigad district"
+    },
+    {
      "title": "Badami Shivalaya",
      "reason": "outside state (Karnataka)",
      "category": "Wikidata"
@@ -5129,6 +5091,11 @@
      "title": "Banashankari Amma Temple",
      "reason": "outside state (Karnataka)",
      "category": "Wikidata"
+    },
+    {
+     "title": "Baneshwar",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
     },
     {
      "title": "Bawangaja",
@@ -7429,7 +7396,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 123,
+   "seedTotal": 124,
    "added": [
     {
      "name": "Khatu Shyam Temple",
@@ -10126,23 +10093,10 @@
    "district": "",
    "candidates": 286,
    "considered": 80,
-   "accepted": 1,
-   "picked": 1,
+   "accepted": 0,
+   "picked": 0,
    "seedTotal": 69,
-   "added": [
-    {
-     "name": "Netaji Bhawan",
-     "district": "Kolkata",
-     "category": "Museum",
-     "wikidata": "Q11325387",
-     "lat": 22.53758,
-     "lon": 88.35125,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
+   "added": [],
    "merged": [
     {
      "parent": "west-bengal-victoria-memorial",
@@ -10226,8 +10180,7 @@
      "distanceKm": 0.35,
      "wikiUrl": "https://en.wikipedia.org/wiki/Malleswar_Temple",
      "wikidata": "Q20824311",
-     "source": "Hindu temples in Bankura district",
-     "addedAt": "2026-12-03"
+     "source": "Hindu temples in Bankura district"
     },
     {
      "parent": "west-bengal-chandrakona-jorbangla-temple",
@@ -10280,11 +10233,6 @@
    ],
    "review": 12,
    "rejected": [
-    {
-     "title": "Buxa Tiger Reserve",
-     "reason": "duplicate",
-     "category": "National parks in West Bengal"
-    },
     {
      "title": "Chandrakona Jorbangla Temple",
      "reason": "duplicate",
@@ -10569,6 +10517,11 @@
      "title": "Nepali Sahitya Sammelan, Darjeeling",
      "reason": "merged into Chowrasta",
      "category": "Darjeeling"
+    },
+    {
+     "title": "Netaji Bhawan",
+     "reason": "duplicate",
+     "category": "Museums in Kolkata"
     },
     {
      "title": "Nrisingha Temple, Nadia",
@@ -12938,7 +12891,7 @@
    ]
   }
  },
- "written": 10,
+ "written": 7,
  "merged": 179,
  "review": 984
 }

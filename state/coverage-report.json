@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T07:35:05",
+ "generatedAt": "2026-12-03T07:46:05",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -7353,20 +7353,20 @@
   "maharashtra": {
    "state": "Maharashtra",
    "slug": "maharashtra",
-   "places": 83,
-   "photos": 82,
+   "places": 87,
+   "photos": 86,
    "districtsCovered": 23,
    "districtsReference": 35,
    "districts": {
-    "Pune": 15,
+    "Pune": 16,
     "Thane": 9,
+    "Nashik": 8,
     "Raigad": 8,
-    "Nashik": 7,
+    "Satara": 6,
     "Ahilyanagar": 5,
-    "Satara": 5,
+    "Ratnagiri": 5,
     "Chhatrapati Sambhajinagar": 4,
     "Palghar": 4,
-    "Ratnagiri": 4,
     "Dharashiv": 3,
     "Kolhapur": 3,
     "Mumbai Suburban": 3,
@@ -7407,8 +7407,8 @@
     "Mumbai"
    ],
    "categories": {
-    "Fort": 42,
-    "Temple": 33,
+    "Fort": 45,
+    "Temple": 34,
     "Monument": 3,
     "Cave": 2,
     "Hill Station": 2,
@@ -7430,20 +7430,20 @@
     "Fort": {
      "Pune": 9,
      "Raigad": 7,
+     "Nashik": 5,
      "Thane": 5,
      "Ahilyanagar": 4,
-     "Nashik": 4,
+     "Satara": 4,
      "Palghar": 3,
-     "Satara": 3,
      "Dharashiv": 2,
+     "Ratnagiri": 2,
      "Akola": 1,
      "Latur": 1,
      "Mumbai Suburban": 1,
-     "Nanded": 1,
-     "Ratnagiri": 1
+     "Nanded": 1
     },
     "Temple": {
-     "Pune": 5,
+     "Pune": 6,
      "Thane": 4,
      "Kolhapur": 3,
      "Ratnagiri": 3,
@@ -7480,8 +7480,8 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 221,
-    "cellsWithPlaces": 39,
-    "cellsWithCandidates": 45
+    "cellsWithPlaces": 40,
+    "cellsWithCandidates": 46
    },
    "reviewQueue": 52,
    "famousGaps": [
@@ -16089,8 +16089,8 @@
   }
  },
  "totals": {
-  "places": 1699,
-  "photos": 1678,
+  "places": 1703,
+  "photos": 1682,
   "reviewQueue": 982,
   "districtsCovered": 500,
   "districtsReference": 768
