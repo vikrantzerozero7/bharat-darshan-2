@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T06:44:58",
- "count": 987,
+ "updated": "2026-12-03T06:53:01",
+ "count": 988,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -10654,6 +10654,27 @@
    "firstSeen": "2026-12-03"
   },
   {
+   "state": "himachal-pradesh",
+   "slug": "kutlehar-fort",
+   "name": "Kutlehar Fort",
+   "wiki": "Kutlehar Fort",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kutlehar_Fort",
+   "wikidata": "",
+   "lat": 31.627,
+   "lon": 76.375,
+   "category": "Monument",
+   "district": "Una",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
    "state": "jammu-kashmir",
    "slug": "brari-nambal",
    "name": "Brari Nambal",
@@ -11069,15 +11090,15 @@
    "wiki": "Bandh Dih",
    "wikiUrl": "https://en.wikipedia.org/wiki/Bandh_Dih",
    "wikidata": "Q48725956",
-   "lat": 23.665333,
-   "lon": 86.016244,
+   "lat": 23.66533,
+   "lon": 86.01624,
    "category": "Lake",
    "district": "Bokaro",
    "signals": [
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11098,7 +11119,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
