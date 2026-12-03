@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-03T14:59:30",
+ "updated": "2026-12-03T15:08:34",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -5222,6 +5222,19 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/Arohana_Marthoma_Church,_Anicadu",
    "wikidata": "Q4795483",
    "source": "Churches in Pathanamthitta district",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "kerala-gandhari-amman-kovil",
+   "parentName": "Gandhari Amman Kovil",
+   "name": "Beemapally",
+   "lat": 8.49595,
+   "lon": 76.95438,
+   "category": "Monument",
+   "distanceKm": 0.59,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Beemapally",
+   "wikidata": "Q13113661",
+   "source": "Tourist attractions in Thiruvananthapuram",
    "addedAt": "2026-12-03"
   }
  ],
