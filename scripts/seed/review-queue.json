@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T18:13:04",
- "count": 1276,
+ "updated": "2026-12-03T18:17:03",
+ "count": 1277,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -19098,6 +19098,27 @@
    "district": "Morena",
    "signals": [
     "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "singorgarh-fort",
+   "name": "Singorgarh fort",
+   "wiki": "Singorgarh fort",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Singorgarh_fort",
+   "wikidata": "Q29467543",
+   "lat": 23.535,
+   "lon": 79.752,
+   "category": "Fort",
+   "district": "Narsinghpur",
+   "signals": [
+    "article",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
