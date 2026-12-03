@@ -729,7 +729,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 148,
+   "count": 149,
    "center": [
     18.8,
     77.0
@@ -757,6 +757,7 @@
     "Nandurbar",
     "Nashik",
     "Palghar",
+    "Parbhani",
     "Pune",
     "Raigad",
     "Ratnagiri",
@@ -1311,5 +1312,5 @@
    ]
   }
  ],
- "total": 2076
+ "total": 2077
 }
