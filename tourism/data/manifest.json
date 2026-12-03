@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-03T09:05:15+0000",
+ "generatedAt": "2026-12-03T14:45:45+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 1711,
-  "photos": 1690,
+  "places": 1908,
+  "photos": 1887,
   "states": 35,
-  "reviewQueue": 995,
-  "districtsCovered": 500,
+  "reviewQueue": 1253,
+  "districtsCovered": 505,
   "districtsReference": 768
  },
  "states": [
   {
    "slug": "andhra-pradesh",
    "state": "Andhra Pradesh",
-   "count": 85,
-   "photos": 85,
-   "sha256": "cd0dea96b9177161"
+   "count": 91,
+   "photos": 91,
+   "sha256": "4ea1650f18c33c39"
   },
   {
    "slug": "arunachal-pradesh",
@@ -34,9 +34,9 @@
   {
    "slug": "bihar",
    "state": "Bihar",
-   "count": 63,
-   "photos": 63,
-   "sha256": "44678ea15b91bcbc"
+   "count": 68,
+   "photos": 68,
+   "sha256": "3b4419c858805d61"
   },
   {
    "slug": "chhattisgarh",
@@ -48,16 +48,16 @@
   {
    "slug": "goa",
    "state": "Goa",
-   "count": 65,
-   "photos": 65,
-   "sha256": "d40de5c239b298a7"
+   "count": 73,
+   "photos": 73,
+   "sha256": "68c5e5943b1960bf"
   },
   {
    "slug": "gujarat",
    "state": "Gujarat",
-   "count": 100,
-   "photos": 99,
-   "sha256": "21582d524113b1f0"
+   "count": 109,
+   "photos": 108,
+   "sha256": "3ae9918ccd4b089d"
   },
   {
    "slug": "haryana",
@@ -69,30 +69,30 @@
   {
    "slug": "himachal-pradesh",
    "state": "Himachal Pradesh",
-   "count": 77,
-   "photos": 77,
-   "sha256": "6321f09acbb4d5b0"
+   "count": 80,
+   "photos": 80,
+   "sha256": "17e71ec71fec2846"
   },
   {
    "slug": "jharkhand",
    "state": "Jharkhand",
-   "count": 37,
-   "photos": 37,
-   "sha256": "cd728317603c94b3"
+   "count": 45,
+   "photos": 45,
+   "sha256": "914b0ea439fcd295"
   },
   {
    "slug": "karnataka",
    "state": "Karnataka",
-   "count": 61,
-   "photos": 60,
-   "sha256": "2b748ff3a4ad81c5"
+   "count": 165,
+   "photos": 164,
+   "sha256": "ca11e5bd9096a774"
   },
   {
    "slug": "kerala",
    "state": "Kerala",
-   "count": 84,
-   "photos": 84,
-   "sha256": "3fa0b86a4b03a192"
+   "count": 138,
+   "photos": 138,
+   "sha256": "20753bd95c91ac7e"
   },
   {
    "slug": "madhya-pradesh",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-03T09:05:15+0000",
-  "added": 2,
+  "at": "2026-12-03T14:45:45+0000",
+  "added": 197,
   "removed": 0,
-  "updated": 13,
-  "photosBefore": 1688,
-  "photosAfter": 1690
+  "updated": 279,
+  "photosBefore": 1690,
+  "photosAfter": 1887
  }
 }
