@@ -729,7 +729,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 100,
+   "count": 103,
    "center": [
     18.8,
     77.0
@@ -745,6 +745,7 @@
     "Dharashiv",
     "Dhule",
     "Gadchiroli",
+    "Gondia",
     "Kolhapur",
     "Latur",
     "Mumbai",
@@ -1305,5 +1306,5 @@
    ]
   }
  ],
- "total": 2028
+ "total": 2031
 }
