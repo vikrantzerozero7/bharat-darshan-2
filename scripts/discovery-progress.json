@@ -129,7 +129,8 @@
    "Wardha",
    "Washim",
    "Yavatmal"
-  ]
+  ],
+  "manipur": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -458,6 +459,9 @@
    "Mumbai",
    "Osmanabad",
    "Sangli"
+  ],
+  "manipur": [
+   "Bishnupur"
   ]
  },
  "started": "2026-12-03T09:03:03"
