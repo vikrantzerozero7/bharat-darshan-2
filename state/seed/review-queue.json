@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T07:03:03",
- "count": 989,
+ "updated": "2026-12-03T07:31:02",
+ "count": 984,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -16,7 +16,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -37,7 +37,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -58,7 +58,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -79,7 +79,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -100,7 +100,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -121,7 +121,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -142,7 +142,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -165,7 +165,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -186,7 +186,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -208,7 +208,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -230,7 +230,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -252,7 +252,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -531,6 +531,29 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "andhra-pradesh",
+   "slug": "kodandarama-temple-gollala-mamidada",
+   "name": "Kodandarama Temple, Gollala Mamidada",
+   "wiki": "Kodandarama Temple, Gollala Mamidada",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Gollala_Mamidada",
+   "wikidata": "Q104867029",
+   "lat": 16.93822,
+   "lon": 82.07378,
+   "category": "Monument",
+   "district": "East Godavari",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-22"
   },
   {
    "state": "andhra-pradesh",
@@ -870,27 +893,6 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-02"
-  },
-  {
-   "state": "andhra-pradesh",
-   "slug": "kodandarama-temple-gollala-mamidada",
-   "name": "Kodandarama Temple, Gollala Mamidada",
-   "wiki": "Kodandarama Temple, Gollala Mamidada",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Gollala_Mamidada",
-   "wikidata": "Q104867029",
-   "lat": 16.93822,
-   "lon": 82.07378,
-   "category": "Temple",
-   "district": "Kakinada",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-22"
   },
   {
    "state": "andhra-pradesh",
@@ -1293,27 +1295,6 @@
   },
   {
    "state": "andhra-pradesh",
-   "slug": "kanaka-durga-temple",
-   "name": "Kanaka Durga Temple",
-   "wiki": "Kanaka Durga Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple",
-   "wikidata": "Q6360375",
-   "lat": 16.51903,
-   "lon": 80.62149,
-   "category": "Temple",
-   "district": "NTR",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "state": "andhra-pradesh",
    "slug": "kanaka-durga-varadhi",
    "name": "Kanaka Durga Varadhi",
    "wiki": "Kanaka Durga Varadhi",
@@ -1574,13 +1555,14 @@
    "wikidata": "Q3764606",
    "lat": 16.25446,
    "lon": 80.26387,
-   "category": "Monument",
+   "category": "Fort",
    "district": "Palnadu",
    "signals": [
     "category",
+    "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2084,7 +2066,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2104,7 +2086,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2125,7 +2107,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2145,7 +2127,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2165,7 +2147,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2185,7 +2167,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2207,7 +2189,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2227,7 +2209,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2250,7 +2232,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2270,7 +2252,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2291,7 +2273,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2311,7 +2293,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2331,7 +2313,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2351,7 +2333,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2371,7 +2353,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2393,7 +2375,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2413,7 +2395,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2434,7 +2416,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2454,7 +2436,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2476,7 +2458,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2498,7 +2480,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2518,7 +2500,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2538,7 +2520,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2559,7 +2541,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2581,7 +2563,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2603,7 +2585,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2624,7 +2606,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2646,7 +2628,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2668,7 +2650,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2690,7 +2672,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2705,13 +2687,14 @@
    "wikidata": "Q2763748",
    "lat": 27.8775,
    "lon": 96.35917,
-   "category": "Stepwell",
+   "category": "Temple",
    "district": "Anjaw",
    "signals": [
+    "category",
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2729,10 +2712,12 @@
    "category": "Wildlife",
    "district": "Lower Dibang Valley",
    "signals": [
+    "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2755,7 +2740,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2778,7 +2763,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2802,7 +2787,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2824,7 +2809,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2845,7 +2830,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2867,7 +2852,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2889,7 +2874,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2911,7 +2896,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2933,7 +2918,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -2981,6 +2966,29 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "assam",
+   "slug": "dirgheshwari-temple",
+   "name": "Dirgheshwari temple",
+   "wiki": "Dirgheshwari temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Dirgheshwari_temple",
+   "wikidata": "Q5280751",
+   "lat": 26.24258,
+   "lon": 91.74939,
+   "category": "Temple",
+   "district": "Guwahati",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-21"
   },
   {
    "state": "assam",
@@ -3036,10 +3044,12 @@
    "category": "Temple",
    "district": "Kamrup",
    "signals": [
+    "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3110,27 +3120,6 @@
   },
   {
    "state": "assam",
-   "slug": "dirgheshwari-temple",
-   "name": "Dirgheshwari temple",
-   "wiki": "Dirgheshwari temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Dirgheshwari_temple",
-   "wikidata": "Q5280751",
-   "lat": 26.24258,
-   "lon": 91.74939,
-   "category": "Temple",
-   "district": "Kamrup Metropolitan",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "state": "assam",
    "slug": "garbhanga-wildlife-sanctuary",
    "name": "Garbhanga Wildlife Sanctuary",
    "wiki": "Garbhanga Wildlife Sanctuary",
@@ -3170,27 +3159,6 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-21"
-  },
-  {
-   "state": "assam",
-   "slug": "lankeshwar-temple",
-   "name": "Lankeshwar Temple",
-   "wiki": "Lankeshwar Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Lankeshwar_Temple",
-   "wikidata": "Q6487206",
-   "lat": 26.1444,
-   "lon": 91.64752,
-   "category": "Temple",
-   "district": "Kamrup Metropolitan",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-02"
   },
   {
    "state": "assam",
@@ -3288,10 +3256,12 @@
    "category": "Wildlife",
    "district": "Kokrajhar",
    "signals": [
+    "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3372,10 +3342,13 @@
    "category": "Temple",
    "district": "Sonitpur",
    "signals": [
+    "category",
     "geosearch",
+    "hiwiki",
+    "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3441,7 +3414,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3459,10 +3432,13 @@
    "category": "Temple",
    "district": "Sonitpur",
    "signals": [
+    "category",
     "geosearch",
+    "hiwiki",
+    "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3485,7 +3461,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3507,7 +3483,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3529,7 +3505,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3551,34 +3527,11 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-11-25"
-  },
-  {
-   "state": "bihar",
-   "slug": "dhua-kund",
-   "name": "Dhua Kund",
-   "wiki": "Dhua Kund",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Dhua_Kund",
-   "wikidata": "Q12434605",
-   "lat": 24.89165,
-   "lon": 84.04443,
-   "category": "Waterfall",
-   "district": "",
-   "signals": [
-    "category",
-    "hiwiki",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-22"
   },
   {
    "state": "bihar",
@@ -3597,7 +3550,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3619,7 +3572,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3641,7 +3594,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3663,7 +3616,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3685,7 +3638,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -3816,29 +3769,6 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-03"
-  },
-  {
-   "state": "bihar",
-   "slug": "mittheswarnath-shiv-temple",
-   "name": "Mittheswarnath Shiv Temple",
-   "wiki": "Mitheshwarnath Shiva Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Mitheshwarnath_Shiva_Temple",
-   "wikidata": "Q97738449",
-   "lat": 26.16967,
-   "lon": 85.90906,
-   "category": "Temple",
-   "district": "Darbhanga",
-   "signals": [
-    "geosearch",
-    "hiwiki",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-29"
   },
   {
    "state": "bihar",
@@ -4168,6 +4098,8 @@
    "district": "Nalanda",
    "signals": [
     "category",
+    "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -4277,7 +4209,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -4841,10 +4773,12 @@
    "wikidata": "Q141475263",
    "lat": 26.26254,
    "lon": 86.83436,
-   "category": "Temple",
+   "category": "Monument",
    "district": "Supaul",
    "signals": [
     "category",
+    "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -4931,7 +4865,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -4952,7 +4886,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -4974,7 +4908,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -4996,7 +4930,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5017,7 +4951,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5039,7 +4973,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5060,7 +4994,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5082,7 +5016,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5104,7 +5038,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5126,7 +5060,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5147,7 +5081,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5169,7 +5103,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5190,7 +5124,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5211,7 +5145,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5233,7 +5167,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5255,7 +5189,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5299,7 +5233,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5344,7 +5278,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5451,7 +5385,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5475,7 +5409,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5495,7 +5429,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5516,7 +5450,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5536,7 +5470,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5556,7 +5490,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5577,7 +5511,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5597,7 +5531,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5617,7 +5551,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5637,7 +5571,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5657,7 +5591,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5679,7 +5613,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5699,7 +5633,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5719,7 +5653,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5740,7 +5674,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5763,7 +5697,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5784,7 +5718,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5806,7 +5740,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5829,7 +5763,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5852,7 +5786,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5898,7 +5832,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5922,7 +5856,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5946,7 +5880,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6010,7 +5944,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6032,7 +5966,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6062,6 +5996,30 @@
   },
   {
    "state": "goa",
+   "slug": "vimleshwar-temple",
+   "name": "Vimleshwar Temple",
+   "wiki": "Vimleshwar Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Vimleshwar_Temple",
+   "wikidata": "Q7931291",
+   "lat": 15.165,
+   "lon": 74.107,
+   "category": "Temple",
+   "district": "Kushavati",
+   "signals": [
+    "category",
+    "geosearch",
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "goa",
    "slug": "alorna-fort",
    "name": "Alorna Fort",
    "wiki": "Alorna Fort",
@@ -6069,10 +6027,12 @@
    "wikidata": "Q10283773",
    "lat": 15.7,
    "lon": 73.905,
-   "category": "Monument",
+   "category": "Fort",
    "district": "North Goa",
    "signals": [
     "category",
+    "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -6097,7 +6057,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6183,7 +6143,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6206,7 +6166,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6277,6 +6237,29 @@
   },
   {
    "state": "goa",
+   "slug": "mandodari-temple-betki",
+   "name": "Mandodari Temple, Betki",
+   "wiki": "Mandodari Temple, Betki",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mandodari_Temple,_Betki",
+   "wikidata": "Q6748130",
+   "lat": 15.506,
+   "lon": 73.99,
+   "category": "Temple",
+   "district": "North Goa",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "goa",
    "slug": "mapusa-municipal-market",
    "name": "Mapusa Municipal Market",
    "wiki": "Mapusa Municipal Market",
@@ -6312,7 +6295,29 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "goa",
+   "slug": "naval-aviation-museum",
+   "name": "Naval Aviation Museum",
+   "wiki": "Naval Aviation Museum (Goa)",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Naval_Aviation_Museum_(Goa)",
+   "wikidata": "Q12063607",
+   "lat": 15.37474,
+   "lon": 73.83854,
+   "category": "Museum",
+   "district": "North Goa",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6331,6 +6336,8 @@
    "district": "North Goa",
    "signals": [
     "category",
+    "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -6352,6 +6359,8 @@
    "district": "North Goa",
    "signals": [
     "category",
+    "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -6395,6 +6404,8 @@
    "signals": [
     "category",
     "geosearch",
+    "hiwiki",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -6416,6 +6427,8 @@
    "district": "North Goa",
    "signals": [
     "category",
+    "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -6538,7 +6551,7 @@
    "wikidata": "Q5575071",
    "lat": 15.2649,
    "lon": 73.9415,
-   "category": "Monument",
+   "category": "Museum",
    "district": "South Goa",
    "signals": [
     "category",
@@ -6606,6 +6619,8 @@
    "district": "South Goa",
    "signals": [
     "category",
+    "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -6613,49 +6628,6 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-02"
-  },
-  {
-   "state": "goa",
-   "slug": "mandodari-temple-betki",
-   "name": "Mandodari Temple, Betki",
-   "wiki": "Mandodari Temple, Betki",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Mandodari_Temple,_Betki",
-   "wikidata": "Q6748130",
-   "lat": 15.506,
-   "lon": 73.99,
-   "category": "Temple",
-   "district": "South Goa",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-29"
-  },
-  {
-   "state": "goa",
-   "slug": "naval-aviation-museum",
-   "name": "Naval Aviation Museum",
-   "wiki": "Naval Aviation Museum (Goa)",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Naval_Aviation_Museum_(Goa)",
-   "wikidata": "Q12063607",
-   "lat": 15.37474,
-   "lon": 73.83854,
-   "category": "Museum",
-   "district": "South Goa",
-   "signals": [
-    "category",
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-30"
   },
   {
    "state": "goa",
@@ -6669,7 +6641,9 @@
    "category": "Fort",
    "district": "South Goa",
    "signals": [
+    "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -6712,6 +6686,9 @@
    "district": "South Goa",
    "signals": [
     "category",
+    "geosearch",
+    "hiwiki",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -6719,27 +6696,6 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-02"
-  },
-  {
-   "state": "goa",
-   "slug": "vimleshwar-temple",
-   "name": "Vimleshwar Temple",
-   "wiki": "Vimleshwar Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Vimleshwar_Temple",
-   "wikidata": "Q7931291",
-   "lat": 15.165,
-   "lon": 74.107,
-   "category": "Temple",
-   "district": "South Goa",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-30"
   },
   {
    "state": "gujarat",
@@ -6757,7 +6713,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6779,7 +6735,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7086,7 +7042,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7981,27 +7937,6 @@
   },
   {
    "state": "gujarat",
-   "slug": "kaba-gandhi-no-delo",
-   "name": "Kaba Gandhi No Delo",
-   "wiki": "Kaba Gandhi No Delo",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Kaba_Gandhi_No_Delo",
-   "wikidata": "Q6343704",
-   "lat": 22.29707,
-   "lon": 70.805,
-   "category": "Monument",
-   "district": "Rajkot",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "state": "gujarat",
    "slug": "ranjit-vilas-palace",
    "name": "Ranjit Vilas Palace",
    "wiki": "Ranjit Vilas Palace (Rajkot)",
@@ -8324,11 +8259,12 @@
    "wikidata": "Q2724583",
    "lat": 22.3314,
    "lon": 73.192,
-   "category": "Monument",
+   "category": "Temple",
    "district": "Vadodara",
    "signals": [
     "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -8521,7 +8457,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8543,7 +8479,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8565,7 +8501,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8631,7 +8567,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8654,7 +8590,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8761,27 +8697,6 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-29"
-  },
-  {
-   "state": "haryana",
-   "slug": "agroha-dham",
-   "name": "Agroha Dham",
-   "wiki": "Agroha Dham",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Agroha_Dham",
-   "wikidata": "Q4694243",
-   "lat": 29.33167,
-   "lon": 75.62528,
-   "category": "Monument",
-   "district": "Hisar",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
    "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
@@ -8801,6 +8716,8 @@
    "district": "Hisar",
    "signals": [
     "category",
+    "hiwiki",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -8929,6 +8846,7 @@
    "signals": [
     "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -9311,7 +9229,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -9642,11 +9560,12 @@
    "wikidata": "Q6785886",
    "lat": 30.76528,
    "lon": 76.82694,
-   "category": "Monument",
+   "category": "Temple",
    "district": "Panchkula",
    "signals": [
     "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -9835,7 +9754,9 @@
    "category": "Monument",
    "district": "Sonipat",
    "signals": [
+    "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -9859,7 +9780,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -9880,7 +9801,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -9901,7 +9822,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -9923,7 +9844,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -9944,7 +9865,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -9966,7 +9887,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -9989,7 +9910,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10010,7 +9931,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10033,7 +9954,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10069,11 +9990,12 @@
    "wikidata": "Q24883117",
    "lat": 32.52021,
    "lon": 76.03303,
-   "category": "Monument",
+   "category": "Temple",
    "district": "Chamba",
    "signals": [
     "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -10133,10 +10055,12 @@
    "wikidata": "Q125881279",
    "lat": 32.01667,
    "lon": 76.08333,
-   "category": "Monument",
+   "category": "Wildlife",
    "district": "Kangra",
    "signals": [
     "category",
+    "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -10162,7 +10086,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10206,7 +10130,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10242,10 +10166,11 @@
    "wikidata": "Q137550854",
    "lat": 31.96099,
    "lon": 77.11383,
-   "category": "Temple",
+   "category": "Monument",
    "district": "Kullu",
    "signals": [
     "category",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -10690,7 +10615,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10713,7 +10638,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10735,7 +10660,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10757,7 +10682,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10803,7 +10728,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10827,7 +10752,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10851,7 +10776,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10874,7 +10799,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10898,7 +10823,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10921,7 +10846,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10944,7 +10869,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10966,7 +10891,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -10989,7 +10914,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11011,7 +10936,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11033,7 +10958,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11054,7 +10979,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11077,7 +11002,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11179,7 +11104,9 @@
    "category": "Lake",
    "district": "Dhanbad",
    "signals": [
+    "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -11205,7 +11132,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11248,7 +11175,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11271,7 +11198,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11314,7 +11241,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11336,7 +11263,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11358,7 +11285,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11380,7 +11307,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11403,7 +11330,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -11762,7 +11689,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12016,7 +11943,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12314,7 +12241,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12337,7 +12264,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12360,7 +12287,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12426,7 +12353,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12447,7 +12374,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12510,7 +12437,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12531,7 +12458,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12553,7 +12480,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12700,7 +12627,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12721,7 +12648,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12743,7 +12670,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12764,7 +12691,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12786,7 +12713,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12807,7 +12734,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12828,7 +12755,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12849,7 +12776,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12870,7 +12797,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12891,7 +12818,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12913,7 +12840,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12935,7 +12862,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12957,7 +12884,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12978,7 +12905,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -12999,7 +12926,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13021,7 +12948,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13043,7 +12970,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13065,7 +12992,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13088,7 +13015,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13110,7 +13037,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13175,7 +13102,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13199,7 +13126,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13223,7 +13150,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13247,7 +13174,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13271,7 +13198,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13358,7 +13285,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13422,11 +13349,33 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "bhavangad-fort",
+   "name": "Bhavangad Fort",
+   "wiki": "Bhavangad Fort",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bhavangad_Fort",
+   "wikidata": "Q13119581",
+   "lat": 19.58428,
+   "lon": 72.74664,
+   "category": "Fort",
+   "district": "",
+   "signals": [
+    "category",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "maharashtra",
@@ -13555,7 +13504,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13578,7 +13527,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13601,7 +13550,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13709,7 +13658,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -13943,7 +13892,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14281,7 +14230,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14512,7 +14461,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14532,7 +14481,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14552,7 +14501,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14572,7 +14521,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14592,7 +14541,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14613,7 +14562,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14634,7 +14583,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14654,7 +14603,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14675,7 +14624,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14697,7 +14646,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14717,7 +14666,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14737,7 +14686,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14758,7 +14707,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14779,7 +14728,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14800,7 +14749,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14822,7 +14771,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14844,7 +14793,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14865,7 +14814,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14886,7 +14835,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14907,7 +14856,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14929,7 +14878,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14950,7 +14899,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14972,7 +14921,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -14993,7 +14942,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15014,7 +14963,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15035,7 +14984,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15056,7 +15005,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15077,7 +15026,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15099,7 +15048,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15120,7 +15069,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15141,7 +15090,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15164,7 +15113,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15187,7 +15136,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15211,7 +15160,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15232,7 +15181,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15254,7 +15203,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15276,7 +15225,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15297,7 +15246,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15318,7 +15267,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15340,7 +15289,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15361,7 +15310,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15382,7 +15331,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15403,7 +15352,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15425,7 +15374,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15447,7 +15396,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15469,7 +15418,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15491,7 +15440,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15513,7 +15462,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15534,7 +15483,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15557,7 +15506,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15579,7 +15528,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15600,7 +15549,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15621,7 +15570,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15642,7 +15591,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15664,7 +15613,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15685,7 +15634,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15706,7 +15655,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15728,7 +15677,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15749,7 +15698,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15773,7 +15722,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15796,7 +15745,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15818,7 +15767,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15842,7 +15791,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15865,7 +15814,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15887,7 +15836,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15910,7 +15859,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15932,7 +15881,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15956,7 +15905,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15977,7 +15926,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -15997,7 +15946,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16017,7 +15966,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16038,7 +15987,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16060,7 +16009,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16081,7 +16030,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16101,7 +16050,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16122,7 +16071,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16145,7 +16094,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16167,7 +16116,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16187,7 +16136,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16207,7 +16156,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16227,7 +16176,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16248,7 +16197,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16269,7 +16218,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16290,7 +16239,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16311,7 +16260,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16332,7 +16281,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16354,7 +16303,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16376,7 +16325,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16397,7 +16346,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16417,7 +16366,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16478,7 +16427,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16499,7 +16448,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16519,7 +16468,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16539,7 +16488,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16559,7 +16508,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16579,7 +16528,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16600,7 +16549,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16621,7 +16570,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16641,7 +16590,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16661,7 +16610,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16684,7 +16633,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16704,7 +16653,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16725,7 +16674,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16747,7 +16696,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16769,7 +16718,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16791,7 +16740,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16811,7 +16760,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16832,7 +16781,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "district unknown"
    ],
@@ -16852,7 +16801,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16873,7 +16822,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16894,7 +16843,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16914,7 +16863,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16935,7 +16884,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16956,7 +16905,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -16978,7 +16927,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17001,7 +16950,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17024,7 +16973,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17046,7 +16995,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17068,7 +17017,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17091,7 +17040,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17114,7 +17063,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17138,7 +17087,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17162,7 +17111,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17185,7 +17134,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17208,7 +17157,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17250,7 +17199,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17271,7 +17220,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17292,7 +17241,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17313,7 +17262,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17334,7 +17283,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17355,7 +17304,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17376,7 +17325,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17397,7 +17346,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17418,7 +17367,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17439,7 +17388,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17460,7 +17409,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17481,7 +17430,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17502,7 +17451,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17588,7 +17537,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17631,7 +17580,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17905,7 +17854,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17926,7 +17875,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17947,7 +17896,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17969,7 +17918,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -17990,7 +17939,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "district unknown"
    ],
@@ -18011,7 +17960,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18032,7 +17981,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18054,7 +18003,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18076,7 +18025,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18097,7 +18046,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18119,7 +18068,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18141,7 +18090,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18163,7 +18112,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18185,7 +18134,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18207,7 +18156,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18252,7 +18201,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18275,7 +18224,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18298,7 +18247,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18321,7 +18270,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18345,7 +18294,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18369,7 +18318,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18393,7 +18342,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18439,7 +18388,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18461,7 +18410,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18481,7 +18430,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18504,7 +18453,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18527,7 +18476,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18547,7 +18496,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18567,7 +18516,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18587,7 +18536,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18608,7 +18557,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18629,7 +18578,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18651,7 +18600,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18672,7 +18621,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18692,7 +18641,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18713,7 +18662,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18735,7 +18684,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18758,7 +18707,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18782,7 +18731,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18805,7 +18754,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18826,7 +18775,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18847,7 +18796,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18870,7 +18819,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18893,7 +18842,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18914,7 +18863,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18937,7 +18886,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18958,7 +18907,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -18981,7 +18930,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19004,7 +18953,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19025,7 +18974,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19067,7 +19016,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19109,7 +19058,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19151,7 +19100,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19173,7 +19122,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19215,7 +19164,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19236,7 +19185,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19258,7 +19207,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19280,7 +19229,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19302,7 +19251,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19368,7 +19317,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19390,7 +19339,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19412,7 +19361,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19434,7 +19383,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19456,7 +19405,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19478,7 +19427,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19501,7 +19450,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19525,7 +19474,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19549,7 +19498,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19572,7 +19521,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19595,7 +19544,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19618,7 +19567,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19638,7 +19587,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19660,7 +19609,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19680,7 +19629,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19701,7 +19650,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19722,7 +19671,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19742,7 +19691,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19762,7 +19711,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19806,7 +19755,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19827,7 +19776,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19848,7 +19797,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19868,7 +19817,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19888,7 +19837,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19908,7 +19857,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19928,7 +19877,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19948,7 +19897,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19968,7 +19917,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -19988,7 +19937,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20008,7 +19957,7 @@
    "signals": [
     "wikidata"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20029,7 +19978,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20052,7 +20001,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20095,7 +20044,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20116,7 +20065,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20139,7 +20088,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20160,7 +20109,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20181,7 +20130,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20202,7 +20151,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20223,7 +20172,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20247,7 +20196,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20291,7 +20240,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20314,7 +20263,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20336,7 +20285,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20382,7 +20331,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20404,7 +20353,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20494,7 +20443,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20562,7 +20511,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20583,7 +20532,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20604,7 +20553,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20627,7 +20576,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20650,7 +20599,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20671,7 +20620,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20692,7 +20641,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20713,7 +20662,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20736,7 +20685,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20757,7 +20706,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20780,7 +20729,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20802,7 +20751,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20825,7 +20774,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20849,7 +20798,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20872,7 +20821,7 @@
     "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20893,7 +20842,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20914,7 +20863,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20935,7 +20884,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20956,7 +20905,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20977,7 +20926,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -20998,7 +20947,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -21019,7 +20968,7 @@
     "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -21062,7 +21011,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -21106,7 +21055,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -21128,7 +21077,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -21150,7 +21099,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -21172,7 +21121,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
