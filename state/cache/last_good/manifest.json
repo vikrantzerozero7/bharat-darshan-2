@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-03T01:14:48+0000",
+ "generatedAt": "2026-12-03T02:57:19+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 1590,
-  "photos": 1570,
+  "places": 1598,
+  "photos": 1578,
   "states": 35,
-  "reviewQueue": 813,
-  "districtsCovered": 493,
+  "reviewQueue": 831,
+  "districtsCovered": 495,
   "districtsReference": 768
  },
  "states": [
@@ -34,16 +34,16 @@
   {
    "slug": "bihar",
    "state": "Bihar",
-   "count": 62,
-   "photos": 62,
-   "sha256": "9091d6e74b56bfd7"
+   "count": 63,
+   "photos": 63,
+   "sha256": "1df0070a2ecc4f3f"
   },
   {
    "slug": "chhattisgarh",
    "state": "Chhattisgarh",
-   "count": 51,
-   "photos": 46,
-   "sha256": "8ad69cf6e08fd4e6"
+   "count": 58,
+   "photos": 53,
+   "sha256": "58038c62b6dbeffc"
   },
   {
    "slug": "goa",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-03T01:14:48+0000",
-  "added": 24,
+  "at": "2026-12-03T02:57:19+0000",
+  "added": 8,
   "removed": 0,
-  "updated": 45,
-  "photosBefore": 1546,
-  "photosAfter": 1570
+  "updated": 26,
+  "photosBefore": 1570,
+  "photosAfter": 1578
  }
 }
