@@ -218,7 +218,7 @@
    "state": "Chhattisgarh",
    "slug": "chhattisgarh",
    "kind": "State",
-   "count": 51,
+   "count": 53,
    "center": [
     21.3,
     81.8
@@ -1278,5 +1278,5 @@
    ]
   }
  ],
- "total": 1591
+ "total": 1593
 }
