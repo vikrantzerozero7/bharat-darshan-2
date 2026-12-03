@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T08:45:23",
+ "generatedAt": "2026-12-03T08:56:29",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -13723,27 +13723,27 @@
   "west-bengal": {
    "state": "West Bengal",
    "slug": "west-bengal",
-   "places": 69,
-   "photos": 68,
+   "places": 75,
+   "photos": 74,
    "districtsCovered": 20,
    "districtsReference": 22,
    "districts": {
     "Bankura": 8,
+    "Kolkata": 8,
     "North 24 Parganas": 8,
-    "Kolkata": 7,
     "Darjeeling": 6,
     "Cooch Behar": 5,
     "Kalimpong": 5,
+    "Birbhum": 4,
+    "Paschim Medinipur": 4,
     "Purba Bardhaman": 4,
+    "Purba Medinipur": 4,
     "Alipurduar": 3,
-    "Birbhum": 3,
     "Murshidabad": 3,
-    "Paschim Medinipur": 3,
-    "Purba Medinipur": 3,
+    "Nadia": 3,
+    "Hooghly": 2,
     "Howrah": 2,
     "Jalpaiguri": 2,
-    "Nadia": 2,
-    "Hooghly": 1,
     "Jhargram": 1,
     "Paschim Bardhaman": 1,
     "Purulia": 1,
@@ -13755,7 +13755,7 @@
    ],
    "extraDistricts": [],
    "categories": {
-    "Temple": 33,
+    "Temple": 39,
     "Wildlife": 13,
     "Hill Station": 7,
     "Museum": 7,
@@ -13778,17 +13778,17 @@
     "Temple": {
      "Bankura": 7,
      "Cooch Behar": 4,
+     "Birbhum": 3,
+     "Kolkata": 3,
      "North 24 Parganas": 3,
+     "Paschim Medinipur": 3,
      "Purba Bardhaman": 3,
-     "Birbhum": 2,
-     "Kolkata": 2,
+     "Purba Medinipur": 3,
+     "Hooghly": 2,
      "Murshidabad": 2,
-     "Paschim Medinipur": 2,
-     "Purba Medinipur": 2,
-     "Hooghly": 1,
+     "Nadia": 2,
      "Howrah": 1,
      "Jhargram": 1,
-     "Nadia": 1,
      "Paschim Bardhaman": 1,
      "Purulia": 1
     },
@@ -13837,10 +13837,99 @@
     "cellDeg": 0.5,
     "totalCells": 108,
     "cellsWithPlaces": 28,
-    "cellsWithCandidates": 30
+    "cellsWithCandidates": 39
    },
-   "reviewQueue": 14,
+   "reviewQueue": 27,
    "famousGaps": [
+    {
+     "name": "Jagannath Temple, Digha",
+     "district": "Purba Medinipur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 8,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Digha",
+     "lat": 21.62301,
+     "lon": 87.49236
+    },
+    {
+     "name": "Parvatinatha Temple",
+     "district": "Paschim Medinipur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 8,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parvatinatha_Temple",
+     "lat": 22.7387,
+     "lon": 87.5098
+    },
+    {
+     "name": "Siddheshwari Kali Mandir",
+     "district": "Hooghly",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 8,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Siddheshwari_Kali_Mandir",
+     "lat": 23.22634,
+     "lon": 88.35901
+    },
+    {
+     "name": "Bahulara Ancient Temple",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bahulara_Ancient_Temple",
+     "lat": 23.16613,
+     "lon": 87.23524
+    },
+    {
+     "name": "Ahalya Sthan",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ahalya_Sthan",
+     "lat": 26.31,
+     "lon": 85.81444
+    },
     {
      "name": "Ananta Basudeba Temple",
      "district": "North 24 Parganas",
@@ -13893,38 +13982,38 @@
      "lon": 88.39981
     },
     {
-     "name": "Jagannath Temple, Digha",
-     "district": "Purba Medinipur",
+     "name": "Jeshorehwari Kali Temple",
+     "district": "",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
      ],
      "signals": [
-      "category",
-      "geosearch",
+      "hiwiki",
+      "wikidata",
       "wikipedia"
      ],
      "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Digha",
-     "lat": 21.62301,
-     "lon": 87.49236
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jeshoreshwari_Kali_Temple",
+     "lat": 22.3062,
+     "lon": 89.1128
     },
     {
-     "name": "Parvatinatha Temple",
-     "district": "Paschim Medinipur",
+     "name": "Mittheswarnath Shiv Temple",
+     "district": "",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
      ],
      "signals": [
-      "category",
-      "geosearch",
+      "hiwiki",
+      "wikidata",
       "wikipedia"
      ],
      "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Parvatinatha_Temple",
-     "lat": 22.7387,
-     "lon": 87.5098
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mitheshwarnath_Shiva_Temple",
+     "lat": 26.16967,
+     "lon": 85.90906
     },
     {
      "name": "Radhakanta Temple, Chetla",
@@ -13944,20 +14033,148 @@
      "lon": 88.3398
     },
     {
-     "name": "Bahulara Ancient Temple",
+     "name": "Baba Mukteshwarnath Dham",
      "district": "",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
      ],
      "signals": [
-      "category",
+      "wikidata",
       "wikipedia"
      ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bahulara_Ancient_Temple",
-     "lat": 23.16613,
-     "lon": 87.23524
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Baba_Mukteshwar_Dham",
+     "lat": 26.14896,
+     "lon": 85.91035
+    },
+    {
+     "name": "Baidyanath Dham",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Baidyanath_Dham_(Nepal)",
+     "lat": 24.49248,
+     "lon": 86.69997
+    },
+    {
+     "name": "Basuki Nath Mahadev Mandir",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Basuki_Nath_Mahadev_Mandir",
+     "lat": 26.58703,
+     "lon": 85.83035
+    },
+    {
+     "name": "Chandika Sthan",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandika_Sthan",
+     "lat": 25.38333,
+     "lon": 86.5
+    },
+    {
+     "name": "Gopinath Temple, Pabna",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gopinath_Temple,_Pabna",
+     "lat": 24.0015,
+     "lon": 89.24502
+    },
+    {
+     "name": "Lachhuar Jain temple",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lachhuar_Jain_temple",
+     "lat": 24.91454,
+     "lon": 86.01444
+    },
+    {
+     "name": "Maa Pathrol Kali Temple, Madhupur",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathrol_Kali_Temple,_Madhupur",
+     "lat": 24.24472,
+     "lon": 86.70194
+    },
+    {
+     "name": "Manokamna Mandir",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manokamna_Mandir",
+     "lat": 26.57489,
+     "lon": 85.89768
+    },
+    {
+     "name": "Panchalingeshwar Temple",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Panchalingeswar_Temple",
+     "lat": 21.41142,
+     "lon": 86.71787
     },
     {
      "name": "Bipadtarini Chandibari, Rajpur",
@@ -16089,9 +16306,9 @@
   }
  },
  "totals": {
-  "places": 1703,
-  "photos": 1682,
-  "reviewQueue": 982,
+  "places": 1709,
+  "photos": 1688,
+  "reviewQueue": 995,
   "districtsCovered": 500,
   "districtsReference": 768
  }
