@@ -436,7 +436,7 @@
    "state": "Himachal Pradesh",
    "slug": "himachal-pradesh",
    "kind": "State",
-   "count": 61,
+   "count": 66,
    "center": [
     31.65,
     77.35
@@ -1286,5 +1286,5 @@
    ]
   }
  ],
- "total": 1675
+ "total": 1680
 }
