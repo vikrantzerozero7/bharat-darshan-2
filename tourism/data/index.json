@@ -729,7 +729,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 91,
+   "count": 95,
    "center": [
     18.8,
     77.0
@@ -738,6 +738,7 @@
     "Ahilyanagar",
     "Akola",
     "Amravati",
+    "Beed",
     "Buldhana",
     "Chandrapur",
     "Chhatrapati Sambhajinagar",
@@ -1303,5 +1304,5 @@
    ]
   }
  ],
- "total": 2019
+ "total": 2023
 }
