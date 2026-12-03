@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-03T14:07:05",
+ "updated": "2026-12-03T14:59:30",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -5196,6 +5196,32 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/Children%27s_Park,_Kollam",
    "wikidata": "Q19891172",
    "source": "Tourist attractions in Kollam",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "kerala-aranmula-parthasarathy-temple",
+   "parentName": "Aranmula Parthasarathy Temple",
+   "name": "Aranmula Boat Race",
+   "lat": 9.32778,
+   "lon": 76.68833,
+   "category": "Monument",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Aranmula_Boat_Race",
+   "wikidata": "Q3595175",
+   "source": "Festivals in Pathanamthitta district",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "kerala-anikkattilammakshethram",
+   "parentName": "Anikkattilammakshethram",
+   "name": "Arohana Marthoma Church, Anicadu",
+   "lat": 9.4598,
+   "lon": 76.6717,
+   "category": "Monument",
+   "distanceKm": 0.67,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Arohana_Marthoma_Church,_Anicadu",
+   "wikidata": "Q4795483",
+   "source": "Churches in Pathanamthitta district",
    "addedAt": "2026-12-03"
   }
  ],
