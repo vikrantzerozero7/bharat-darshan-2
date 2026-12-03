@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T16:35:04",
- "count": 1263,
+ "updated": "2026-12-03T16:42:33",
+ "count": 1262,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -18743,27 +18743,6 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-03"
-  },
-  {
-   "state": "madhya-pradesh",
-   "slug": "shree-siddhi-vinayak-ganesh-temple-nagda",
-   "name": "Shree Siddhi Vinayak Ganesh Temple, Nagda",
-   "wiki": "Shree Siddhi Vinayak Ganesh Temple, Nagda",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Shree_Siddhi_Vinayak_Ganesh_Temple,_Nagda",
-   "wikidata": "Q125635592",
-   "lat": 22.907,
-   "lon": 76.05119444,
-   "category": "Temple",
-   "district": "Dewas",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-11-25",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-25"
   },
   {
    "state": "madhya-pradesh",
