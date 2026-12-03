@@ -729,7 +729,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 124,
+   "count": 130,
    "center": [
     18.8,
     77.0
@@ -1310,5 +1310,5 @@
    ]
   }
  ],
- "total": 2052
+ "total": 2058
 }
