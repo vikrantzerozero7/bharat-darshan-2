@@ -152,7 +152,7 @@
    "state": "Bihar",
    "slug": "bihar",
    "kind": "State",
-   "count": 46,
+   "count": 47,
    "center": [
     25.65,
     85.35
@@ -168,6 +168,7 @@
     "Jehanabad",
     "Kaimur",
     "Lakhisarai",
+    "Madhepura",
     "Madhubani",
     "Munger",
     "Nalanda",
@@ -1276,5 +1277,5 @@
    ]
   }
  ],
- "total": 1574
+ "total": 1575
 }
