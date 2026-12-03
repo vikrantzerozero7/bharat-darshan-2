@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-03T07:36:52+0000",
+ "generatedAt": "2026-12-03T07:47:53+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 1699,
-  "photos": 1678,
+  "places": 1703,
+  "photos": 1682,
   "states": 35,
   "reviewQueue": 982,
   "districtsCovered": 500,
@@ -104,9 +104,9 @@
   {
    "slug": "maharashtra",
    "state": "Maharashtra",
-   "count": 83,
-   "photos": 82,
-   "sha256": "3ee1dde960aa8b3c"
+   "count": 87,
+   "photos": 86,
+   "sha256": "fc09f6c1e8e79c05"
   },
   {
    "slug": "manipur",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-03T07:36:52+0000",
-  "added": 7,
+  "at": "2026-12-03T07:47:53+0000",
+  "added": 4,
   "removed": 0,
-  "updated": 52,
-  "photosBefore": 1671,
-  "photosAfter": 1678
+  "updated": 18,
+  "photosBefore": 1678,
+  "photosAfter": 1682
  }
 }

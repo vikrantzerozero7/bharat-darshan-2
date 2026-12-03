@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T07:38:16",
+ "at": "2026-12-03T08:09:03",
  "sources": [
   "category",
   "geo",
@@ -708,7 +708,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 54,
+   "seedTotal": 55,
    "added": [
     {
      "name": "Lankeshwar Temple",
@@ -1789,7 +1789,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 69,
+   "seedTotal": 70,
    "added": [
     {
      "name": "Mallikarjuna Temple, Goa",
@@ -4764,63 +4764,10 @@
    "district": "",
    "candidates": 1082,
    "considered": 80,
-   "accepted": 4,
-   "picked": 4,
+   "accepted": 0,
+   "picked": 0,
    "seedTotal": 87,
-   "added": [
-    {
-     "name": "Bankot fort",
-     "district": "Ratnagiri",
-     "category": "Fort",
-     "wikidata": "Q38251261",
-     "lat": 17.97322,
-     "lon": 73.04253,
-     "sources": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Bhaskargad",
-     "district": "Nashik",
-     "category": "Fort",
-     "wikidata": "Q28174165",
-     "lat": 19.90397,
-     "lon": 73.43067,
-     "sources": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Bhuleshwar Temple",
-     "district": "Pune",
-     "category": "Temple",
-     "wikidata": "Q4902130",
-     "lat": 18.43587,
-     "lon": 74.24108,
-     "sources": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Bhushangad",
-     "district": "Satara",
-     "category": "Fort",
-     "wikidata": "Q4902228",
-     "lat": 17.4648,
-     "lon": 74.4063,
-     "sources": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ]
-    }
-   ],
+   "added": [],
    "merged": [
     {
      "parent": "maharashtra-chhatrapati-shivaji-maharaj-terminus",
@@ -4837,26 +4784,6 @@
    ],
    "review": 8,
    "rejected": [
-    {
-     "title": "Kopeshwar Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Lalbaugcha Raja",
-     "reason": "duplicate",
-     "category": "Hindu temples in Mumbai"
-    },
-    {
-     "title": "Lenyadri",
-     "reason": "duplicate",
-     "category": "Hindu temples in Pune district"
-    },
-    {
-     "title": "Lohagad",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
-    },
     {
      "title": "Mahalakshmi Temple, Dahanu",
      "reason": "duplicate",
@@ -5098,6 +5025,11 @@
      "category": "Hindu temples in Pune district"
     },
     {
+     "title": "Bankot fort",
+     "reason": "duplicate",
+     "category": "Forts in Ratnagiri district"
+    },
+    {
      "title": "Bawangaja",
      "reason": "outside state (Madhya Pradesh)",
      "category": "Wikidata"
@@ -5128,6 +5060,11 @@
      "category": "Forts in Maharashtra"
     },
     {
+     "title": "Bhaskargad",
+     "reason": "duplicate",
+     "category": "Forts in Nashik district"
+    },
+    {
      "title": "Bhavangad Fort",
      "reason": "no reusable photo",
      "category": "Forts in Palghar district"
@@ -5136,6 +5073,16 @@
      "title": "Bhawani Waghjai Temple, Terav",
      "reason": "duplicate",
      "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Bhuleshwar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Bhushangad",
+     "reason": "duplicate",
+     "category": "Forts in Satara district"
     }
    ]
   },
@@ -7396,7 +7343,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 124,
+   "seedTotal": 125,
    "added": [
     {
      "name": "Khatu Shyam Temple",
@@ -12891,7 +12838,7 @@
    ]
   }
  },
- "written": 7,
+ "written": 3,
  "merged": 179,
  "review": 984
 }
