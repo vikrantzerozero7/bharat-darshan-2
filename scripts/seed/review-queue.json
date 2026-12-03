@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T00:18:01",
- "count": 793,
+ "updated": "2026-12-03T00:23:00",
+ "count": 794,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -3808,6 +3808,27 @@
    "lon": 87.02631,
    "category": "Monument",
    "district": "Bhagalpur",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "bihar",
+   "slug": "gangeshwar-asthan",
+   "name": "Gangeshwar Asthan",
+   "wiki": "Gangeshwar Asthan",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gangeshwar_Asthan",
+   "wikidata": "Q133321441",
+   "lat": 26.29099,
+   "lon": 85.7194,
+   "category": "Temple",
+   "district": "Darbhanga",
    "signals": [
     "category",
     "wikipedia"
