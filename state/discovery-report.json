@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T08:48:29",
+ "at": "2026-12-03T08:59:47",
  "sources": [
   "category",
   "geo",
@@ -708,7 +708,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 59,
+   "seedTotal": 60,
    "added": [
     {
      "name": "Lankeshwar Temple",
@@ -1789,7 +1789,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 74,
+   "seedTotal": 75,
    "added": [
     {
      "name": "Mallikarjuna Temple, Goa",
@@ -7343,7 +7343,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 129,
+   "seedTotal": 130,
    "added": [
     {
      "name": "Khatu Shyam Temple",
@@ -10038,87 +10038,33 @@
   "west-bengal": {
    "state": "west-bengal",
    "district": "",
-   "candidates": 943,
+   "candidates": 946,
    "considered": 80,
-   "accepted": 8,
-   "picked": 6,
-   "seedTotal": 75,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 77,
    "added": [
     {
-     "name": "Temple of the Vedic Planetarium",
-     "district": "Nadia",
+     "name": "Jatar Deul",
+     "district": "North 24 Parganas",
      "category": "Temple",
-     "wikidata": "Q105081437",
-     "lat": 23.4249,
-     "lon": 88.3892,
+     "wikidata": "Q25378223",
+     "lat": 21.99445,
+     "lon": 88.48991,
      "sources": [
-      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kripamayee Kali Temple",
+     "district": "Howrah",
+     "category": "Temple",
+     "wikidata": "Q6437106",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "sources": [
       "geosearch",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Jagannath Temple, Mohanpur",
-     "district": "Paschim Medinipur",
-     "category": "Temple",
-     "wikidata": "Q6893683",
-     "lat": 21.83856,
-     "lon": 87.43145,
-     "sources": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Taraknath temple",
-     "district": "Hooghly",
-     "category": "Temple",
-     "wikidata": "Q7685343",
-     "lat": 22.8854,
-     "lon": 88.0176,
-     "sources": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Tarapith temple",
-     "district": "Birbhum",
-     "category": "Temple",
-     "wikidata": "Q131549574",
-     "lat": 24.11332,
-     "lon": 87.79698,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Bhavatarini Shmashanpith Kali Temple",
-     "district": "Purba Medinipur",
-     "category": "Temple",
-     "wikidata": "Q85746860",
-     "lat": 22.39417,
-     "lon": 87.71565,
-     "sources": [
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Dhakeshwari Mata Temple, Kumortuli",
-     "district": "Kolkata",
-     "category": "Temple",
-     "wikidata": "Q54317695",
-     "lat": 22.6,
-     "lon": 88.36,
-     "sources": [
       "wikidata",
       "wikipedia"
      ]
@@ -10171,8 +10117,7 @@
      "distanceKm": 0.33,
      "wikiUrl": "https://en.wikipedia.org/wiki/Mahakal_temple",
      "wikidata": "Q56278170",
-     "source": "Wikidata",
-     "addedAt": "2026-12-03"
+     "source": "Wikidata"
     },
     {
      "parent": "west-bengal-murali-mohan-temple",
@@ -10220,8 +10165,7 @@
      "distanceKm": 0.13,
      "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Gobind_Temple",
      "wikidata": "Q56154579",
-     "source": "Hindu temples in Bankura district",
-     "addedAt": "2026-12-03"
+     "source": "Hindu temples in Bankura district"
     },
     {
      "parent": "west-bengal-jor-mandir",
@@ -10233,8 +10177,7 @@
      "distanceKm": 0.27,
      "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Madhab_Temple",
      "wikidata": "Q56154613",
-     "source": "Hindu temples in Bankura district",
-     "addedAt": "2026-12-03"
+     "source": "Hindu temples in Bankura district"
     },
     {
      "parent": "west-bengal-jor-bangla-temple",
@@ -10246,8 +10189,7 @@
      "distanceKm": 0.09,
      "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Shyam_Temple",
      "wikidata": "Q56154637",
-     "source": "Temples in Bishnupur, Bankura",
-     "addedAt": "2026-12-03"
+     "source": "Temples in Bishnupur, Bankura"
     },
     {
      "parent": "west-bengal-madan-mohan-temple-bishnupur",
@@ -10259,8 +10201,7 @@
      "distanceKm": 0.42,
      "wikiUrl": "https://en.wikipedia.org/wiki/Radhabinod_Temple",
      "wikidata": "Q56154493",
-     "source": "Hindu temples in Bankura district",
-     "addedAt": "2026-12-03"
+     "source": "Hindu temples in Bankura district"
     },
     {
      "parent": "west-bengal-jor-bangla-temple",
@@ -10272,32 +10213,11 @@
      "distanceKm": 0.28,
      "wikiUrl": "https://en.wikipedia.org/wiki/Shyam_Ray_Temple",
      "wikidata": "Q16346744",
-     "source": "Hindu temples in Bankura district",
-     "addedAt": "2026-12-03"
+     "source": "Hindu temples in Bankura district"
     }
    ],
    "review": 16,
    "rejected": [
-    {
-     "title": "Jagannath Temple, Digha",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Janaki Mandir",
-     "reason": "outside state (Madhesh Province)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Jeshorehwari Kali Temple",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Jor Bangla Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Bankura district"
-    },
     {
      "title": "Kalachand Temple",
      "reason": "merged into Jor Mandir",
@@ -10434,6 +10354,16 @@
      "category": "Wikidata"
     },
     {
+     "title": "Taraknath temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in West Bengal"
+    },
+    {
+     "title": "Tarapith temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in West Bengal"
+    },
+    {
      "title": "Vaidyanath Jyotirlinga",
      "reason": "outside state (Jharkhand)",
      "category": "Wikidata"
@@ -10461,6 +10391,11 @@
     {
      "title": "Basukinath Temple",
      "reason": "outside state (Jharkhand)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhavatarini Shmashanpith Kali Temple",
+     "reason": "duplicate",
      "category": "Wikidata"
     },
     {
@@ -10501,6 +10436,11 @@
     {
      "title": "Dantakali Temple",
      "reason": "outside state (Koshi Province)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhakeshwari Mata Temple, Kumortuli",
+     "reason": "duplicate",
      "category": "Wikidata"
     },
     {
@@ -12936,7 +12876,7 @@
    ]
   }
  },
- "written": 9,
+ "written": 5,
  "merged": 180,
  "review": 997
 }

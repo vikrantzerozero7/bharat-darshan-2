@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T08:56:29",
+ "generatedAt": "2026-12-03T09:03:18",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -13723,14 +13723,14 @@
   "west-bengal": {
    "state": "West Bengal",
    "slug": "west-bengal",
-   "places": 75,
-   "photos": 74,
+   "places": 77,
+   "photos": 76,
    "districtsCovered": 20,
    "districtsReference": 22,
    "districts": {
+    "North 24 Parganas": 9,
     "Bankura": 8,
     "Kolkata": 8,
-    "North 24 Parganas": 8,
     "Darjeeling": 6,
     "Cooch Behar": 5,
     "Kalimpong": 5,
@@ -13739,10 +13739,10 @@
     "Purba Bardhaman": 4,
     "Purba Medinipur": 4,
     "Alipurduar": 3,
+    "Howrah": 3,
     "Murshidabad": 3,
     "Nadia": 3,
     "Hooghly": 2,
-    "Howrah": 2,
     "Jalpaiguri": 2,
     "Jhargram": 1,
     "Paschim Bardhaman": 1,
@@ -13755,7 +13755,7 @@
    ],
    "extraDistricts": [],
    "categories": {
-    "Temple": 39,
+    "Temple": 41,
     "Wildlife": 13,
     "Hill Station": 7,
     "Museum": 7,
@@ -13778,16 +13778,16 @@
     "Temple": {
      "Bankura": 7,
      "Cooch Behar": 4,
+     "North 24 Parganas": 4,
      "Birbhum": 3,
      "Kolkata": 3,
-     "North 24 Parganas": 3,
      "Paschim Medinipur": 3,
      "Purba Bardhaman": 3,
      "Purba Medinipur": 3,
      "Hooghly": 2,
+     "Howrah": 2,
      "Murshidabad": 2,
      "Nadia": 2,
-     "Howrah": 1,
      "Jhargram": 1,
      "Paschim Bardhaman": 1,
      "Purulia": 1
@@ -13836,8 +13836,8 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 108,
-    "cellsWithPlaces": 28,
-    "cellsWithCandidates": 39
+    "cellsWithPlaces": 29,
+    "cellsWithCandidates": 40
    },
    "reviewQueue": 27,
    "famousGaps": [
@@ -16306,8 +16306,8 @@
   }
  },
  "totals": {
-  "places": 1709,
-  "photos": 1688,
+  "places": 1711,
+  "photos": 1690,
   "reviewQueue": 995,
   "districtsCovered": 500,
   "districtsReference": 768
