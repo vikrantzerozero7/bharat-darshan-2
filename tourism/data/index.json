@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "states": [
   {
    "state": "Andaman and Nicobar Islands",
@@ -114,7 +114,7 @@
    "state": "Assam",
    "slug": "assam",
    "kind": "State",
-   "count": 49,
+   "count": 50,
    "center": [
     26.2,
     92.75
@@ -1276,5 +1276,5 @@
    ]
   }
  ],
- "total": 1566
+ "total": 1567
 }
