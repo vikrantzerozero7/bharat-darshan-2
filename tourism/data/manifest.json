@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-03T14:45:45+0000",
+ "generatedAt": "2026-12-03T20:23:13+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 1908,
-  "photos": 1887,
+  "places": 2023,
+  "photos": 2002,
   "states": 35,
-  "reviewQueue": 1253,
-  "districtsCovered": 505,
+  "reviewQueue": 1308,
+  "districtsCovered": 512,
   "districtsReference": 768
  },
  "states": [
@@ -90,23 +90,23 @@
   {
    "slug": "kerala",
    "state": "Kerala",
-   "count": 138,
-   "photos": 138,
-   "sha256": "20753bd95c91ac7e"
+   "count": 168,
+   "photos": 168,
+   "sha256": "42cc14840888b134"
   },
   {
    "slug": "madhya-pradesh",
    "state": "Madhya Pradesh",
-   "count": 103,
-   "photos": 100,
-   "sha256": "de8b90fbd4811c9c"
+   "count": 180,
+   "photos": 177,
+   "sha256": "8a05edd94c1f0fc7"
   },
   {
    "slug": "maharashtra",
    "state": "Maharashtra",
-   "count": 87,
-   "photos": 86,
-   "sha256": "fc09f6c1e8e79c05"
+   "count": 95,
+   "photos": 94,
+   "sha256": "f5118e2af26c88c8"
   },
   {
    "slug": "manipur",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-03T14:45:45+0000",
-  "added": 197,
+  "at": "2026-12-03T20:23:13+0000",
+  "added": 115,
   "removed": 0,
-  "updated": 279,
-  "photosBefore": 1690,
-  "photosAfter": 1887
+  "updated": 140,
+  "photosBefore": 1887,
+  "photosAfter": 2002
  }
 }
