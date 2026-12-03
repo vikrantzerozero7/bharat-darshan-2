@@ -596,7 +596,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 150,
+   "count": 156,
    "center": [
     10.55,
     76.2
@@ -625,6 +625,7 @@
     "Monument",
     "Museum",
     "Nature",
+    "Palace",
     "Temple",
     "Waterfall",
     "Wildlife"
@@ -1294,5 +1295,5 @@
    ]
   }
  ],
- "total": 1920
+ "total": 1926
 }
