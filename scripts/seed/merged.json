@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-03T15:08:34",
+ "updated": "2026-12-03T15:18:32",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -5235,6 +5235,19 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/Beemapally",
    "wikidata": "Q13113661",
    "source": "Tourist attractions in Thiruvananthapuram",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "kerala-vadakkunnathan-temple-thrissur",
+   "parentName": "Vadakkunnathan Temple, Thrissur",
+   "name": "Basilica of Our Lady of Dolours, Thrissur",
+   "lat": 10.521,
+   "lon": 76.218,
+   "category": "Monument",
+   "distanceKm": 0.54,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Dolours,_Thrissur",
+   "wikidata": "Q3595219",
+   "source": "Tourist attractions in Thrissur",
    "addedAt": "2026-12-03"
   }
  ],

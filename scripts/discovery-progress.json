@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "kerala",
- "in_progress_district": "Thrissur",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -69,7 +69,8 @@
    "Malappuram",
    "Palakkad",
    "Pathanamthitta",
-   "Thiruvananthapuram"
+   "Thiruvananthapuram",
+   "Thrissur"
   ]
  },
  "district_empty": {
