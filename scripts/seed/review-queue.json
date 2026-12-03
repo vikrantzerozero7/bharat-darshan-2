@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T18:28:02",
- "count": 1278,
+ "updated": "2026-12-03T18:34:36",
+ "count": 1279,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -19139,6 +19139,28 @@
    "category": "Lake",
    "district": "Niwari",
    "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "gatha-falls",
+   "name": "Gatha Falls",
+   "wiki": "Gatha Falls",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gatha_Falls",
+   "wikidata": "Q37627",
+   "lat": 24.71398,
+   "lon": 80.095,
+   "category": "Monument",
+   "district": "Panna",
+   "signals": [
+    "category",
     "geosearch",
     "wikipedia"
    ],
