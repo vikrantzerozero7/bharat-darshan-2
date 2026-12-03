@@ -729,7 +729,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 190,
+   "count": 192,
    "center": [
     18.8,
     77.0
@@ -766,7 +766,8 @@
     "Solapur",
     "Thane",
     "Wardha",
-    "Washim"
+    "Washim",
+    "Yavatmal"
    ],
    "categories": [
     "Cave",
@@ -1316,5 +1317,5 @@
    ]
   }
  ],
- "total": 2118
+ "total": 2120
 }
