@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T08:43:07",
- "count": 984,
+ "updated": "2026-12-03T08:53:12",
+ "count": 997,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -20829,6 +20829,49 @@
   },
   {
    "state": "west-bengal",
+   "slug": "ahalya-sthan",
+   "name": "Ahalya Sthan",
+   "wiki": "Ahalya Sthan",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Ahalya_Sthan",
+   "wikidata": "Q15644573",
+   "lat": 26.31,
+   "lon": 85.81444,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "baba-mukteshwarnath-dham",
+   "name": "Baba Mukteshwarnath Dham",
+   "wiki": "Baba Mukteshwar Dham",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Baba_Mukteshwar_Dham",
+   "wikidata": "Q107394950",
+   "lat": 26.14896,
+   "lon": 85.91035,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "west-bengal",
    "slug": "bahulara-ancient-temple",
    "name": "Bahulara Ancient Temple",
    "wiki": "Bahulara Ancient Temple",
@@ -20840,6 +20883,8 @@
    "district": "",
    "signals": [
     "category",
+    "hiwiki",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -20847,6 +20892,48 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "baidyanath-dham",
+   "name": "Baidyanath Dham",
+   "wiki": "Baidyanath Dham (Nepal)",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Baidyanath_Dham_(Nepal)",
+   "wikidata": "Q104848853",
+   "lat": 24.49248,
+   "lon": 86.69997,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "basuki-nath-mahadev-mandir",
+   "name": "Basuki Nath Mahadev Mandir",
+   "wiki": "Basuki Nath Mahadev Mandir",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Basuki_Nath_Mahadev_Mandir",
+   "wikidata": "Q123143789",
+   "lat": 26.58703,
+   "lon": 85.83035,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "west-bengal",
@@ -20871,6 +20958,27 @@
   },
   {
    "state": "west-bengal",
+   "slug": "chandika-sthan",
+   "name": "Chandika Sthan",
+   "wiki": "Chandika Sthan",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chandika_Sthan",
+   "wikidata": "Q5071079",
+   "lat": 25.38333,
+   "lon": 86.5,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "west-bengal",
    "slug": "ghaghar-burhi",
    "name": "Ghaghar Burhi",
    "wiki": "Ghaghar Burhi",
@@ -20889,6 +20997,27 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "gopinath-temple-pabna",
+   "name": "Gopinath Temple, Pabna",
+   "wiki": "Gopinath Temple, Pabna",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gopinath_Temple,_Pabna",
+   "wikidata": "Q123359292",
+   "lat": 24.0015,
+   "lon": 89.24502,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "west-bengal",
@@ -20913,6 +21042,28 @@
   },
   {
    "state": "west-bengal",
+   "slug": "jeshorehwari-kali-temple",
+   "name": "Jeshorehwari Kali Temple",
+   "wiki": "Jeshoreshwari Kali Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Jeshoreshwari_Kali_Temple",
+   "wikidata": "Q856631",
+   "lat": 22.3062,
+   "lon": 89.1128,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "west-bengal",
    "slug": "kalyaneshwari-temple",
    "name": "Kalyaneshwari Temple",
    "wiki": "Kalyaneshwari Temple",
@@ -20931,6 +21082,27 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "lachhuar-jain-temple",
+   "name": "Lachhuar Jain temple",
+   "wiki": "Lachhuar Jain temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Lachhuar_Jain_temple",
+   "wikidata": "Q111992495",
+   "lat": 24.91454,
+   "lon": 86.01444,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "west-bengal",
@@ -20955,6 +21127,70 @@
   },
   {
    "state": "west-bengal",
+   "slug": "maa-pathrol-kali-temple-madhupur",
+   "name": "Maa Pathrol Kali Temple, Madhupur",
+   "wiki": "Pathrol Kali Temple, Madhupur",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Pathrol_Kali_Temple,_Madhupur",
+   "wikidata": "Q106390410",
+   "lat": 24.24472,
+   "lon": 86.70194,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "manokamna-mandir",
+   "name": "Manokamna Mandir",
+   "wiki": "Manokamna Mandir",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Manokamna_Mandir",
+   "wikidata": "Q125732812",
+   "lat": 26.57489,
+   "lon": 85.89768,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "mittheswarnath-shiv-temple",
+   "name": "Mittheswarnath Shiv Temple",
+   "wiki": "Mitheshwarnath Shiva Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mitheshwarnath_Shiva_Temple",
+   "wikidata": "Q97738449",
+   "lat": 26.16967,
+   "lon": 85.90906,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "west-bengal",
    "slug": "nehru-museum-of-science-and-technology",
    "name": "Nehru Museum of Science and Technology",
    "wiki": "Nehru Museum of Science and Technology",
@@ -20976,6 +21212,27 @@
   },
   {
    "state": "west-bengal",
+   "slug": "panchalingeshwar-temple",
+   "name": "Panchalingeshwar Temple",
+   "wiki": "Panchalingeswar Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Panchalingeswar_Temple",
+   "wikidata": "Q6507059",
+   "lat": 21.41142,
+   "lon": 86.71787,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "west-bengal",
    "slug": "rishyap",
    "name": "Rishyap",
    "wiki": "Rishyap",
@@ -20994,6 +21251,29 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-01"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "siddheshwari-kali-mandir",
+   "name": "Siddheshwari Kali Mandir",
+   "wiki": "Siddheshwari Kali Mandir",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Siddheshwari_Kali_Mandir",
+   "wikidata": "Q18989156",
+   "lat": 23.22634,
+   "lon": 88.35901,
+   "category": "Temple",
+   "district": "Hooghly",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "west-bengal",
@@ -21097,6 +21377,7 @@
    "signals": [
     "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -21119,6 +21400,7 @@
    "signals": [
     "category",
     "geosearch",
+    "wikidata",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",

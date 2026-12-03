@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-03T08:43:07",
+ "updated": "2026-12-03T08:53:12",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -4008,6 +4008,84 @@
    "distanceKm": 0.35,
    "wikiUrl": "https://en.wikipedia.org/wiki/Malleswar_Temple",
    "wikidata": "Q20824311",
+   "source": "Hindu temples in Bankura district",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "west-bengal-chowrasta",
+   "parentName": "Chowrasta",
+   "name": "Mahakal temple",
+   "lat": 27.04776,
+   "lon": 88.26796,
+   "category": "Temple",
+   "distanceKm": 0.33,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mahakal_temple",
+   "wikidata": "Q56278170",
+   "source": "Wikidata",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "west-bengal-jor-mandir",
+   "parentName": "Jor Mandir",
+   "name": "Radha Gobind Temple",
+   "lat": 23.06005,
+   "lon": 87.32318,
+   "category": "Temple",
+   "distanceKm": 0.13,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Gobind_Temple",
+   "wikidata": "Q56154579",
+   "source": "Hindu temples in Bankura district",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "west-bengal-jor-mandir",
+   "parentName": "Jor Mandir",
+   "name": "Radha Madhab Temple",
+   "lat": 23.05961,
+   "lon": 87.32452,
+   "category": "Temple",
+   "distanceKm": 0.27,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Madhab_Temple",
+   "wikidata": "Q56154613",
+   "source": "Hindu temples in Bankura district",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "west-bengal-jor-bangla-temple",
+   "parentName": "Jor Bangla Temple",
+   "name": "Radha Shyam Temple",
+   "lat": 23.07246,
+   "lon": 87.3264,
+   "category": "Temple",
+   "distanceKm": 0.09,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Shyam_Temple",
+   "wikidata": "Q56154637",
+   "source": "Temples in Bishnupur, Bankura",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "west-bengal-madan-mohan-temple-bishnupur",
+   "parentName": "Madan Mohan Temple, Bishnupur",
+   "name": "Radhabinod Temple",
+   "lat": 23.08079,
+   "lon": 87.32772,
+   "category": "Temple",
+   "distanceKm": 0.42,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Radhabinod_Temple",
+   "wikidata": "Q56154493",
+   "source": "Hindu temples in Bankura district",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "west-bengal-jor-bangla-temple",
+   "parentName": "Jor Bangla Temple",
+   "name": "Shyam Ray Temple",
+   "lat": 23.07111,
+   "lon": 87.32417,
+   "category": "Temple",
+   "distanceKm": 0.28,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Shyam_Ray_Temple",
+   "wikidata": "Q16346744",
    "source": "Hindu temples in Bankura district",
    "addedAt": "2026-12-03"
   }

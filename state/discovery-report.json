@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T08:38:45",
+ "at": "2026-12-03T08:48:29",
  "sources": [
   "category",
   "geo",
@@ -708,7 +708,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 58,
+   "seedTotal": 59,
    "added": [
     {
      "name": "Lankeshwar Temple",
@@ -1789,7 +1789,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 73,
+   "seedTotal": 74,
    "added": [
     {
      "name": "Mallikarjuna Temple, Goa",
@@ -7343,7 +7343,7 @@
    "considered": 80,
    "accepted": 1,
    "picked": 1,
-   "seedTotal": 128,
+   "seedTotal": 129,
    "added": [
     {
      "name": "Khatu Shyam Temple",
@@ -10038,49 +10038,93 @@
   "west-bengal": {
    "state": "west-bengal",
    "district": "",
-   "candidates": 286,
+   "candidates": 943,
    "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 69,
-   "added": [],
+   "accepted": 8,
+   "picked": 6,
+   "seedTotal": 75,
+   "added": [
+    {
+     "name": "Temple of the Vedic Planetarium",
+     "district": "Nadia",
+     "category": "Temple",
+     "wikidata": "Q105081437",
+     "lat": 23.4249,
+     "lon": 88.3892,
+     "sources": [
+      "category",
+      "geosearch",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Jagannath Temple, Mohanpur",
+     "district": "Paschim Medinipur",
+     "category": "Temple",
+     "wikidata": "Q6893683",
+     "lat": 21.83856,
+     "lon": 87.43145,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Taraknath temple",
+     "district": "Hooghly",
+     "category": "Temple",
+     "wikidata": "Q7685343",
+     "lat": 22.8854,
+     "lon": 88.0176,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Tarapith temple",
+     "district": "Birbhum",
+     "category": "Temple",
+     "wikidata": "Q131549574",
+     "lat": 24.11332,
+     "lon": 87.79698,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Bhavatarini Shmashanpith Kali Temple",
+     "district": "Purba Medinipur",
+     "category": "Temple",
+     "wikidata": "Q85746860",
+     "lat": 22.39417,
+     "lon": 87.71565,
+     "sources": [
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Dhakeshwari Mata Temple, Kumortuli",
+     "district": "Kolkata",
+     "category": "Temple",
+     "wikidata": "Q54317695",
+     "lat": 22.6,
+     "lon": 88.36,
+     "sources": [
+      "wikidata",
+      "wikipedia"
+     ]
+    }
+   ],
    "merged": [
-    {
-     "parent": "west-bengal-victoria-memorial",
-     "parentName": "Victoria Memorial",
-     "name": "Academy of Fine Arts, Kolkata",
-     "lat": 22.54295,
-     "lon": 88.34537,
-     "category": "Museum",
-     "distanceKm": 0.37,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Academy_of_Fine_Arts,_Kolkata",
-     "wikidata": "Q4671456",
-     "source": "Museums in Kolkata"
-    },
-    {
-     "parent": "west-bengal-bhavaniswar-mandir",
-     "parentName": "Bhavaniswar Mandir",
-     "name": "Char Bangla Temples",
-     "lat": 24.2521,
-     "lon": 88.2436,
-     "category": "Temple",
-     "distanceKm": 0.09,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Char_Bangla_Temples",
-     "wikidata": "Q56378952",
-     "source": "Hindu temples in West Bengal"
-    },
-    {
-     "parent": "west-bengal-darjeeling",
-     "parentName": "Darjeeling",
-     "name": "Dhirdham Temple",
-     "lat": 27.0375,
-     "lon": 88.2598,
-     "category": "Temple",
-     "distanceKm": 0.32,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Dhirdham_Temple",
-     "wikidata": "Q108427252",
-     "source": "Hindu temples in West Bengal"
-    },
     {
      "parent": "west-bengal-jor-mandir",
      "parentName": "Jor Mandir",
@@ -10118,6 +10162,19 @@
      "source": "Hindu temples in Bankura district"
     },
     {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Mahakal temple",
+     "lat": 27.04776,
+     "lon": 88.26796,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahakal_temple",
+     "wikidata": "Q56278170",
+     "source": "Wikidata",
+     "addedAt": "2026-12-03"
+    },
+    {
      "parent": "west-bengal-murali-mohan-temple",
      "parentName": "Murali Mohan Temple",
      "name": "Malleswar Temple",
@@ -10142,18 +10199,6 @@
      "source": "Hindu temples in West Bengal"
     },
     {
-     "parent": "west-bengal-jorasanko-thakur-bari",
-     "parentName": "Jorasanko Thakur Bari",
-     "name": "Marble Palace",
-     "lat": 22.58238,
-     "lon": 88.36014,
-     "category": "Museum",
-     "distanceKm": 0.31,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Marble_Palace_(Kolkata)",
-     "wikidata": "Q6755210",
-     "source": "Museums in Kolkata"
-    },
-    {
      "parent": "west-bengal-jor-bangla-temple",
      "parentName": "Jor Bangla Temple",
      "name": "Mrinmoyee Temple",
@@ -10166,134 +10211,87 @@
      "source": "Temples in Bishnupur, Bankura"
     },
     {
-     "parent": "west-bengal-chowrasta",
-     "parentName": "Chowrasta",
-     "name": "Nepali Sahitya Sammelan, Darjeeling",
-     "lat": 27.04222,
-     "lon": 88.26435,
-     "category": "Hill Station",
-     "distanceKm": 0.44,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Nepali_Sahitya_Sammelan,_Darjeeling",
-     "wikidata": "Q13182887",
-     "source": "Darjeeling"
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Radha Gobind Temple",
+     "lat": 23.06005,
+     "lon": 87.32318,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Gobind_Temple",
+     "wikidata": "Q56154579",
+     "source": "Hindu temples in Bankura district",
+     "addedAt": "2026-12-03"
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Radha Madhab Temple",
+     "lat": 23.05961,
+     "lon": 87.32452,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Madhab_Temple",
+     "wikidata": "Q56154613",
+     "source": "Hindu temples in Bankura district",
+     "addedAt": "2026-12-03"
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Radha Shyam Temple",
+     "lat": 23.07246,
+     "lon": 87.3264,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Shyam_Temple",
+     "wikidata": "Q56154637",
+     "source": "Temples in Bishnupur, Bankura",
+     "addedAt": "2026-12-03"
+    },
+    {
+     "parent": "west-bengal-madan-mohan-temple-bishnupur",
+     "parentName": "Madan Mohan Temple, Bishnupur",
+     "name": "Radhabinod Temple",
+     "lat": 23.08079,
+     "lon": 87.32772,
+     "category": "Temple",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radhabinod_Temple",
+     "wikidata": "Q56154493",
+     "source": "Hindu temples in Bankura district",
+     "addedAt": "2026-12-03"
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Shyam Ray Temple",
+     "lat": 23.07111,
+     "lon": 87.32417,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shyam_Ray_Temple",
+     "wikidata": "Q16346744",
+     "source": "Hindu temples in Bankura district",
+     "addedAt": "2026-12-03"
     }
    ],
-   "review": 12,
+   "review": 16,
    "rejected": [
-    {
-     "title": "Chandrakona Jorbangla Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Chapramari Wildlife Sanctuary",
-     "reason": "duplicate",
-     "category": "Wildlife sanctuaries in West Bengal"
-    },
-    {
-     "title": "Char Bangla Temples",
-     "reason": "merged into Bhavaniswar Mandir",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Chowrasta",
-     "reason": "duplicate",
-     "category": "Hill stations in West Bengal"
-    },
-    {
-     "title": "Dalma Wildlife Sanctuary",
-     "reason": "outside state (Jharkhand)",
-     "category": "Wildlife sanctuaries in West Bengal"
-    },
-    {
-     "title": "Darjeeling",
-     "reason": "duplicate",
-     "category": "Hill stations in West Bengal"
-    },
-    {
-     "title": "Deolo Hill",
-     "reason": "duplicate",
-     "category": "Kalimpong"
-    },
-    {
-     "title": "Dhirdham Temple",
-     "reason": "merged into Darjeeling",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Dr. Graham's Homes",
-     "reason": "duplicate",
-     "category": "Kalimpong"
-    },
-    {
-     "title": "Ekachakra",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Ekteswar temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Fort William, West Bengal",
-     "reason": "duplicate",
-     "category": "Forts in West Bengal"
-    },
-    {
-     "title": "Ghaghar Burhi",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Gokulchand temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Gorumara National Park",
-     "reason": "duplicate",
-     "category": "National parks in West Bengal"
-    },
-    {
-     "title": "Gurusaday Museum",
-     "reason": "duplicate",
-     "category": "Museums in Kolkata"
-    },
-    {
-     "title": "Hangseshwari Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Hazarduari Palace",
-     "reason": "duplicate",
-     "category": "Museums in West Bengal"
-    },
-    {
-     "title": "Ichhai Ghosher Deul",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Indian Museum",
-     "reason": "duplicate",
-     "category": "Museums in Kolkata"
-    },
     {
      "title": "Jagannath Temple, Digha",
      "reason": "no reusable photo",
      "category": "Hindu temples in West Bengal"
     },
     {
-     "title": "Jagatnagar Kalibari",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in West Bengal"
+     "title": "Janaki Mandir",
+     "reason": "outside state (Madhesh Province)",
+     "category": "Wikidata"
     },
     {
-     "title": "Jaldapara National Park",
-     "reason": "duplicate",
-     "category": "National parks in West Bengal"
+     "title": "Jeshorehwari Kali Temple",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
     },
     {
      "title": "Jor Bangla Temple",
@@ -10301,34 +10299,14 @@
      "category": "Hindu temples in Bankura district"
     },
     {
-     "title": "Jor Mandir",
-     "reason": "duplicate",
-     "category": "Hindu temples in Bankura district"
-    },
-    {
-     "title": "Jorasanko Thakur Bari",
-     "reason": "duplicate",
-     "category": "Museums in West Bengal"
-    },
-    {
      "title": "Kalachand Temple",
      "reason": "merged into Jor Mandir",
      "category": "Hindu temples in Bankura district"
     },
     {
-     "title": "Kalimpong",
+     "title": "Kalighat Kali Temple",
      "reason": "duplicate",
-     "category": "Hill stations in West Bengal"
-    },
-    {
-     "title": "Kalyaneshwari Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Kamteswari Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
+     "category": "Wikidata"
     },
     {
      "title": "Kanak Durga Temple",
@@ -10336,9 +10314,9 @@
      "category": "Hindu temples in West Bengal"
     },
     {
-     "title": "Kiriteswari Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
+     "title": "Khirachora Gopinatha Temple",
+     "reason": "outside state (Odisha)",
+     "category": "Wikidata"
     },
     {
      "title": "Kotulpur Sridhar Temple",
@@ -10351,34 +10329,9 @@
      "category": "Hindu temples in Nadia district"
     },
     {
-     "title": "Kurseong",
-     "reason": "duplicate",
-     "category": "Hill stations in West Bengal"
-    },
-    {
-     "title": "Kurumbera Fort",
-     "reason": "duplicate",
-     "category": "Forts in West Bengal"
-    },
-    {
-     "title": "Lake Kalibari",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
      "title": "Lalji Temple",
      "reason": "merged into Jor Bangla Temple",
      "category": "Hindu temples in Bankura district"
-    },
-    {
-     "title": "Lava, West Bengal",
-     "reason": "duplicate",
-     "category": "Hill stations in West Bengal"
-    },
-    {
-     "title": "Lebong Valley",
-     "reason": "no reusable photo",
-     "category": "Darjeeling"
     },
     {
      "title": "Madan Gopal Temple",
@@ -10391,24 +10344,9 @@
      "category": "Temples in Bishnupur, Bankura"
     },
     {
-     "title": "Madan Mohan temple, Cooch Behar",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Madangopal Jiu Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Madhupur Satra",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
-     "title": "Mahananda Wildlife Sanctuary",
-     "reason": "duplicate",
-     "category": "Wildlife sanctuaries in West Bengal"
+     "title": "Mahakal temple",
+     "reason": "merged into Chowrasta",
+     "category": "Wikidata"
     },
     {
      "title": "Malleswar Temple",
@@ -10421,19 +10359,9 @@
      "category": "Hindu temples in West Bengal"
     },
     {
-     "title": "Marble Palace",
-     "reason": "merged into Jorasanko Thakur Bari",
-     "category": "Museums in Kolkata"
-    },
-    {
-     "title": "Mirik Lake",
-     "reason": "duplicate",
-     "category": "Lakes of West Bengal"
-    },
-    {
-     "title": "Mother's Wax Museum",
-     "reason": "duplicate",
-     "category": "Museums in Kolkata"
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
     },
     {
      "title": "Mrinmoyee Temple",
@@ -10451,34 +10379,204 @@
      "category": "Hindu temples in Birbhum district"
     },
     {
-     "title": "Nehru Museum of Science and Technology",
-     "reason": "no reusable photo",
-     "category": "Museums in West Bengal"
-    },
-    {
-     "title": "Neora Valley National Park",
-     "reason": "duplicate",
-     "category": "National parks in West Bengal"
-    },
-    {
-     "title": "Nepali Sahitya Sammelan, Darjeeling",
-     "reason": "merged into Chowrasta",
-     "category": "Darjeeling"
-    },
-    {
-     "title": "Netaji Bhawan",
-     "reason": "duplicate",
-     "category": "Museums in Kolkata"
-    },
-    {
-     "title": "Nrisingha Temple, Nadia",
-     "reason": "duplicate",
-     "category": "Hindu temples in West Bengal"
-    },
-    {
      "title": "Parvatinatha Temple",
      "reason": "no reusable photo",
      "category": "Hindu temples in West Bengal"
+    },
+    {
+     "title": "Radha Gobind Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Radha Madhab Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Radha Shyam Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Temples in Bishnupur, Bankura"
+    },
+    {
+     "title": "Radhabinod Temple",
+     "reason": "merged into Madan Mohan Temple, Bishnupur",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Raghunatha Temple, Alangiri",
+     "reason": "duplicate",
+     "category": "Hindu temples in West Bengal"
+    },
+    {
+     "title": "Shantinath Shiva Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in West Bengal"
+    },
+    {
+     "title": "Shikharji",
+     "reason": "outside state (Jharkhand)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shyam Ray Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Siddheshwari Kali Mandir",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Purba Bardhaman district"
+    },
+    {
+     "title": "Sindurmati Tirthadham",
+     "reason": "outside state (Rangpur Division)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vaidyanath Jyotirlinga",
+     "reason": "outside state (Jharkhand)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Arjundhara Dham",
+     "reason": "outside state (Koshi Province)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basukinath Temple",
+     "reason": "outside state (Jharkhand)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhimshankar Temple",
+     "reason": "outside state (Bihar)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhusandeswar Temple",
+     "reason": "outside state (Odisha)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bishnupaduka, Dharan",
+     "reason": "outside state (Koshi Province)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Budhasubba",
+     "reason": "outside state (Koshi Province)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chauchala Chhota Govinda Mandir",
+     "reason": "outside state (Rajshahi Division)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dakneshwori Temple",
+     "reason": "outside state (Madhesh Province)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dantakali Temple",
+     "reason": "outside state (Koshi Province)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harihar Dham",
+     "reason": "outside state (Jharkhand)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harinandeshwar Mahadev Mandir",
+     "reason": "outside state (Madhesh Province)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jharkhand Dham",
+     "reason": "outside state (Jharkhand)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaliya jue Temple",
+     "reason": "outside state (Rangpur Division)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kantajew Temple",
+     "reason": "outside state (Rangpur Division)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kapileshwar Temple",
+     "reason": "outside state (Bihar)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kichakeshwari Temple",
+     "reason": "outside state (Odisha)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lachhuar Jain temple",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maa Pathrol Kali Temple, Madhupur",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manokamna Mandir",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Marichi Temple",
+     "reason": "outside state (Odisha)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Naulakha Temple, Deoghar",
+     "reason": "outside state (Jharkhand)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pananchery Mudikkode Shiva Temple",
+     "reason": "outside state (Koshi Province)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Panchalingeshwar Temple",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
     }
    ]
   },
@@ -12838,7 +12936,7 @@
    ]
   }
  },
- "written": 3,
- "merged": 179,
- "review": 984
+ "written": 9,
+ "merged": 180,
+ "review": 997
 }
