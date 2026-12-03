@@ -715,7 +715,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 77,
+   "count": 83,
    "center": [
     18.8,
     77.0
@@ -1247,7 +1247,7 @@
    "state": "West Bengal",
    "slug": "west-bengal",
    "kind": "State",
-   "count": 68,
+   "count": 69,
    "center": [
     24.35,
     87.85
@@ -1287,5 +1287,5 @@
    ]
   }
  ],
- "total": 1692
+ "total": 1699
 }
