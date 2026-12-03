@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-03T08:58:37+0000",
+ "generatedAt": "2026-12-03T09:05:15+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 1709,
-  "photos": 1688,
+  "places": 1711,
+  "photos": 1690,
   "states": 35,
   "reviewQueue": 995,
   "districtsCovered": 500,
@@ -202,9 +202,9 @@
   {
    "slug": "west-bengal",
    "state": "West Bengal",
-   "count": 75,
-   "photos": 74,
-   "sha256": "2f146d3e99252c2d"
+   "count": 77,
+   "photos": 76,
+   "sha256": "de4085e06d73ca22"
   },
   {
    "slug": "andaman-nicobar",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-03T08:58:37+0000",
-  "added": 6,
+  "at": "2026-12-03T09:05:15+0000",
+  "added": 2,
   "removed": 0,
-  "updated": 35,
-  "photosBefore": 1682,
-  "photosAfter": 1688
+  "updated": 13,
+  "photosBefore": 1688,
+  "photosAfter": 1690
  }
 }
