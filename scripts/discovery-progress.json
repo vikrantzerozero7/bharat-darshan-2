@@ -136,7 +136,8 @@
   "meghalaya": [
    "East Khasi Hills",
    "West Jaintia Hills"
-  ]
+  ],
+  "mizoram": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -495,6 +496,9 @@
    "South West Khasi Hills",
    "West Garo Hills",
    "West Khasi Hills"
+  ],
+  "mizoram": [
+   "Aizawl"
   ]
  },
  "started": "2026-12-03T09:03:03"
