@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T10:55:31",
- "count": 1500,
+ "updated": "2026-12-04T11:01:41",
+ "count": 1502,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -29754,6 +29754,48 @@
    "district": "Dharmapuri",
    "signals": [
     "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-04",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "state": "tamil-nadu",
+   "slug": "kunnuvarankottai-kasi-visalakshi-viswanathar-temple",
+   "name": "Kunnuvarankottai Kasi Visalakshi-Viswanathar Temple",
+   "wiki": "Kunnuvarankottai Kasi Visalakshi-Viswanathar Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kunnuvarankottai_Kasi_Visalakshi-Viswanathar_Temple",
+   "wikidata": "Q6444954",
+   "lat": 10.10675,
+   "lon": 77.77931,
+   "category": "Temple",
+   "district": "Dindigul",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-04",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "state": "tamil-nadu",
+   "slug": "kuzhanthai-velappar-temple",
+   "name": "Kuzhanthai Velappar temple",
+   "wiki": "Kuzhanthai Velappar temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kuzhanthai_Velappar_temple",
+   "wikidata": "Q48733580",
+   "lat": 10.25639,
+   "lon": 77.40722,
+   "category": "Temple",
+   "district": "Dindigul",
+   "signals": [
+    "category",
     "wikipedia"
    ],
    "lastSeen": "2026-12-04",
