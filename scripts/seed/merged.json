@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-04T07:21:00",
+ "updated": "2026-12-04T07:38:55",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -573,6 +573,32 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/Juna_Mahal",
    "wikidata": "Q128997733",
    "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "parent": "rajasthan-hawa-mahal",
+   "parentName": "Hawa Mahal",
+   "name": "Kalki Mandir",
+   "lat": 26.92628,
+   "lon": 75.82687,
+   "category": "Temple",
+   "distanceKm": 0.27,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kalki_Mandir",
+   "wikidata": "Q55615608",
+   "source": "Hindu temples in Jaipur",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "parent": "rajasthan-amber-fort",
+   "parentName": "Amber Fort",
+   "name": "Maota Lake",
+   "lat": 26.98333,
+   "lon": 75.8525,
+   "category": "Monument",
+   "distanceKm": 0.34,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Maota_Lake",
+   "wikidata": "Q24930625",
+   "source": "Tourist attractions in Jaipur",
    "addedAt": "2026-12-04"
   }
  ],
