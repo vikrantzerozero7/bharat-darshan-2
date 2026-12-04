@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "tamil-nadu",
- "in_progress_district": "Kanyakumari",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -212,7 +212,8 @@
    "Dindigul",
    "Erode",
    "Kallakurichi",
-   "Kanchipuram"
+   "Kanchipuram",
+   "Kanyakumari"
   ]
  },
  "district_empty": {

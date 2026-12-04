@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T11:17:48",
- "count": 1503,
+ "updated": "2026-12-04T11:23:47",
+ "count": 1502,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -29431,28 +29431,6 @@
    "category": "Temple",
    "district": "",
    "signals": [
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-29"
-  },
-  {
-   "state": "tamil-nadu",
-   "slug": "bhoothalingaswamy-temple",
-   "name": "Bhoothalingaswamy Temple",
-   "wiki": "Bhoothalingaswamy Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Bhoothalingaswamy_Temple",
-   "wikidata": "Q4901986",
-   "lat": 8.2631,
-   "lon": 77.44902,
-   "category": "Temple",
-   "district": "",
-   "signals": [
-    "category",
     "wikidata",
     "wikipedia"
    ],
