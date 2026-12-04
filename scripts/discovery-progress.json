@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "tamil-nadu",
- "in_progress_district": "Chengalpattu",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -203,7 +203,8 @@
    "Soreng"
   ],
   "tamil-nadu": [
-   "Ariyalur"
+   "Ariyalur",
+   "Chengalpattu"
   ]
  },
  "district_empty": {
