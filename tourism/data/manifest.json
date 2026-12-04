@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-04T02:01:40+0000",
+ "generatedAt": "2026-12-04T07:44:42+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 2124,
-  "photos": 2103,
+  "places": 2231,
+  "photos": 2209,
   "states": 35,
-  "reviewQueue": 1429,
-  "districtsCovered": 520,
+  "reviewQueue": 1472,
+  "districtsCovered": 526,
   "districtsReference": 768
  },
  "states": [
@@ -132,30 +132,30 @@
   {
    "slug": "nagaland",
    "state": "Nagaland",
-   "count": 15,
-   "photos": 14,
-   "sha256": "b9e6e1f1ee0ac8d7"
+   "count": 19,
+   "photos": 18,
+   "sha256": "5839bd2f9d9d4898"
   },
   {
    "slug": "odisha",
    "state": "Odisha",
-   "count": 61,
-   "photos": 61,
-   "sha256": "20a5d75cc24255dc"
+   "count": 120,
+   "photos": 119,
+   "sha256": "4ccf46e6bef065e3"
   },
   {
    "slug": "punjab",
    "state": "Punjab",
-   "count": 40,
-   "photos": 40,
-   "sha256": "d1b2a576db89cb22"
+   "count": 51,
+   "photos": 51,
+   "sha256": "bcfde97b8f60a645"
   },
   {
    "slug": "rajasthan",
    "state": "Rajasthan",
-   "count": 119,
-   "photos": 116,
-   "sha256": "5869aa23e0c70257"
+   "count": 152,
+   "photos": 149,
+   "sha256": "f3b69b0a4ac02465"
   },
   {
    "slug": "sikkim",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-04T02:01:40+0000",
-  "added": 101,
+  "at": "2026-12-04T07:44:42+0000",
+  "added": 107,
   "removed": 0,
-  "updated": 95,
-  "photosBefore": 2002,
-  "photosAfter": 2103
+  "updated": 144,
+  "photosBefore": 2103,
+  "photosAfter": 2209
  }
 }
