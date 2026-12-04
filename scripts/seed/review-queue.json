@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T11:23:47",
- "count": 1502,
+ "updated": "2026-12-04T11:29:41",
+ "count": 1503,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -29795,6 +29795,27 @@
    "district": "Erode",
    "signals": [
     "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-04",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "state": "tamil-nadu",
+   "slug": "govindhampalayam",
+   "name": "Govindhampalayam",
+   "wiki": "Govindhampalayam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Govindhampalayam",
+   "wikidata": "Q5589919",
+   "lat": 10.95,
+   "lon": 78.0833,
+   "category": "Temple",
+   "district": "Karur",
+   "signals": [
+    "geosearch",
     "wikipedia"
    ],
    "lastSeen": "2026-12-04",
