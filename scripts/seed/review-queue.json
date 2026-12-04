@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T08:55:02",
- "count": 1485,
+ "updated": "2026-12-04T09:01:28",
+ "count": 1486,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -28555,6 +28555,27 @@
    "lon": 75.64,
    "category": "Monument",
    "district": "Kota",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-04",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "state": "rajasthan",
+   "slug": "muchhal-mahavir-temple",
+   "name": "Muchhal Mahavir Temple",
+   "wiki": "Muchhal Mahavir Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Muchhal_Mahavir_Temple",
+   "wikidata": "Q6931034",
+   "lat": 25.19625,
+   "lon": 73.55922,
+   "category": "Monument",
+   "district": "Pali",
    "signals": [
     "category",
     "wikipedia"
