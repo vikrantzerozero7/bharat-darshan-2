@@ -596,7 +596,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 138,
+   "count": 168,
    "center": [
     10.55,
     76.2
@@ -625,6 +625,7 @@
     "Monument",
     "Museum",
     "Nature",
+    "Palace",
     "Temple",
     "Waterfall",
     "Wildlife"
@@ -658,7 +659,7 @@
    "state": "Madhya Pradesh",
    "slug": "madhya-pradesh",
    "kind": "State",
-   "count": 103,
+   "count": 180,
    "center": [
     23.3,
     78.0
@@ -675,14 +676,17 @@
     "Chhindwara",
     "Damoh",
     "Datia",
+    "Dewas",
     "Dhar",
     "Guna",
     "Gwalior",
     "Indore",
     "Jabalpur",
+    "Jhabua",
     "Katni",
     "Khandwa",
     "Khargone",
+    "Maihar",
     "Mandla",
     "Mandsaur",
     "Morena",
@@ -690,6 +694,7 @@
     "Niwari",
     "Panna",
     "Raisen",
+    "Ratlam",
     "Rewa",
     "Sagar",
     "Satna",
@@ -699,6 +704,7 @@
     "Sheopur",
     "Shivpuri",
     "Singrauli",
+    "Tikamgarh",
     "Ujjain",
     "Umaria",
     "Vidisha"
@@ -706,6 +712,7 @@
    "categories": [
     "Cave",
     "Fort",
+    "Garden",
     "Heritage Town",
     "Hill Station",
     "Lake",
@@ -722,7 +729,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 87,
+   "count": 95,
    "center": [
     18.8,
     77.0
@@ -730,6 +737,8 @@
    "districts": [
     "Ahilyanagar",
     "Akola",
+    "Amravati",
+    "Beed",
     "Buldhana",
     "Chandrapur",
     "Chhatrapati Sambhajinagar",
@@ -756,6 +765,7 @@
     "Cave",
     "Fort",
     "Hill Station",
+    "Lake",
     "Monument",
     "Temple",
     "Wildlife"
@@ -1294,5 +1304,5 @@
    ]
   }
  ],
- "total": 1908
+ "total": 2023
 }

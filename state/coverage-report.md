@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-03T20:20:41
+Generated: 2026-12-04T01:59:23
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -19,9 +19,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Karnataka | 165 | 164 | 31/29 | 10 | 233 | 47/150 |
 | Kerala | 168 | 168 | 14/14 | 11 | 92 | 18/60 |
 | Madhya Pradesh | 180 | 177 | 43/56 | 13 | 45 | 64/247 |
-| Maharashtra | 95 | 94 | 25/35 | 7 | 78 | 46/221 |
-| Manipur | 19 | 19 | 9/16 | 8 | 34 | 5/35 |
-| Meghalaya | 21 | 21 | 7/12 | 8 | 34 | 8/28 |
+| Maharashtra | 192 | 191 | 33/35 | 12 | 203 | 68/221 |
+| Manipur | 20 | 20 | 9/16 | 8 | 33 | 5/35 |
+| Meghalaya | 24 | 24 | 7/12 | 9 | 31 | 8/28 |
 | Mizoram | 19 | 18 | 6/12 | 3 | 26 | 9/32 |
 | Nagaland | 15 | 14 | 6/17 | 7 | 24 | 6/20 |
 | Odisha | 61 | 61 | 22/30 | 9 | 9 | 28/130 |
@@ -343,9 +343,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Maharashtra
 
-**Districts with zero published places:** Ahmednagar, Bhandara, Gadchiroli, Gondia, Hingoli, Jalgaon, Jalna, Nandurbar, Osmanabad, Parbhani, Sangli, Wardha, Washim, Yavatmal
+**Districts with zero published places:** Ahmednagar, Bhandara, Hingoli, Jalna, Osmanabad, Sangli
 
-**Categories missing entirely:** Palace, Waterfall, Museum, Stepwell, Garden, Dargah, Desert, Heritage Town, Nature
+**Categories missing entirely:** Waterfall, Stepwell, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -354,14 +354,14 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Mumba Devi Temple | Mumbai | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Sion Hillock Fort | Mumbai City | Fort | category, geosearch, hiwiki, wikidata, wikipedia |
 | Amruteshwar Temple | Ahilyanagar | Temple | category, geosearch, wikidata, wikipedia |
-| Anjanvel Fort | Ratnagiri | Fort | category, geosearch, wikidata, wikipedia |
 | Riwa Fort | — | Fort | category, hiwiki, wikidata, wikipedia |
 | Shri Dev Rameshwar Temple | — | Temple | category, hiwiki, wikidata, wikipedia |
+| Ashti Dam, Mohol | Solapur | Lake | category, geosearch, wikipedia |
 | Bahadur Fort | — | Fort | category, wikidata, wikipedia |
-| Bhavangad Fort | — | Fort | category, wikidata, wikipedia |
-| Birla Mandir, Shahad | — | Temple | category, wikidata, wikipedia |
 | Changdeva Temple | — | Temple | category, wikidata, wikipedia |
+| Ekburji Dam | Washim | Lake | category, geosearch, wikipedia |
 | Gambhirgad | — | Fort | category, wikidata, wikipedia |
+| Ghanewadi Dam | Jalna | Lake | category, geosearch, wikipedia |
 | Hargad Fort | — | Fort | category, wikidata, wikipedia |
 
 ## Manipur
@@ -376,7 +376,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Shirui National Park | Tengnoupal | Wildlife | category, geosearch, hiwiki, wikidata, wikipedia |
 | Loktak Folklore Museum | Bishnupur | Museum | category, geosearch, wikidata, wikipedia |
-| Sekta Archaeological Living Museum | Imphal East | Monument | category, geosearch, wikidata, wikipedia |
 | Ikop Pat | — | Lake | category, wikidata, wikipedia |
 | Lengteng Wildlife Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
 | Loho Lake | — | Lake | hiwiki, wikidata, wikipedia |
@@ -386,29 +385,30 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Akashiganga water falls | — | Waterfall | wikidata, wikipedia |
 | East Karbi-Anglong Wildlife Sanctuary | — | Wildlife | wikidata, wikipedia |
 | Fakim Wildlife Sanctuary | — | Wildlife | wikidata, wikipedia |
+| Golaghat Baptist Church | — | Monument | wikidata, wikipedia |
 
 ## Meghalaya
 
 **Districts with zero published places:** East Garo Hills, East Jaintia Hills, North Garo Hills, South West Garo Hills, South West Khasi Hills
 
-**Categories missing entirely:** Fort, Palace, Lake, Museum, Stepwell, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Fort, Palace, Museum, Stepwell, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Bishop Falls | East Khasi Hills | Waterfall | category, geosearch, hiwiki, wikidata, wikipedia |
-| Sweet Falls | East Khasi Hills | Waterfall | category, geosearch, hiwiki, wikidata, wikipedia |
-| Thadlaskein Lake | West Jaintia Hills | Lake | category, geosearch, hiwiki, wikidata, wikipedia |
-| Elephant Falls | East Khasi Hills | Monument | category, geosearch, wikidata, wikipedia |
 | Wah Kaba Falls | East Khasi Hills | Waterfall | category, geosearch, wikidata, wikipedia |
 | Wei Sawdong Falls | East Khasi Hills | Waterfall | category, geosearch, wikidata, wikipedia |
-| Madina Mosque, Shillong | East Khasi Hills | Monument | geosearch, wikidata, wikipedia |
 | Nongkhyllem Wildlife Sanctuary | — | Wildlife | category, hiwiki, wikidata, wikipedia |
 | North Karbi-Anglong Wildlife Sanctuary | West Jaintia Hills | Wildlife | geosearch, wikidata, wikipedia |
 | Baghmara Pitcher Plant Wildlife Sanctuary | — | Wildlife | category, wikidata, wikipedia |
 | Basistha Temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Borail Wildlife Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
+| Krem Liat Prah | — | Monument | category, wikidata, wikipedia |
+| Lankeshwar Temple | — | Temple | hiwiki, wikidata, wikipedia |
+| Mer Beel | — | Lake | hiwiki, wikidata, wikipedia |
+| Morikalang Beel | — | Lake | hiwiki, wikidata, wikipedia |
+| Narpuh Wildlife Sanctuary | — | Monument | category, wikidata, wikipedia |
 
 ## Mizoram
 
@@ -427,11 +427,11 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Thorangtlang Wildlife Sanctuary | — | Wildlife | category, wikidata, wikipedia |
 | Ajgobi Mosque | — | Monument | wikidata, wikipedia |
 | Chin State Cultural Museum | — | Museum | wikidata, wikipedia |
-| Ngengpui Wildlife Sanctuary | — | Wildlife | wikidata, wikipedia |
 | Rijuk Waterfall | — | Waterfall | wikidata, wikipedia |
 | Rowa Wildlife Sanctuary | — | Wildlife | wikidata, wikipedia |
 | Shoilo Propat | — | Waterfall | wikidata, wikipedia |
 | Tinap Saitar | — | Waterfall | wikidata, wikipedia |
+| Tipaimukh Dam | Aizawl | Lake | geosearch, wikipedia |
 
 ## Nagaland
 
