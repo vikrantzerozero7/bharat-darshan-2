@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T03:26:46",
- "count": 1442,
+ "updated": "2026-12-04T03:27:05",
+ "count": 1443,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -26304,6 +26304,28 @@
    "district": "Balasore",
    "signals": [
     "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-04",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "state": "odisha",
+   "slug": "bhuvaneshwar-temple-boudh",
+   "name": "Bhuvaneshwar Temple, Boudh",
+   "wiki": "Bhuvaneshwar Temple, Boudh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bhuvaneshwar_Temple,_Boudh",
+   "wikidata": "Q4902304",
+   "lat": 20.8442,
+   "lon": 84.31626,
+   "category": "Temple",
+   "district": "Boudh",
+   "signals": [
+    "category",
+    "geosearch",
     "wikipedia"
    ],
    "lastSeen": "2026-12-04",
