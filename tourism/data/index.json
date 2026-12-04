@@ -1006,7 +1006,7 @@
    "state": "Rajasthan",
    "slug": "rajasthan",
    "kind": "State",
-   "count": 166,
+   "count": 168,
    "center": [
     26.6,
     73.8
@@ -1326,5 +1326,5 @@
    ]
   }
  ],
- "total": 2245
+ "total": 2247
 }
