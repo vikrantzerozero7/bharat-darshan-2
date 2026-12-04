@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T09:55:31",
- "count": 1495,
+ "updated": "2026-12-04T10:01:41",
+ "count": 1494,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -29132,27 +29132,6 @@
     "category",
     "geosearch",
     "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-29"
-  },
-  {
-   "state": "sikkim",
-   "slug": "rangit-dam",
-   "name": "Rangit Dam",
-   "wiki": "Rangit Dam",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Rangit_Dam",
-   "wikidata": "Q7292850",
-   "lat": 27.29472,
-   "lon": 88.29222,
-   "category": "Lake",
-   "district": "Gyalshing",
-   "signals": [
-    "geosearch",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
