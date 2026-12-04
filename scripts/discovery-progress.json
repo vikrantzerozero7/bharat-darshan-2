@@ -132,7 +132,8 @@
   ],
   "manipur": [
    "Imphal East"
-  ]
+  ],
+  "meghalaya": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -479,6 +480,9 @@
    "Tengnoupal",
    "Thoubal",
    "Ukhrul"
+  ],
+  "meghalaya": [
+   "East Garo Hills"
   ]
  },
  "started": "2026-12-03T09:03:03"
