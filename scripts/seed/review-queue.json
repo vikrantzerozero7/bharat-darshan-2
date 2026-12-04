@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T04:33:04",
- "count": 1454,
+ "updated": "2026-12-04T04:38:51",
+ "count": 1455,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -26685,6 +26685,27 @@
    "district": "Malkangiri",
    "signals": [
     "article",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-04",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "state": "odisha",
+   "slug": "belgadia-palace",
+   "name": "Belgadia Palace",
+   "wiki": "Belgadia Palace",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Belgadia_Palace",
+   "wikidata": "Q60766832",
+   "lat": 21.943,
+   "lon": 86.724,
+   "category": "Palace",
+   "district": "Mayurbhanj",
+   "signals": [
     "geosearch",
     "wikipedia"
    ],
