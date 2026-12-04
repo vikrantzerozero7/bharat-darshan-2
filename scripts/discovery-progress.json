@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "tamil-nadu",
- "in_progress_district": "Viluppuram",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -237,7 +237,8 @@
    "Tiruvallur",
    "Tiruvannamalai",
    "Tiruvarur",
-   "Vellore"
+   "Vellore",
+   "Viluppuram"
   ]
  },
  "district_empty": {
