@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-03T20:23:13+0000",
+ "generatedAt": "2026-12-04T02:01:40+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 2023,
-  "photos": 2002,
+  "places": 2124,
+  "photos": 2103,
   "states": 35,
-  "reviewQueue": 1308,
-  "districtsCovered": 512,
+  "reviewQueue": 1429,
+  "districtsCovered": 520,
   "districtsReference": 768
  },
  "states": [
@@ -104,23 +104,23 @@
   {
    "slug": "maharashtra",
    "state": "Maharashtra",
-   "count": 95,
-   "photos": 94,
-   "sha256": "f5118e2af26c88c8"
+   "count": 192,
+   "photos": 191,
+   "sha256": "f9bbb3d41d581c66"
   },
   {
    "slug": "manipur",
    "state": "Manipur",
-   "count": 19,
-   "photos": 19,
-   "sha256": "436fd2a58fa1b108"
+   "count": 20,
+   "photos": 20,
+   "sha256": "e07a2d2430804701"
   },
   {
    "slug": "meghalaya",
    "state": "Meghalaya",
-   "count": 21,
-   "photos": 21,
-   "sha256": "4f703db3a65a9dd0"
+   "count": 24,
+   "photos": 24,
+   "sha256": "31613ca394866a53"
   },
   {
    "slug": "mizoram",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-03T20:23:13+0000",
-  "added": 115,
+  "at": "2026-12-04T02:01:40+0000",
+  "added": 101,
   "removed": 0,
-  "updated": 140,
-  "photosBefore": 1887,
-  "photosAfter": 2002
+  "updated": 95,
+  "photosBefore": 2002,
+  "photosAfter": 2103
  }
 }

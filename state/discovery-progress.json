@@ -138,7 +138,49 @@
    "West Jaintia Hills"
   ],
   "mizoram": [],
-  "nagaland": []
+  "nagaland": [
+   "Dimapur",
+   "Kohima"
+  ],
+  "odisha": [
+   "Balangir",
+   "Bargarh",
+   "Bhadrak",
+   "Cuttack",
+   "Debagarh",
+   "Dhenkanal",
+   "Ganjam",
+   "Jagatsinghpur",
+   "Jajpur",
+   "Kalahandi",
+   "Kandhamal",
+   "Kendujhar",
+   "Khordha",
+   "Koraput",
+   "Mayurbhanj",
+   "Nayagarh",
+   "Puri",
+   "Rayagada",
+   "Sambalpur",
+   "Subarnapur",
+   "Sundergarh"
+  ],
+  "punjab": [
+   "Amritsar",
+   "Jalandhar",
+   "Lahore"
+  ],
+  "rajasthan": [
+   "Ajmer",
+   "Alwar",
+   "Banswara",
+   "Barmer",
+   "Bikaner",
+   "Bundi",
+   "Chittorgarh",
+   "Hanumangarh",
+   "Jaipur"
+  ]
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -513,7 +555,62 @@
    "Siaha"
   ],
   "nagaland": [
-   "Chümoukedima"
+   "Chümoukedima",
+   "Kiphire",
+   "Longleng",
+   "Meluri",
+   "Mokokchung",
+   "Mon",
+   "Niuland",
+   "Noklak",
+   "Peren",
+   "Phek",
+   "Shamator",
+   "Tseminyü",
+   "Tuensang",
+   "Wokha",
+   "Zünheboto"
+  ],
+  "odisha": [
+   "Angul",
+   "Balasore",
+   "Baleshwar",
+   "Boudh",
+   "Gajapati",
+   "Jharsuguda",
+   "Kendrapara",
+   "Malkangiri",
+   "Nabarangpur",
+   "Nuapada"
+  ],
+  "punjab": [
+   "Bathinda",
+   "Fatehgarh Sahib",
+   "Firozpur",
+   "Gujranwala Division",
+   "Gujrat Division",
+   "Gurdaspur",
+   "Hoshiarpur",
+   "Patiala",
+   "Rupnagar",
+   "Sahibzada Ajit Singh Nagar",
+   "Tarn Taran"
+  ],
+  "rajasthan": [
+   "Anupgarh",
+   "Balotra",
+   "Baran",
+   "Beawar",
+   "Bharatpur",
+   "Bhilwara",
+   "Churu",
+   "Dausa",
+   "Deeg",
+   "Dholpur",
+   "Didwana-Kuchaman",
+   "Dudu",
+   "Dungarpur",
+   "GangapurCity"
   ]
  },
  "started": "2026-12-03T09:03:03"

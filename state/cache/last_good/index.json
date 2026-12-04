@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "states": [
   {
    "state": "Andaman and Nicobar Islands",
@@ -729,7 +729,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 95,
+   "count": 192,
    "center": [
     18.8,
     77.0
@@ -744,6 +744,9 @@
     "Chhatrapati Sambhajinagar",
     "Dharashiv",
     "Dhule",
+    "Gadchiroli",
+    "Gondia",
+    "Jalgaon",
     "Kolhapur",
     "Latur",
     "Mumbai",
@@ -751,22 +754,32 @@
     "Mumbai Suburban",
     "Nagpur",
     "Nanded",
+    "Nandurbar",
     "Nashik",
     "Palghar",
+    "Parbhani",
     "Pune",
     "Raigad",
     "Ratnagiri",
     "Satara",
     "Sindhudurg",
     "Solapur",
-    "Thane"
+    "Thane",
+    "Wardha",
+    "Washim",
+    "Yavatmal"
    ],
    "categories": [
     "Cave",
+    "Dargah",
     "Fort",
+    "Garden",
     "Hill Station",
     "Lake",
     "Monument",
+    "Museum",
+    "Nature",
+    "Palace",
     "Temple",
     "Wildlife"
    ]
@@ -775,7 +788,7 @@
    "state": "Manipur",
    "slug": "manipur",
    "kind": "State",
-   "count": 19,
+   "count": 20,
    "center": [
     25.3,
     94.0
@@ -806,7 +819,7 @@
    "state": "Meghalaya",
    "slug": "meghalaya",
    "kind": "State",
-   "count": 21,
+   "count": 24,
    "center": [
     25.65,
     91.3
@@ -824,6 +837,7 @@
     "Cave",
     "Garden",
     "Hill Station",
+    "Lake",
     "Monument",
     "Nature",
     "Temple",
@@ -1304,5 +1318,5 @@
    ]
   }
  ],
- "total": 2023
+ "total": 2124
 }
