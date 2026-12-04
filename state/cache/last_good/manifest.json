@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-04T07:44:42+0000",
+ "generatedAt": "2026-12-04T13:23:12+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 2231,
-  "photos": 2209,
+  "places": 2417,
+  "photos": 2395,
   "states": 35,
-  "reviewQueue": 1472,
-  "districtsCovered": 526,
+  "reviewQueue": 1511,
+  "districtsCovered": 540,
   "districtsReference": 768
  },
  "states": [
@@ -153,23 +153,23 @@
   {
    "slug": "rajasthan",
    "state": "Rajasthan",
-   "count": 152,
-   "photos": 149,
-   "sha256": "f3b69b0a4ac02465"
+   "count": 201,
+   "photos": 198,
+   "sha256": "c69d98993479be6d"
   },
   {
    "slug": "sikkim",
    "state": "Sikkim",
-   "count": 20,
-   "photos": 20,
-   "sha256": "c42762fb7b201ef1"
+   "count": 24,
+   "photos": 24,
+   "sha256": "6ac2a4972e77ca60"
   },
   {
    "slug": "tamil-nadu",
    "state": "Tamil Nadu",
-   "count": 30,
-   "photos": 30,
-   "sha256": "3b89a662a59d00f9"
+   "count": 163,
+   "photos": 163,
+   "sha256": "931e4e5799c3c69d"
   },
   {
    "slug": "telangana",
@@ -257,11 +257,11 @@
   }
  ],
  "lastChange": {
-  "at": "2026-12-04T07:44:42+0000",
-  "added": 107,
+  "at": "2026-12-04T13:23:12+0000",
+  "added": 186,
   "removed": 0,
-  "updated": 144,
-  "photosBefore": 2103,
-  "photosAfter": 2209
+  "updated": 119,
+  "photosBefore": 2209,
+  "photosAfter": 2395
  }
 }

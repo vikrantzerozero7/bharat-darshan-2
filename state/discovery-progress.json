@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "",
- "in_progress_district": "",
+ "in_progress": "telangana",
+ "in_progress_district": "Wanaparthy",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -229,7 +229,26 @@
    "Sivaganga",
    "Tenkasi",
    "Thanjavur",
-   "Thoothukudi"
+   "Thoothukudi",
+   "Tiruchirappalli",
+   "Tirunelveli",
+   "Tirupathur",
+   "Tiruppur",
+   "Tiruvallur",
+   "Tiruvannamalai",
+   "Tiruvarur",
+   "Vellore",
+   "Viluppuram",
+   "Virudhunagar"
+  ],
+  "telangana": [
+   "Hanamkonda",
+   "Hyderabad",
+   "Karimnagar",
+   "Khammam",
+   "Nalgonda",
+   "Nizamabad",
+   "Peddapalli"
   ]
  },
  "district_empty": {
@@ -679,6 +698,31 @@
   ],
   "tamil-nadu": [
    "Theni"
+  ],
+  "telangana": [
+   "Adilabad",
+   "Bhadradri Kothagudem",
+   "Jagtial",
+   "Jangaon",
+   "Jayashankar Bhupalpally",
+   "Jogulamba Gadwal",
+   "Kamareddy",
+   "Komaram Bheem Asifabad",
+   "Mahabubabad",
+   "Mahabubnagar",
+   "Mancherial",
+   "Medak",
+   "Medchal-Malkajgiri",
+   "Mulugu",
+   "Nagarkurnool",
+   "Narayanpet",
+   "Nirmal",
+   "Rajanna Sircilla",
+   "Ranga Reddy",
+   "Sangareddy",
+   "Siddipet",
+   "Suryapet",
+   "Vikarabad"
   ]
  },
  "started": "2026-12-03T09:03:03"
