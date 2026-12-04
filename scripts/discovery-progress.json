@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "meghalaya",
- "in_progress_district": "East Khasi Hills",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -133,7 +133,9 @@
   "manipur": [
    "Imphal East"
   ],
-  "meghalaya": []
+  "meghalaya": [
+   "East Khasi Hills"
+  ]
  },
  "district_empty": {
   "andhra-pradesh": [
