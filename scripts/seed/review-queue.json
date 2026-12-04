@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T03:55:47",
- "count": 1451,
+ "updated": "2026-12-04T04:00:49",
+ "count": 1452,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -26535,6 +26535,28 @@
    "district": "Ganjam",
    "signals": [
     "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-04",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "state": "odisha",
+   "slug": "budha-ganesha-temple",
+   "name": "Budha Ganesha Temple",
+   "wiki": "Budha Ganesha Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Budha_Ganesha_Temple",
+   "wikidata": "Q4985055",
+   "lat": 20.85772,
+   "lon": 86.33642,
+   "category": "Temple",
+   "district": "Jajpur",
+   "signals": [
+    "category",
+    "geosearch",
     "wikipedia"
    ],
    "lastSeen": "2026-12-04",
