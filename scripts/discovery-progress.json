@@ -137,7 +137,8 @@
    "East Khasi Hills",
    "West Jaintia Hills"
   ],
-  "mizoram": []
+  "mizoram": [],
+  "nagaland": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -510,6 +511,9 @@
    "Saitual",
    "Serchhip",
    "Siaha"
+  ],
+  "nagaland": [
+   "Chümoukedima"
   ]
  },
  "started": "2026-12-03T09:03:03"
