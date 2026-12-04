@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "odisha",
- "in_progress_district": "Nayagarh",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -157,7 +157,8 @@
    "Kendujhar",
    "Khordha",
    "Koraput",
-   "Mayurbhanj"
+   "Mayurbhanj",
+   "Nayagarh"
   ]
  },
  "district_empty": {
