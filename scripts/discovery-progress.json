@@ -141,7 +141,8 @@
   "nagaland": [
    "Dimapur",
    "Kohima"
-  ]
+  ],
+  "odisha": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -531,6 +532,9 @@
    "Tuensang",
    "Wokha",
    "Zünheboto"
+  ],
+  "odisha": [
+   "Angul"
   ]
  },
  "started": "2026-12-03T09:03:03"
