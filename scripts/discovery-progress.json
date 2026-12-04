@@ -240,7 +240,8 @@
    "Vellore",
    "Viluppuram",
    "Virudhunagar"
-  ]
+  ],
+  "telangana": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -689,6 +690,9 @@
   ],
   "tamil-nadu": [
    "Theni"
+  ],
+  "telangana": [
+   "Adilabad"
   ]
  },
  "started": "2026-12-03T09:03:03"

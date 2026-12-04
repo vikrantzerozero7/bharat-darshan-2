@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:34:58",
- "count": 1529,
+ "updated": "2026-12-04T14:37:01",
+ "count": 1530,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -30525,6 +30525,27 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "telangana",
+   "slug": "gayatri-waterfalls",
+   "name": "Gayatri Waterfalls",
+   "wiki": "Gayatri Waterfalls",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gayatri_Waterfalls",
+   "wikidata": "Q19891553",
+   "lat": 19.01667,
+   "lon": 78.58333,
+   "category": "Waterfall",
+   "district": "Adilabad",
+   "signals": [
+    "article",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-04",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-04"
   },
   {
    "state": "telangana",
