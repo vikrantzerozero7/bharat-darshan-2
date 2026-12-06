@@ -309,7 +309,8 @@
    "Srinagar",
    "Udhampur"
   ],
-  "ladakh": []
+  "ladakh": [],
+  "puducherry": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -926,6 +927,9 @@
    "Sankoo",
    "Sham",
    "Zanskar"
+  ],
+  "puducherry": [
+   "Karaikal"
   ]
  },
  "started": "2026-12-03T09:03:03"
