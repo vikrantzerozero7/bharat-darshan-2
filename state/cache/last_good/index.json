@@ -1096,7 +1096,7 @@
    "state": "Tamil Nadu",
    "slug": "tamil-nadu",
    "kind": "State",
-   "count": 163,
+   "count": 218,
    "center": [
     10.75,
     78.15
@@ -1130,9 +1130,16 @@
     "Thanjavur",
     "Theni",
     "Thoothukudi",
+    "Tiruchirappalli",
     "Tirunelveli",
     "Tirupathur",
-    "Tiruppur"
+    "Tiruppur",
+    "Tiruvallur",
+    "Tiruvannamalai",
+    "Tiruvarur",
+    "Vellore",
+    "Viluppuram",
+    "Virudhunagar"
    ],
    "categories": [
     "Fort",
@@ -1150,7 +1157,7 @@
    "state": "Telangana",
    "slug": "telangana",
    "kind": "State",
-   "count": 63,
+   "count": 82,
    "center": [
     17.85,
     79.25
@@ -1161,6 +1168,7 @@
     "Hanamkonda",
     "Hyderabad",
     "Jogulamba Gadwal",
+    "Karimnagar",
     "Khammam",
     "Komaram Bheem Asifabad",
     "Mancherial",
@@ -1170,6 +1178,7 @@
     "Nalgonda",
     "Nirmal",
     "Nizamabad",
+    "Peddapalli",
     "Ranga Reddy",
     "Sangareddy",
     "Siddipet",
@@ -1181,6 +1190,7 @@
    ],
    "categories": [
     "Fort",
+    "Garden",
     "Lake",
     "Monument",
     "Museum",
@@ -1342,5 +1352,5 @@
    ]
   }
  ],
- "total": 2417
+ "total": 2491
 }

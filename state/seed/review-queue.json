@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T16:33:04",
- "count": 1542,
+ "updated": "2026-12-06T11:36:13",
+ "count": 1574,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -5702,29 +5702,6 @@
    "firstSeen": "2026-11-29"
   },
   {
-   "state": "dadra-nagar-haveli-daman-diu",
-   "slug": "gangeshwar-mahadev-temple",
-   "name": "Gangeshwar Mahadev Temple",
-   "wiki": "Gangeshwar Mahadev Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Gangeshwar_Mahadev_Temple",
-   "wikidata": "Q100321322",
-   "lat": 20.70538,
-   "lon": 70.95663,
-   "category": "Temple",
-   "district": "Diu",
-   "signals": [
-    "geosearch",
-    "hiwiki",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-29"
-  },
-  {
    "state": "delhi",
    "slug": "baoli-ghaus-ali-shah",
    "name": "Baoli Ghaus Ali Shah",
@@ -5858,6 +5835,216 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "delhi",
+   "slug": "baba-baghel-singh-sikh-heritage-multimedia-museum",
+   "name": "Baba Baghel Singh Sikh Heritage Multimedia Museum",
+   "wiki": "Baba Baghel Singh Sikh Heritage Multimedia Museum",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Baba_Baghel_Singh_Sikh_Heritage_Multimedia_Museum",
+   "wikidata": "Q139995831",
+   "lat": 28.626,
+   "lon": 77.20905,
+   "category": "Museum",
+   "district": "East Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "moti-mahal",
+   "name": "Moti Mahal",
+   "wiki": "Moti Mahal (restaurant)",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Mahal_(restaurant)",
+   "wikidata": "Q17074715",
+   "lat": 28.6465,
+   "lon": 77.2401,
+   "category": "Palace",
+   "district": "North Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "bhalswa-lake",
+   "name": "Bhalswa Lake",
+   "wiki": "Bhalswa Lake",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bhalswa_Lake",
+   "wikidata": "Q4900925",
+   "lat": 28.743,
+   "lon": 77.171,
+   "category": "Lake",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "gulabi-bagh",
+   "name": "Gulabi Bagh",
+   "wiki": "Gulabi Bagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gulabi_Bagh",
+   "wikidata": "Q5617210",
+   "lat": 28.67475,
+   "lon": 77.19217,
+   "category": "Garden",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "meera-bagh",
+   "name": "Meera Bagh",
+   "wiki": "Meera Bagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Meera_Bagh",
+   "wikidata": "Q6807664",
+   "lat": 28.6591,
+   "lon": 77.0928,
+   "category": "Garden",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "punjabi-bagh",
+   "name": "Punjabi Bagh",
+   "wiki": "Punjabi Bagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Punjabi_Bagh",
+   "wikidata": "Q7260325",
+   "lat": 28.66751,
+   "lon": 77.12126,
+   "category": "Garden",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "rajkiya-pratibha-vikas-vidyalaya-shalimar-bagh-delhi",
+   "name": "Rajkiya Pratibha Vikas Vidyalaya, Shalimar Bagh, Delhi",
+   "wiki": "Rajkiya Pratibha Vikas Vidyalaya, Shalimar Bagh, Delhi",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rajkiya_Pratibha_Vikas_Vidyalaya,_Shalimar_Bagh,_Delhi",
+   "wikidata": "Q19895680",
+   "lat": 28.70481,
+   "lon": 77.15928,
+   "category": "Garden",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "rajouri-garden",
+   "name": "Rajouri Garden",
+   "wiki": "Rajouri Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rajouri_Garden",
+   "wikidata": "Q7286377",
+   "lat": 28.64418,
+   "lon": 77.11183,
+   "category": "Garden",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "rani-bagh-delhi",
+   "name": "Rani Bagh, Delhi",
+   "wiki": "Rani Bagh, Delhi",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rani_Bagh,_Delhi",
+   "wikidata": "Q7292956",
+   "lat": 28.6879,
+   "lon": 77.1342,
+   "category": "Garden",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "wireless-experimental-centre",
+   "name": "Wireless Experimental Centre",
+   "wiki": "Wireless Experimental Centre",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Wireless_Experimental_Centre",
+   "wikidata": "Q8026831",
+   "lat": 28.68574,
+   "lon": 77.20638,
+   "category": "Lake",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "delhi",
@@ -10708,6 +10895,69 @@
   },
   {
    "state": "jammu-kashmir",
+   "slug": "aga-sahib-shrine",
+   "name": "Aga Sahib Shrine",
+   "wiki": "Aga Sahib Shrine",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Aga_Sahib_Shrine",
+   "wikidata": "Q105360489",
+   "lat": 34.015,
+   "lon": 74.722,
+   "category": "Temple",
+   "district": "Budgam",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "jammu-kashmir",
+   "slug": "1998-wandhama-massacre",
+   "name": "1998 Wandhama massacre",
+   "wiki": "1998 Wandhama massacre",
+   "wikiUrl": "https://en.wikipedia.org/wiki/1998_Wandhama_massacre",
+   "wikidata": "Q4594085",
+   "lat": 34.2486,
+   "lon": 74.7333,
+   "category": "Temple",
+   "district": "Ganderbal",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "jammu-kashmir",
+   "slug": "anchar-lake",
+   "name": "Anchar Lake",
+   "wiki": "Anchar Lake",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Anchar_Lake",
+   "wikidata": "Q15180386",
+   "lat": 34.15,
+   "lon": 74.78333,
+   "category": "Lake",
+   "district": "Ganderbal",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "jammu-kashmir",
    "slug": "nundkol-lake",
    "name": "Nundkol Lake",
    "wiki": "Nundkol Lake",
@@ -10728,6 +10978,27 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-01"
+  },
+  {
+   "state": "jammu-kashmir",
+   "slug": "kendriya-vidyalaya-bantalab",
+   "name": "Kendriya Vidyalaya, Bantalab",
+   "wiki": "Kendriya Vidyalaya, Bantalab",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kendriya_Vidyalaya,_Bantalab",
+   "wikidata": "Q55615800",
+   "lat": 32.77,
+   "lon": 74.82,
+   "category": "Lake",
+   "district": "Jammu",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "jammu-kashmir",
@@ -10775,29 +11046,6 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-01"
-  },
-  {
-   "state": "jammu-kashmir",
-   "slug": "jamia-masjid-shopian",
-   "name": "Jamia Masjid, Shopian",
-   "wiki": "Jamia Masjid, Shopian",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Jamia_Masjid,_Shopian",
-   "wikidata": "Q124735200",
-   "lat": 34.09835,
-   "lon": 74.80918,
-   "category": "Monument",
-   "district": "Srinagar",
-   "signals": [
-    "category",
-    "geosearch",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-02"
   },
   {
    "state": "jharkhand",
@@ -18432,6 +18680,27 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "ladakh",
+   "slug": "mushkoh-valley",
+   "name": "Mushkoh Valley",
+   "wiki": "Mushkoh Valley",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mushkoh_Valley",
+   "wikidata": "Q6941278",
+   "lat": 34.43,
+   "lon": 75.66,
+   "category": "Hill Station",
+   "district": "Drass",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "madhya-pradesh",
@@ -27492,7 +27761,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-12-06",
    "reasons": [
     "no reusable photo"
    ],
@@ -27513,7 +27782,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-12-06",
    "reasons": [
     "no reusable photo"
    ],
@@ -27555,7 +27824,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-12-06",
    "reasons": [
     "no reusable photo"
    ],
@@ -31446,12 +31715,10 @@
    "category": "Wildlife",
    "district": "Sipahijala",
    "signals": [
-    "category",
     "geosearch",
-    "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
    "reasons": [
     "no reusable photo"
    ],
@@ -31814,6 +32081,90 @@
   },
   {
    "state": "uttar-pradesh",
+   "slug": "noumahla-masjid",
+   "name": "Noumahla Masjid",
+   "wiki": "Noumahla Masjid",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Noumahla_Masjid",
+   "wikidata": "Q111939656",
+   "lat": 28.35761,
+   "lon": 79.41646,
+   "category": "Monument",
+   "district": "Bareilly",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "shalimar-garden-ghaziabad",
+   "name": "Shalimar Garden, Ghaziabad",
+   "wiki": "Shalimar Garden, Ghaziabad",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Shalimar_Garden,_Ghaziabad",
+   "wikidata": "Q7487213",
+   "lat": 28.69028,
+   "lon": 77.35667,
+   "category": "Garden",
+   "district": "Ghaziabad",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "babugarh",
+   "name": "Babugarh",
+   "wiki": "Babugarh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Babugarh",
+   "wikidata": "Q584725",
+   "lat": 28.72,
+   "lon": 77.85,
+   "category": "Fort",
+   "district": "Hapur",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "moti-jheel",
+   "name": "Moti Jheel",
+   "wiki": "Moti Jheel",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Jheel",
+   "wikidata": "Q7363316",
+   "lat": 26.4761,
+   "lon": 80.31405,
+   "category": "Lake",
+   "district": "Kanpur Nagar",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
    "slug": "aliganj-hanuman-temple",
    "name": "Aliganj Hanuman Temple",
    "wiki": "Aliganj Hanuman Temple",
@@ -31836,25 +32187,129 @@
   },
   {
    "state": "uttar-pradesh",
-   "slug": "bagh-e-khusrau",
-   "name": "Bagh-e-Khusrau",
-   "wiki": "Bagh-e-Khusrau",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Bagh-e-Khusrau",
-   "wikidata": "Q3815023",
-   "lat": 25.4423,
-   "lon": 81.8209,
-   "category": "Garden",
-   "district": "Prayagraj",
+   "slug": "vijai-sagar-wildlife-sanctuary",
+   "name": "Vijai Sagar Wildlife Sanctuary",
+   "wiki": "Vijai Sagar Wildlife Sanctuary",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Vijai_Sagar_Wildlife_Sanctuary",
+   "wikidata": "Q7929078",
+   "lat": 25.298,
+   "lon": 79.913,
+   "category": "Lake",
+   "district": "Mahoba",
    "signals": [
-    "category",
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-12-06",
    "reasons": [
     "no reusable photo"
    ],
-   "firstSeen": "2026-11-29"
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "sirsi-baghel",
+   "name": "Sirsi Baghel",
+   "wiki": "Sirsi Baghel",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sirsi_Baghel",
+   "wikidata": "Q7530633",
+   "lat": 25.1,
+   "lon": 82.56667,
+   "category": "Garden",
+   "district": "Mirzapur",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "alopibagh",
+   "name": "Alopibagh",
+   "wiki": "Alopibagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Alopibagh",
+   "wikidata": "Q4734625",
+   "lat": 25.45,
+   "lon": 81.86667,
+   "category": "Garden",
+   "district": "Prayagraj",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "bai-ka-bagh",
+   "name": "Bai-Ka-Bagh",
+   "wiki": "Bai-Ka-Bagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bai-Ka-Bagh",
+   "wikidata": "Q4843120",
+   "lat": 25.43333,
+   "lon": 81.85,
+   "category": "Garden",
+   "district": "Prayagraj",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "moti-mahal",
+   "name": "Moti Mahal",
+   "wiki": "Moti Mahal (Daraganj)",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Mahal_(Daraganj)",
+   "wikidata": "Q141475564",
+   "lat": 25.4513,
+   "lon": 81.8845,
+   "category": "Palace",
+   "district": "Prayagraj",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "kachhua-sanctuary",
+   "name": "Kachhua Sanctuary",
+   "wiki": "Kachhua Sanctuary",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kachhua_Sanctuary",
+   "wikidata": "Q6344663",
+   "lat": 25.28,
+   "lon": 83.016,
+   "category": "Wildlife",
+   "district": "Varanasi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "uttar-pradesh",
@@ -32145,27 +32600,45 @@
   },
   {
    "state": "uttarakhand",
-   "slug": "tapkeshwar-temple",
-   "name": "Tapkeshwar Temple",
-   "wiki": "Tapkeshwar Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Tapkeshwar_Temple",
-   "wikidata": "Q12429912",
-   "lat": 30.35727,
-   "lon": 78.01668,
-   "category": "Monument",
-   "district": "Dehradun",
+   "slug": "birla-vidya-mandir",
+   "name": "Birla Vidya Mandir",
+   "wiki": "Birla Vidya Mandir",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Birla_Vidya_Mandir",
+   "wikidata": "Q4916543",
+   "lat": 29.38783,
+   "lon": 79.46894,
+   "category": "Temple",
+   "district": "Nainital",
    "signals": [
-    "category",
     "geosearch",
-    "hiwiki",
-    "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
    "reasons": [
     "no reusable photo"
    ],
-   "firstSeen": "2026-11-30"
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttarakhand",
+   "slug": "nainital-forest-division",
+   "name": "Nainital Forest Division",
+   "wiki": "Nainital Forest Division",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Forest_Division",
+   "wikidata": "Q140245875",
+   "lat": 29.3803,
+   "lon": 79.4636,
+   "category": "Lake",
+   "district": "Nainital",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "uttarakhand",
@@ -32617,6 +33090,132 @@
   },
   {
    "state": "west-bengal",
+   "slug": "longview-tea-garden",
+   "name": "Longview Tea Garden",
+   "wiki": "Longview Tea Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Longview_Tea_Garden",
+   "wikidata": "Q60789562",
+   "lat": 26.81648,
+   "lon": 88.26065,
+   "category": "Garden",
+   "district": "Darjeeling",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "monteviot-tea-garden",
+   "name": "Monteviot Tea Garden",
+   "wiki": "Monteviot Tea Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Monteviot_Tea_Garden",
+   "wikidata": "Q96393827",
+   "lat": 26.8855,
+   "lon": 88.2693,
+   "category": "Garden",
+   "district": "Darjeeling",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "simulbari-tea-garden",
+   "name": "Simulbari Tea Garden",
+   "wiki": "Simulbari Tea Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Simulbari_Tea_Garden",
+   "wikidata": "Q96405722",
+   "lat": 26.79648,
+   "lon": 88.30845,
+   "category": "Garden",
+   "district": "Darjeeling",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "singbulli-tea-garden",
+   "name": "Singbulli Tea Garden",
+   "wiki": "Singbulli Tea Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Singbulli_Tea_Garden",
+   "wikidata": "Q96405740",
+   "lat": 26.8514,
+   "lon": 88.2136,
+   "category": "Garden",
+   "district": "Darjeeling",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "hooghly-gour-hari-harijan-vidya-mandir",
+   "name": "Hooghly Gour Hari Harijan Vidya Mandir",
+   "wiki": "Hooghly Gour Hari Harijan Vidya Mandir",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Hooghly_Gour_Hari_Harijan_Vidya_Mandir",
+   "wikidata": "Q5897730",
+   "lat": 22.91187,
+   "lon": 88.39651,
+   "category": "Temple",
+   "district": "Hooghly",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "kanailal-vidyamandir",
+   "name": "Kanailal Vidyamandir",
+   "wiki": "Kanailal Vidyamandir",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kanailal_Vidyamandir",
+   "wikidata": "Q16858698",
+   "lat": 22.85826,
+   "lon": 88.36769,
+   "category": "Temple",
+   "district": "Hooghly",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
    "slug": "siddheshwari-kali-mandir",
    "name": "Siddheshwari Kali Mandir",
    "wiki": "Siddheshwari Kali Mandir",
@@ -32640,25 +33239,45 @@
   },
   {
    "state": "west-bengal",
-   "slug": "birla-industrial-and-technological-museum",
-   "name": "Birla Industrial & Technological Museum",
-   "wiki": "Birla Industrial & Technological Museum",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Birla_Industrial_%26_Technological_Museum",
-   "wikidata": "Q3532605",
-   "lat": 22.53444,
-   "lon": 88.36361,
-   "category": "Museum",
-   "district": "Howrah",
+   "slug": "peshok-tea-garden",
+   "name": "Peshok Tea Garden",
+   "wiki": "Peshok Tea Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Peshok_Tea_Garden",
+   "wikidata": "Q60788816",
+   "lat": 27.06734,
+   "lon": 88.38667,
+   "category": "Garden",
+   "district": "Kalimpong",
    "signals": [
-    "category",
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
    "reasons": [
     "no reusable photo"
    ],
-   "firstSeen": "2026-12-02"
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "teesta-valley-tea-garden",
+   "name": "Teesta Valley Tea Garden",
+   "wiki": "Teesta Valley Tea Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Teesta_Valley_Tea_Garden",
+   "wikidata": "Q60788884",
+   "lat": 27.01544,
+   "lon": 88.40367,
+   "category": "Garden",
+   "district": "Kalimpong",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "west-bengal",
@@ -32684,47 +33303,45 @@
   },
   {
    "state": "west-bengal",
-   "slug": "ananta-basudeba-temple",
-   "name": "Ananta Basudeba Temple",
-   "wiki": "Ananta Basudeba Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Ananta_Basudeba_Temple",
-   "wikidata": "Q4751442",
-   "lat": 22.96432,
-   "lon": 88.39981,
-   "category": "Temple",
-   "district": "North 24 Parganas",
+   "slug": "tomb-of-azimunissa-begum",
+   "name": "Tomb of Azimunissa Begum",
+   "wiki": "Tomb of Azimunissa Begum",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Azimunissa_Begum",
+   "wikidata": "Q56374510",
+   "lat": 24.1987,
+   "lon": 88.2647,
+   "category": "Monument",
+   "district": "Murshidabad",
    "signals": [
-    "category",
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
    "reasons": [
     "no reusable photo"
    ],
-   "firstSeen": "2026-12-02"
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "west-bengal",
-   "slug": "hangseshwari-temple",
-   "name": "Hangseshwari Temple",
-   "wiki": "Hangseshwari Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Hangseshwari_Temple",
-   "wikidata": "Q5648088",
-   "lat": 22.96432,
-   "lon": 88.39981,
-   "category": "Temple",
+   "slug": "talbandha",
+   "name": "Talbandha",
+   "wiki": "Talbandha",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Talbandha",
+   "wikidata": "Q2560640",
+   "lat": 22.70677,
+   "lon": 88.43334,
+   "category": "Lake",
    "district": "North 24 Parganas",
    "signals": [
-    "category",
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
    "reasons": [
     "no reusable photo"
    ],
-   "firstSeen": "2026-11-30"
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "west-bengal",
@@ -32748,6 +33365,48 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "vidyasagar-vidyapith",
+   "name": "Vidyasagar Vidyapith",
+   "wiki": "Vidyasagar Vidyapith",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Vidyasagar_Vidyapith",
+   "wikidata": "Q39055630",
+   "lat": 22.41786,
+   "lon": 87.32637,
+   "category": "Lake",
+   "district": "Paschim Medinipur",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "arra-purba-bardhaman",
+   "name": "Arra, Purba Bardhaman",
+   "wiki": "Arra, Purba Bardhaman",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Arra,_Purba_Bardhaman",
+   "wikidata": "Q104859743",
+   "lat": 23.35892,
+   "lon": 87.91314,
+   "category": "Temple",
+   "district": "Purba Bardhaman",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "west-bengal",

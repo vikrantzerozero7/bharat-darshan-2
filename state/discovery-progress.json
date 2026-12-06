@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "telangana",
- "in_progress_district": "Wanaparthy",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -249,6 +249,69 @@
    "Nalgonda",
    "Nizamabad",
    "Peddapalli"
+  ],
+  "tripura": [],
+  "uttar-pradesh": [
+   "Agra",
+   "Amethi",
+   "Ayodhya",
+   "Bagpat",
+   "Bareilly",
+   "Bulandshahr",
+   "Chitrakoot",
+   "Gautam Buddha Nagar",
+   "Jaunpur",
+   "Kanpur Nagar",
+   "Mahoba",
+   "Mathura",
+   "Muzaffarnagar",
+   "Pilibhit",
+   "Prayagraj",
+   "Raebareli",
+   "Sambhal",
+   "Varanasi"
+  ],
+  "uttarakhand": [
+   "Champawat",
+   "Dehradun",
+   "Haridwar",
+   "Nainital",
+   "Tehri Garhwal",
+   "Uttarkashi"
+  ],
+  "west-bengal": [
+   "Dakshin Dinajpur",
+   "Darjeeling",
+   "Hooghly",
+   "Howrah",
+   "Jhargram",
+   "Kolkata",
+   "Malda",
+   "Murshidabad",
+   "Paschim Bardhaman",
+   "Purulia",
+   "Uttar Dinajpur"
+  ],
+  "andaman-nicobar": [],
+  "chandigarh": [],
+  "dadra-nagar-haveli-daman-diu": [
+   "Diu"
+  ],
+  "delhi": [
+   "New Delhi",
+   "South West Delhi"
+  ],
+  "jammu-kashmir": [
+   "Anantnag",
+   "Ganderbal",
+   "Jammu",
+   "Reasi",
+   "Srinagar",
+   "Udhampur"
+  ],
+  "ladakh": [],
+  "puducherry": [
+   "Puducherry"
   ]
  },
  "district_empty": {
@@ -722,7 +785,155 @@
    "Sangareddy",
    "Siddipet",
    "Suryapet",
-   "Vikarabad"
+   "Vikarabad",
+   "Wanaparthy",
+   "Warangal",
+   "Yadadri Bhuvanagiri"
+  ],
+  "tripura": [
+   "Dhalai",
+   "Gomati",
+   "Khowai",
+   "North Tripura",
+   "Sipahijala",
+   "South Tripura",
+   "Unakoti",
+   "West Tripura"
+  ],
+  "uttar-pradesh": [
+   "Aligarh",
+   "Ambedkar Nagar",
+   "Amroha",
+   "Auraiya",
+   "Azamgarh",
+   "Bahraich",
+   "Ballia",
+   "Barabanki",
+   "Basti",
+   "Bhadohi",
+   "Bijnor",
+   "Budaun",
+   "Chandauli",
+   "Deoria",
+   "Etah",
+   "Etawah",
+   "Farrukhabad",
+   "Fatehpur",
+   "Firozabad",
+   "Ghaziabad",
+   "Ghazipur",
+   "Gonda",
+   "Gorakhpur",
+   "Hapur",
+   "Hardoi",
+   "Hathras",
+   "Jalaun",
+   "Jhansi",
+   "Kannauj",
+   "Kanpur Dehat",
+   "Kasganj",
+   "Kaushambi",
+   "Kushinagar",
+   "Lakhimpur Kheri",
+   "Lalitpur",
+   "Lucknow",
+   "Maharajganj",
+   "Mainpuri",
+   "Mau",
+   "Meerut",
+   "Mirzapur",
+   "Moradabad",
+   "Pratapgarh",
+   "Rampur",
+   "Saharanpur",
+   "Sant Kabir Nagar",
+   "Sant Ravidas Nagar",
+   "Shahjahanpur",
+   "Shamli",
+   "Shravasti",
+   "Siddharthnagar",
+   "Sitapur",
+   "Sonbhadra",
+   "Sultanpur",
+   "Unnao"
+  ],
+  "uttarakhand": [
+   "Almora",
+   "Bageshwar",
+   "Chamoli",
+   "Pauri Garhwal",
+   "Pithoragarh",
+   "Rudraprayag",
+   "Udham Singh Nagar"
+  ],
+  "west-bengal": [
+   "Alipurduar",
+   "Bankura",
+   "Birbhum",
+   "Cooch Behar",
+   "Jalpaiguri",
+   "Kalimpong",
+   "Nadia",
+   "North 24 Parganas",
+   "Paschim Medinipur",
+   "Purba Bardhaman",
+   "Purba Medinipur"
+  ],
+  "andaman-nicobar": [
+   "Nicobar",
+   "North and Middle Andaman",
+   "Port Blair",
+   "South Andaman"
+  ],
+  "chandigarh": [
+   "Chandigarh"
+  ],
+  "dadra-nagar-haveli-daman-diu": [
+   "Dadra and Nagar Haveli",
+   "Daman"
+  ],
+  "delhi": [
+   "Central Delhi",
+   "Delhi",
+   "East Delhi",
+   "North Delhi",
+   "North East Delhi",
+   "North West Delhi",
+   "Old Delhi",
+   "Shahdara",
+   "South Delhi",
+   "South East Delhi",
+   "West Delhi"
+  ],
+  "jammu-kashmir": [
+   "Bandipore",
+   "Baramulla",
+   "Budgam",
+   "Doda",
+   "Kathua",
+   "Kishtwar",
+   "Kulgam",
+   "Kupwara",
+   "Pulwama",
+   "Rajouri",
+   "Ramban",
+   "Samba",
+   "Shopian"
+  ],
+  "ladakh": [
+   "Changthang",
+   "Drass",
+   "Kargil",
+   "Leh",
+   "Nubra",
+   "Sankoo",
+   "Sham",
+   "Zanskar"
+  ],
+  "puducherry": [
+   "Karaikal",
+   "Mahe",
+   "Yanam"
   ]
  },
  "started": "2026-12-03T09:03:03"
