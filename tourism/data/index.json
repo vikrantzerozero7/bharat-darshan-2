@@ -543,7 +543,7 @@
    "state": "Karnataka",
    "slug": "karnataka",
    "kind": "State",
-   "count": 165,
+   "count": 164,
    "center": [
     15.3,
     76.5
@@ -598,7 +598,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 168,
+   "count": 138,
    "center": [
     10.55,
     76.2
@@ -627,7 +627,6 @@
     "Monument",
     "Museum",
     "Nature",
-    "Palace",
     "Temple",
     "Waterfall",
     "Wildlife"
@@ -731,7 +730,7 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 192,
+   "count": 190,
    "center": [
     18.8,
     77.0
@@ -1373,5 +1372,5 @@
    ]
   }
  ],
- "total": 2585
+ "total": 2552
 }
