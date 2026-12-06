@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T10:43:19",
- "count": 1546,
+ "updated": "2026-12-06T10:44:01",
+ "count": 1547,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -31821,6 +31821,27 @@
    "lon": 79.41646,
    "category": "Monument",
    "district": "Bareilly",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "shalimar-garden-ghaziabad",
+   "name": "Shalimar Garden, Ghaziabad",
+   "wiki": "Shalimar Garden, Ghaziabad",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Shalimar_Garden,_Ghaziabad",
+   "wikidata": "Q7487213",
+   "lat": 28.69028,
+   "lon": 77.35667,
+   "category": "Garden",
+   "district": "Ghaziabad",
    "signals": [
     "geosearch",
     "wikipedia"
