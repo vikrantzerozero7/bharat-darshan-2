@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-06T10:44:23",
+ "updated": "2026-12-06T10:46:20",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -6515,6 +6515,19 @@
    "distanceKm": 0.35,
    "wikiUrl": "https://en.wikipedia.org/wiki/Lal_Darwaza_Mosque",
    "wikidata": "Q6480041",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "parent": "uttar-pradesh-iskcon-temple-vrindavan",
+   "parentName": "ISKCON Temple, Vrindavan",
+   "name": "Prem Mandir, Vrindavan",
+   "lat": 27.57246,
+   "lon": 77.67249,
+   "category": "Temple",
+   "distanceKm": 0.52,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Prem_Mandir,_Vrindavan",
+   "wikidata": "Q16609019",
    "source": "Wikipedia geosearch",
    "addedAt": "2026-12-06"
   }
