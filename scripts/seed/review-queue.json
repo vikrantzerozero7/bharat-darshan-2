@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T11:00:10",
- "count": 1552,
+ "updated": "2026-12-06T11:01:05",
+ "count": 1556,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -32818,6 +32818,90 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-01"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "longview-tea-garden",
+   "name": "Longview Tea Garden",
+   "wiki": "Longview Tea Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Longview_Tea_Garden",
+   "wikidata": "Q60789562",
+   "lat": 26.81648,
+   "lon": 88.26065,
+   "category": "Garden",
+   "district": "Darjeeling",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "monteviot-tea-garden",
+   "name": "Monteviot Tea Garden",
+   "wiki": "Monteviot Tea Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Monteviot_Tea_Garden",
+   "wikidata": "Q96393827",
+   "lat": 26.8855,
+   "lon": 88.2693,
+   "category": "Garden",
+   "district": "Darjeeling",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "simulbari-tea-garden",
+   "name": "Simulbari Tea Garden",
+   "wiki": "Simulbari Tea Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Simulbari_Tea_Garden",
+   "wikidata": "Q96405722",
+   "lat": 26.79648,
+   "lon": 88.30845,
+   "category": "Garden",
+   "district": "Darjeeling",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "singbulli-tea-garden",
+   "name": "Singbulli Tea Garden",
+   "wiki": "Singbulli Tea Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Singbulli_Tea_Garden",
+   "wikidata": "Q96405740",
+   "lat": 26.8514,
+   "lon": 88.2136,
+   "category": "Garden",
+   "district": "Darjeeling",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "west-bengal",
