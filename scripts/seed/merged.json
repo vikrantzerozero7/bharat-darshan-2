@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-06T10:51:16",
+ "updated": "2026-12-06T10:52:07",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -6346,6 +6346,19 @@
    "wikidata": "Q6433940",
    "source": "Wikidata",
    "addedAt": "2026-11-30"
+  },
+  {
+   "parent": "uttarakhand-nainital",
+   "parentName": "Nainital",
+   "name": "Naini Tal Yacht Club",
+   "lat": 29.39111,
+   "lon": 79.45639,
+   "category": "Lake",
+   "distanceKm": 0.23,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Naini_Tal_Yacht_Club",
+   "wikidata": "Q97610162",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
   }
  ],
  "uttar-pradesh": [
