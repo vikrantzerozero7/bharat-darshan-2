@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T10:46:24",
- "count": 1550,
+ "updated": "2026-12-06T10:47:00",
+ "count": 1551,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -31927,6 +31927,27 @@
    "lon": 79.913,
    "category": "Lake",
    "district": "Mahoba",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "sirsi-baghel",
+   "name": "Sirsi Baghel",
+   "wiki": "Sirsi Baghel",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sirsi_Baghel",
+   "wikidata": "Q7530633",
+   "lat": 25.1,
+   "lon": 82.56667,
+   "category": "Garden",
+   "district": "Mirzapur",
    "signals": [
     "geosearch",
     "wikipedia"
