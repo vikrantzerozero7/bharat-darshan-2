@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T11:34:03",
- "count": 1573,
+ "updated": "2026-12-06T11:34:09",
+ "count": 1574,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -18680,6 +18680,27 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "ladakh",
+   "slug": "mushkoh-valley",
+   "name": "Mushkoh Valley",
+   "wiki": "Mushkoh Valley",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mushkoh_Valley",
+   "wikidata": "Q6941278",
+   "lat": 34.43,
+   "lon": 75.66,
+   "category": "Hill Station",
+   "district": "Drass",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "madhya-pradesh",
