@@ -1,8 +1,8 @@
 {
  "done": [],
- "in_progress": "west-bengal",
- "in_progress_district": "Hooghly",
- "in_progress_count": 5,
+ "in_progress": "",
+ "in_progress_district": "",
+ "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
    "Visakhapatnam"
@@ -281,7 +281,8 @@
   ],
   "west-bengal": [
    "Dakshin Dinajpur",
-   "Darjeeling"
+   "Darjeeling",
+   "Hooghly"
   ]
  },
  "district_empty": {
