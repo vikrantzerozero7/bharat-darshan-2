@@ -1,8 +1,8 @@
 {
  "done": [],
- "in_progress": "west-bengal",
- "in_progress_district": "Malda",
- "in_progress_count": 2,
+ "in_progress": "",
+ "in_progress_district": "",
+ "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
    "Visakhapatnam"
@@ -285,7 +285,8 @@
    "Hooghly",
    "Howrah",
    "Jhargram",
-   "Kolkata"
+   "Kolkata",
+   "Malda"
   ]
  },
  "district_empty": {
