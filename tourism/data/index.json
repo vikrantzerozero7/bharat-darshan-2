@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "states": [
   {
    "state": "Andaman and Nicobar Islands",
@@ -1233,7 +1233,7 @@
    "state": "Uttar Pradesh",
    "slug": "uttar-pradesh",
    "kind": "State",
-   "count": 50,
+   "count": 91,
    "center": [
     26.85,
     80.95
@@ -1241,36 +1241,49 @@
    "districts": [
     "Agra",
     "Aligarh",
+    "Amethi",
     "Ayodhya",
     "Bagpat",
+    "Bareilly",
+    "Bulandshahr",
     "Chandauli",
+    "Chitrakoot",
     "Etah",
+    "Gautam Buddha Nagar",
     "Gorakhpur",
     "Hathras",
     "Jaunpur",
     "Jhansi",
     "Kanpur Dehat",
+    "Kanpur Nagar",
     "Lakhimpur Kheri",
     "Lalitpur",
     "Lucknow",
+    "Mahoba",
     "Mathura",
     "Meerut",
     "Mirzapur",
+    "Muzaffarnagar",
+    "Pilibhit",
     "Pratapgarh",
     "Prayagraj",
+    "Raebareli",
     "Rampur",
     "Saharanpur",
+    "Sambhal",
     "Sant Ravidas Nagar",
     "Sonbhadra",
     "Varanasi"
    ],
    "categories": [
+    "Dargah",
     "Fort",
     "Garden",
     "Heritage Town",
     "Lake",
     "Monument",
     "Museum",
+    "Nature",
     "Palace",
     "Temple",
     "Wildlife"
@@ -1280,7 +1293,7 @@
    "state": "Uttarakhand",
    "slug": "uttarakhand",
    "kind": "State",
-   "count": 50,
+   "count": 60,
    "center": [
     30.1,
     79.25
@@ -1302,6 +1315,7 @@
     "Hill Station",
     "Lake",
     "Monument",
+    "Museum",
     "Nature",
     "Temple",
     "Waterfall",
@@ -1352,5 +1366,5 @@
    ]
   }
  ],
- "total": 2491
+ "total": 2542
 }
