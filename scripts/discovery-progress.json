@@ -1,8 +1,8 @@
 {
  "done": [],
- "in_progress": "uttarakhand",
- "in_progress_district": "Nainital",
- "in_progress_count": 3,
+ "in_progress": "",
+ "in_progress_district": "",
+ "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
    "Visakhapatnam"
@@ -274,7 +274,8 @@
   "uttarakhand": [
    "Champawat",
    "Dehradun",
-   "Haridwar"
+   "Haridwar",
+   "Nainital"
   ]
  },
  "district_empty": {
