@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-06T10:40:04",
+ "updated": "2026-12-06T10:41:03",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -6463,6 +6463,32 @@
    "distanceKm": 0.63,
    "wikiUrl": "https://en.wikipedia.org/wiki/Mayo_Memorial_Hall",
    "wikidata": "Q17045752",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "parent": "uttar-pradesh-ram-mandir",
+   "parentName": "Ram Mandir",
+   "name": "Babri Masjid",
+   "lat": 26.7956,
+   "lon": 82.1945,
+   "category": "Monument",
+   "distanceKm": 0.02,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Babri_Masjid",
+   "wikidata": "Q656765",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "parent": "uttar-pradesh-ram-mandir",
+   "parentName": "Ram Mandir",
+   "name": "Ram Mandir Dhwajarohan",
+   "lat": 26.7956,
+   "lon": 82.1943,
+   "category": "Temple",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Mandir_Dhwajarohan",
+   "wikidata": "Q137145225",
    "source": "Wikipedia geosearch",
    "addedAt": "2026-12-06"
   }
