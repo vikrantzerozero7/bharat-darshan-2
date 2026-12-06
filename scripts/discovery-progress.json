@@ -1,8 +1,8 @@
 {
  "done": [],
- "in_progress": "jammu-kashmir",
- "in_progress_district": "Ganderbal",
- "in_progress_count": 2,
+ "in_progress": "",
+ "in_progress_district": "",
+ "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
    "Visakhapatnam"
@@ -302,7 +302,8 @@
    "South West Delhi"
   ],
   "jammu-kashmir": [
-   "Anantnag"
+   "Anantnag",
+   "Ganderbal"
   ]
  },
  "district_empty": {
