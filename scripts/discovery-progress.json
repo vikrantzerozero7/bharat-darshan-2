@@ -1,8 +1,8 @@
 {
  "done": [],
- "in_progress": "uttar-pradesh",
- "in_progress_district": "Varanasi",
- "in_progress_count": 6,
+ "in_progress": "",
+ "in_progress_district": "",
+ "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
    "Visakhapatnam"
@@ -268,7 +268,8 @@
    "Pilibhit",
    "Prayagraj",
    "Raebareli",
-   "Sambhal"
+   "Sambhal",
+   "Varanasi"
   ]
  },
  "district_empty": {
