@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-06T10:59:10",
+ "updated": "2026-12-06T11:02:27",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -6974,6 +6974,19 @@
    "wikidata": "Q16346744",
    "source": "Hindu temples in Bankura district",
    "addedAt": "2026-12-03"
+  },
+  {
+   "parent": "west-bengal-fort-william-west-bengal",
+   "parentName": "Fort William, West Bengal",
+   "name": "Gwalior Monument",
+   "lat": 22.56068,
+   "lon": 88.33385,
+   "category": "Monument",
+   "distanceKm": 0.54,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gwalior_Monument",
+   "wikidata": "Q17054319",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
   }
  ],
  "jammu-kashmir": [
