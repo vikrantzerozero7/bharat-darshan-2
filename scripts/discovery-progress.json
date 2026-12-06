@@ -1,8 +1,8 @@
 {
  "done": [],
- "in_progress": "delhi",
- "in_progress_district": "New Delhi",
- "in_progress_count": 6,
+ "in_progress": "",
+ "in_progress_district": "",
+ "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
    "Visakhapatnam"
@@ -297,7 +297,9 @@
   "dadra-nagar-haveli-daman-diu": [
    "Diu"
   ],
-  "delhi": []
+  "delhi": [
+   "New Delhi"
+  ]
  },
  "district_empty": {
   "andhra-pradesh": [
