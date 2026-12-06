@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T11:17:05",
- "count": 1566,
+ "updated": "2026-12-06T11:19:02",
+ "count": 1570,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -5859,48 +5859,6 @@
   },
   {
    "state": "delhi",
-   "slug": "bhalswa-lake",
-   "name": "Bhalswa Lake",
-   "wiki": "Bhalswa Lake",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Bhalswa_Lake",
-   "wikidata": "Q4900925",
-   "lat": 28.743,
-   "lon": 77.171,
-   "category": "Lake",
-   "district": "North Delhi",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "state": "delhi",
-   "slug": "gulabi-bagh",
-   "name": "Gulabi Bagh",
-   "wiki": "Gulabi Bagh",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Gulabi_Bagh",
-   "wikidata": "Q5617210",
-   "lat": 28.67475,
-   "lon": 77.19217,
-   "category": "Garden",
-   "district": "North Delhi",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "state": "delhi",
    "slug": "moti-mahal",
    "name": "Moti Mahal",
    "wiki": "Moti Mahal (restaurant)",
@@ -5922,6 +5880,90 @@
   },
   {
    "state": "delhi",
+   "slug": "bhalswa-lake",
+   "name": "Bhalswa Lake",
+   "wiki": "Bhalswa Lake",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bhalswa_Lake",
+   "wikidata": "Q4900925",
+   "lat": 28.743,
+   "lon": 77.171,
+   "category": "Lake",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "gulabi-bagh",
+   "name": "Gulabi Bagh",
+   "wiki": "Gulabi Bagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gulabi_Bagh",
+   "wikidata": "Q5617210",
+   "lat": 28.67475,
+   "lon": 77.19217,
+   "category": "Garden",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "meera-bagh",
+   "name": "Meera Bagh",
+   "wiki": "Meera Bagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Meera_Bagh",
+   "wikidata": "Q6807664",
+   "lat": 28.6591,
+   "lon": 77.0928,
+   "category": "Garden",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "punjabi-bagh",
+   "name": "Punjabi Bagh",
+   "wiki": "Punjabi Bagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Punjabi_Bagh",
+   "wikidata": "Q7260325",
+   "lat": 28.66751,
+   "lon": 77.12126,
+   "category": "Garden",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
    "slug": "rajkiya-pratibha-vikas-vidyalaya-shalimar-bagh-delhi",
    "name": "Rajkiya Pratibha Vikas Vidyalaya, Shalimar Bagh, Delhi",
    "wiki": "Rajkiya Pratibha Vikas Vidyalaya, Shalimar Bagh, Delhi",
@@ -5930,7 +5972,28 @@
    "lat": 28.70481,
    "lon": 77.15928,
    "category": "Garden",
-   "district": "North Delhi",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "rajouri-garden",
+   "name": "Rajouri Garden",
+   "wiki": "Rajouri Garden",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rajouri_Garden",
+   "wikidata": "Q7286377",
+   "lat": 28.64418,
+   "lon": 77.11183,
+   "category": "Garden",
+   "district": "North West Delhi",
    "signals": [
     "geosearch",
     "wikipedia"
@@ -5951,7 +6014,28 @@
    "lat": 28.6879,
    "lon": 77.1342,
    "category": "Garden",
-   "district": "North Delhi",
+   "district": "North West Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "wireless-experimental-centre",
+   "name": "Wireless Experimental Centre",
+   "wiki": "Wireless Experimental Centre",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Wireless_Experimental_Centre",
+   "wikidata": "Q8026831",
+   "lat": 28.68574,
+   "lon": 77.20638,
+   "category": "Lake",
+   "district": "North West Delhi",
    "signals": [
     "geosearch",
     "wikipedia"
