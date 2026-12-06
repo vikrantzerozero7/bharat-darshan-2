@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:16:05",
+ "updated": "2026-12-06T11:17:05",
  "count": 1566,
  "items": [
   {
@@ -5846,7 +5846,7 @@
    "lat": 28.626,
    "lon": 77.20905,
    "category": "Museum",
-   "district": "North Delhi",
+   "district": "East Delhi",
    "signals": [
     "geosearch",
     "wikipedia"
