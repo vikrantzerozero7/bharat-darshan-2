@@ -249,7 +249,8 @@
    "Nalgonda",
    "Nizamabad",
    "Peddapalli"
-  ]
+  ],
+  "tripura": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -726,6 +727,9 @@
    "Wanaparthy",
    "Warangal",
    "Yadadri Bhuvanagiri"
+  ],
+  "tripura": [
+   "Dhalai"
   ]
  },
  "started": "2026-12-03T09:03:03"
