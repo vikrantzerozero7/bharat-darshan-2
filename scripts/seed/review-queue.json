@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T11:15:01",
- "count": 1560,
+ "updated": "2026-12-06T11:16:05",
+ "count": 1566,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -5835,6 +5835,132 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "delhi",
+   "slug": "baba-baghel-singh-sikh-heritage-multimedia-museum",
+   "name": "Baba Baghel Singh Sikh Heritage Multimedia Museum",
+   "wiki": "Baba Baghel Singh Sikh Heritage Multimedia Museum",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Baba_Baghel_Singh_Sikh_Heritage_Multimedia_Museum",
+   "wikidata": "Q139995831",
+   "lat": 28.626,
+   "lon": 77.20905,
+   "category": "Museum",
+   "district": "North Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "bhalswa-lake",
+   "name": "Bhalswa Lake",
+   "wiki": "Bhalswa Lake",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bhalswa_Lake",
+   "wikidata": "Q4900925",
+   "lat": 28.743,
+   "lon": 77.171,
+   "category": "Lake",
+   "district": "North Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "gulabi-bagh",
+   "name": "Gulabi Bagh",
+   "wiki": "Gulabi Bagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gulabi_Bagh",
+   "wikidata": "Q5617210",
+   "lat": 28.67475,
+   "lon": 77.19217,
+   "category": "Garden",
+   "district": "North Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "moti-mahal",
+   "name": "Moti Mahal",
+   "wiki": "Moti Mahal (restaurant)",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Mahal_(restaurant)",
+   "wikidata": "Q17074715",
+   "lat": 28.6465,
+   "lon": 77.2401,
+   "category": "Palace",
+   "district": "North Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "rajkiya-pratibha-vikas-vidyalaya-shalimar-bagh-delhi",
+   "name": "Rajkiya Pratibha Vikas Vidyalaya, Shalimar Bagh, Delhi",
+   "wiki": "Rajkiya Pratibha Vikas Vidyalaya, Shalimar Bagh, Delhi",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rajkiya_Pratibha_Vikas_Vidyalaya,_Shalimar_Bagh,_Delhi",
+   "wikidata": "Q19895680",
+   "lat": 28.70481,
+   "lon": 77.15928,
+   "category": "Garden",
+   "district": "North Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "delhi",
+   "slug": "rani-bagh-delhi",
+   "name": "Rani Bagh, Delhi",
+   "wiki": "Rani Bagh, Delhi",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rani_Bagh,_Delhi",
+   "wikidata": "Q7292956",
+   "lat": 28.6879,
+   "lon": 77.1342,
+   "category": "Garden",
+   "district": "North Delhi",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "delhi",

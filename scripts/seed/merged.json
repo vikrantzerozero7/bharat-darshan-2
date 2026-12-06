@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-06T11:15:01",
+ "updated": "2026-12-06T11:16:05",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -5565,6 +5565,58 @@
    "distanceKm": 0.42,
    "wikiUrl": "https://en.wikipedia.org/wiki/Siri_Fort_Sports_Complex",
    "wikidata": "Q3530699",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "parent": "delhi-jama-masjid",
+   "parentName": "Jama Masjid",
+   "name": "Akbarabadi Mosque",
+   "lat": 28.6499,
+   "lon": 77.2379,
+   "category": "Monument",
+   "distanceKm": 0.45,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Akbarabadi_Mosque",
+   "wikidata": "Q4700472",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "parent": "delhi-jama-masjid",
+   "parentName": "Jama Masjid",
+   "name": "Bhai Mati Das Museum",
+   "lat": 28.6565,
+   "lon": 77.2325,
+   "category": "Museum",
+   "distanceKm": 0.65,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bhai_Mati_Das_Museum",
+   "wikidata": "Q139995841",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "parent": "delhi-jama-masjid",
+   "parentName": "Jama Masjid",
+   "name": "Dharampura Haveli",
+   "lat": 28.6533,
+   "lon": 77.23227,
+   "category": "Palace",
+   "distanceKm": 0.31,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Dharampura_Haveli",
+   "wikidata": "Q48730219",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "parent": "delhi-partition-museum-delhi",
+   "parentName": "Partition Museum, Delhi",
+   "name": "Nigambodh Ghat",
+   "lat": 28.66465,
+   "lon": 77.23692,
+   "category": "Nature",
+   "distanceKm": 0.42,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Nigambodh_Ghat",
+   "wikidata": "Q17012449",
    "source": "Wikipedia geosearch",
    "addedAt": "2026-12-06"
   }
