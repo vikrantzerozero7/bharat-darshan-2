@@ -296,7 +296,8 @@
   "chandigarh": [],
   "dadra-nagar-haveli-daman-diu": [
    "Diu"
-  ]
+  ],
+  "delhi": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -875,6 +876,9 @@
   "dadra-nagar-haveli-daman-diu": [
    "Dadra and Nagar Haveli",
    "Daman"
+  ],
+  "delhi": [
+   "Central Delhi"
   ]
  },
  "started": "2026-12-03T09:03:03"
