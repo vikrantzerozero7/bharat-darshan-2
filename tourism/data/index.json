@@ -317,7 +317,7 @@
    "state": "Goa",
    "slug": "goa",
    "kind": "State",
-   "count": 73,
+   "count": 72,
    "center": [
     15.4,
     74.05
@@ -438,7 +438,7 @@
    "state": "Himachal Pradesh",
    "slug": "himachal-pradesh",
    "kind": "State",
-   "count": 80,
+   "count": 79,
    "center": [
     31.65,
     77.35
@@ -507,7 +507,7 @@
    "state": "Jharkhand",
    "slug": "jharkhand",
    "kind": "State",
-   "count": 45,
+   "count": 44,
    "center": [
     23.35,
     85.3
@@ -1373,5 +1373,5 @@
    ]
   }
  ],
- "total": 2588
+ "total": 2585
 }
