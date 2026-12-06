@@ -270,7 +270,8 @@
    "Raebareli",
    "Sambhal",
    "Varanasi"
-  ]
+  ],
+  "uttarakhand": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -814,6 +815,9 @@
    "Sonbhadra",
    "Sultanpur",
    "Unnao"
+  ],
+  "uttarakhand": [
+   "Almora"
   ]
  },
  "started": "2026-12-03T09:03:03"
