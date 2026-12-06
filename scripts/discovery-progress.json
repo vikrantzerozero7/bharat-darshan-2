@@ -1,8 +1,8 @@
 {
  "done": [],
- "in_progress": "uttar-pradesh",
- "in_progress_district": "Gautam Buddha Nagar",
- "in_progress_count": 2,
+ "in_progress": "",
+ "in_progress_district": "",
+ "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
    "Visakhapatnam"
@@ -258,7 +258,8 @@
    "Bagpat",
    "Bareilly",
    "Bulandshahr",
-   "Chitrakoot"
+   "Chitrakoot",
+   "Gautam Buddha Nagar"
   ]
  },
  "district_empty": {
