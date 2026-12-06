@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-06T10:39:39",
+ "updated": "2026-12-06T10:40:04",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -6452,6 +6452,19 @@
    "wikidata": "Q24907458",
    "source": "Hindu temples in Varanasi",
    "addedAt": "2026-12-02"
+  },
+  {
+   "parent": "uttar-pradesh-allahabad-museum",
+   "parentName": "Allahabad Museum",
+   "name": "Mayo Memorial Hall",
+   "lat": 25.46016,
+   "lon": 81.84348,
+   "category": "Monument",
+   "distanceKm": 0.63,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mayo_Memorial_Hall",
+   "wikidata": "Q17045752",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
   }
  ],
  "west-bengal": [

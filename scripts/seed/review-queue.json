@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T10:39:47",
- "count": 1542,
+ "updated": "2026-12-06T10:40:04",
+ "count": 1545,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -31834,6 +31834,27 @@
   },
   {
    "state": "uttar-pradesh",
+   "slug": "alopibagh",
+   "name": "Alopibagh",
+   "wiki": "Alopibagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Alopibagh",
+   "wikidata": "Q4734625",
+   "lat": 25.45,
+   "lon": 81.86667,
+   "category": "Garden",
+   "district": "Prayagraj",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
    "slug": "bagh-e-khusrau",
    "name": "Bagh-e-Khusrau",
    "wiki": "Bagh-e-Khusrau",
@@ -31853,6 +31874,48 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "bai-ka-bagh",
+   "name": "Bai-Ka-Bagh",
+   "wiki": "Bai-Ka-Bagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bai-Ka-Bagh",
+   "wikidata": "Q4843120",
+   "lat": 25.43333,
+   "lon": 81.85,
+   "category": "Garden",
+   "district": "Prayagraj",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "moti-mahal",
+   "name": "Moti Mahal",
+   "wiki": "Moti Mahal (Daraganj)",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Mahal_(Daraganj)",
+   "wikidata": "Q141475564",
+   "lat": 25.4513,
+   "lon": 81.8845,
+   "category": "Palace",
+   "district": "Prayagraj",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "uttar-pradesh",
