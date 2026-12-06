@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T10:45:06",
- "count": 1548,
+ "updated": "2026-12-06T10:45:12",
+ "count": 1549,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -31863,6 +31863,27 @@
    "lon": 77.85,
    "category": "Fort",
    "district": "Hapur",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "moti-jheel",
+   "name": "Moti Jheel",
+   "wiki": "Moti Jheel",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Jheel",
+   "wikidata": "Q7363316",
+   "lat": 26.4761,
+   "lon": 80.31405,
+   "category": "Lake",
+   "district": "Kanpur Nagar",
    "signals": [
     "geosearch",
     "wikipedia"
