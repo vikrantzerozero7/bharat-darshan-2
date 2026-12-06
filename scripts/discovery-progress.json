@@ -278,7 +278,8 @@
    "Nainital",
    "Tehri Garhwal",
    "Uttarkashi"
-  ]
+  ],
+  "west-bengal": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -831,6 +832,9 @@
    "Pithoragarh",
    "Rudraprayag",
    "Udham Singh Nagar"
+  ],
+  "west-bengal": [
+   "Alipurduar"
   ]
  },
  "started": "2026-12-03T09:03:03"
