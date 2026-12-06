@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-06T11:12:14",
+ "updated": "2026-12-06T11:13:08",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -5539,6 +5539,19 @@
    "distanceKm": 0.09,
    "wikiUrl": "https://en.wikipedia.org/wiki/Madrasa_and_tomb_of_Alauddin_Khalji",
    "wikidata": "Q65065170",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "parent": "delhi-hijron-ka-khanqah",
+   "parentName": "Hijron Ka Khanqah",
+   "name": "Qila Rai Pithora",
+   "lat": 28.52,
+   "lon": 77.18,
+   "category": "Fort",
+   "distanceKm": 0.25,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Qila_Rai_Pithora",
+   "wikidata": "Q14512138",
    "source": "Wikipedia geosearch",
    "addedAt": "2026-12-06"
   }
