@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T10:41:13",
- "count": 1545,
+ "updated": "2026-12-06T10:42:02",
+ "count": 1546,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -31809,6 +31809,27 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "noumahla-masjid",
+   "name": "Noumahla Masjid",
+   "wiki": "Noumahla Masjid",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Noumahla_Masjid",
+   "wikidata": "Q111939656",
+   "lat": 28.35761,
+   "lon": 79.41646,
+   "category": "Monument",
+   "district": "Bareilly",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "uttar-pradesh",
