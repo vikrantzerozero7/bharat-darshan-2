@@ -292,7 +292,8 @@
    "Purulia",
    "Uttar Dinajpur"
   ],
-  "andaman-nicobar": []
+  "andaman-nicobar": [],
+  "chandigarh": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -864,6 +865,9 @@
    "North and Middle Andaman",
    "Port Blair",
    "South Andaman"
+  ],
+  "chandigarh": [
+   "Chandigarh"
   ]
  },
  "started": "2026-12-03T09:03:03"
