@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:39:34",
+ "updated": "2026-12-06T10:39:39",
  "count": 1542,
  "items": [
   {
@@ -31446,12 +31446,10 @@
    "category": "Wildlife",
    "district": "Sipahijala",
    "signals": [
-    "category",
     "geosearch",
-    "wikidata",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
    "reasons": [
     "no reusable photo"
    ],
