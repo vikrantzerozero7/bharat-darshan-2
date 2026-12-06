@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T10:47:13",
- "count": 1551,
+ "updated": "2026-12-06T10:47:15",
+ "count": 1550,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -31978,28 +31978,6 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-06"
-  },
-  {
-   "state": "uttar-pradesh",
-   "slug": "bagh-e-khusrau",
-   "name": "Bagh-e-Khusrau",
-   "wiki": "Bagh-e-Khusrau",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Bagh-e-Khusrau",
-   "wikidata": "Q3815023",
-   "lat": 25.4423,
-   "lon": 81.8209,
-   "category": "Garden",
-   "district": "Prayagraj",
-   "signals": [
-    "category",
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-11-29",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-29"
   },
   {
    "state": "uttar-pradesh",
