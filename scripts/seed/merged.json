@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-06T11:13:08",
+ "updated": "2026-12-06T11:15:01",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -5552,6 +5552,19 @@
    "distanceKm": 0.25,
    "wikiUrl": "https://en.wikipedia.org/wiki/Qila_Rai_Pithora",
    "wikidata": "Q14512138",
+   "source": "Wikipedia geosearch",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "parent": "delhi-siri-fort",
+   "parentName": "Siri Fort",
+   "name": "Siri Fort Sports Complex",
+   "lat": 28.55208,
+   "lon": 77.21926,
+   "category": "Fort",
+   "distanceKm": 0.42,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Siri_Fort_Sports_Complex",
+   "wikidata": "Q3530699",
    "source": "Wikipedia geosearch",
    "addedAt": "2026-12-06"
   }
