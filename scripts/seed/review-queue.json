@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T11:06:09",
- "count": 1558,
+ "updated": "2026-12-06T11:06:15",
+ "count": 1559,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -33043,6 +33043,27 @@
    "lon": 88.2647,
    "category": "Monument",
    "district": "Murshidabad",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "state": "west-bengal",
+   "slug": "talbandha",
+   "name": "Talbandha",
+   "wiki": "Talbandha",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Talbandha",
+   "wikidata": "Q2560640",
+   "lat": 22.70677,
+   "lon": 88.43334,
+   "category": "Lake",
+   "district": "North 24 Parganas",
    "signals": [
     "geosearch",
     "wikipedia"
