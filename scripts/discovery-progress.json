@@ -308,7 +308,8 @@
    "Reasi",
    "Srinagar",
    "Udhampur"
-  ]
+  ],
+  "ladakh": []
  },
  "district_empty": {
   "andhra-pradesh": [
@@ -915,6 +916,9 @@
    "Ramban",
    "Samba",
    "Shopian"
+  ],
+  "ladakh": [
+   "Changthang"
   ]
  },
  "started": "2026-12-03T09:03:03"
