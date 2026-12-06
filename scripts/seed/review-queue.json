@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T10:45:25",
- "count": 1549,
+ "updated": "2026-12-06T10:46:02",
+ "count": 1550,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -31915,6 +31915,27 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "uttar-pradesh",
+   "slug": "vijai-sagar-wildlife-sanctuary",
+   "name": "Vijai Sagar Wildlife Sanctuary",
+   "wiki": "Vijai Sagar Wildlife Sanctuary",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Vijai_Sagar_Wildlife_Sanctuary",
+   "wikidata": "Q7929078",
+   "lat": 25.298,
+   "lon": 79.913,
+   "category": "Lake",
+   "district": "Mahoba",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "state": "uttar-pradesh",
