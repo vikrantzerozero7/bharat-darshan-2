@@ -265,25 +265,18 @@
    "state": "Dadra and Nagar Haveli and Daman and Diu",
    "slug": "dadra-nagar-haveli-daman-diu",
    "kind": "UT",
-   "count": 12,
+   "count": 4,
    "center": [
     20.45,
     72.85
    ],
    "districts": [
-    "Dadra and Nagar Haveli",
     "Daman",
     "Diu"
    ],
    "categories": [
-    "Cave",
     "Fort",
-    "Heritage Town",
-    "Monument",
-    "Nature",
-    "Palace",
-    "Temple",
-    "Wildlife"
+    "Temple"
    ]
   },
   {
@@ -1372,5 +1365,5 @@
    ]
   }
  ],
- "total": 2538
+ "total": 2530
 }
