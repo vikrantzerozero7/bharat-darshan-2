@@ -197,7 +197,7 @@
    "state": "Chandigarh",
    "slug": "chandigarh",
    "kind": "UT",
-   "count": 20,
+   "count": 19,
    "center": [
     30.73,
     76.76
@@ -1234,7 +1234,7 @@
    "state": "Uttar Pradesh",
    "slug": "uttar-pradesh",
    "kind": "State",
-   "count": 91,
+   "count": 88,
    "center": [
     26.85,
     80.95
@@ -1372,5 +1372,5 @@
    ]
   }
  ],
- "total": 2542
+ "total": 2538
 }
