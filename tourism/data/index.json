@@ -29,7 +29,7 @@
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
    "kind": "State",
-   "count": 89,
+   "count": 87,
    "center": [
     15.91,
     79.6
@@ -152,7 +152,7 @@
    "state": "Bihar",
    "slug": "bihar",
    "kind": "State",
-   "count": 65,
+   "count": 64,
    "center": [
     25.65,
     85.35
@@ -1372,5 +1372,5 @@
    ]
   }
  ],
- "total": 2550
+ "total": 2547
 }
