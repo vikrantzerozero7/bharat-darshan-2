@@ -16,6 +16,14 @@ on:
         type: boolean
         default: true
         required: false
+      state:
+        description: "Targeted state slug (khaali = rotate mode). Jaise: chhattisgarh"
+        default: ""
+        required: false
+      district:
+        description: "Targeted district naam (state ke saath). Jaise: Jashpur"
+        default: ""
+        required: false
       cache_age:
         description: "Cache kitna din purana ho to dobara fetch (0 = poora fresh)"
         default: "30"
@@ -109,11 +117,28 @@ jobs:
             DISTRICT_LIMIT=6
             DISTRICT_CATEGORIES=true
           fi
+          STATE="${{ github.event.inputs.state || '' }}"
+          DISTRICT="${{ github.event.inputs.district || '' }}"
           echo "CACHE_AGE=$CACHE_AGE" >> "$GITHUB_ENV"
+          echo "STATE=$STATE" >> "$GITHUB_ENV"
+          echo "DISTRICT=$DISTRICT" >> "$GITHUB_ENV"
           echo "ROTATE=$ROTATE" >> "$GITHUB_ENV"
           echo "DISTRICT_LIMIT=$DISTRICT_LIMIT" >> "$GITHUB_ENV"
           echo "DISTRICT_CATEGORIES=$DISTRICT_CATEGORIES" >> "$GITHUB_ENV"
           echo "MODE -> district rotate=$ROTATE limit=$DISTRICT_LIMIT categories=$DISTRICT_CATEGORIES cache_age=$CACHE_AGE"
+
+      - name: Nemtron key check
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          set -x
+          if [ -z "${NVIDIA_API_KEY:-}" ]; then
+            echo "::warning::NVIDIA_API_KEY khaali - Nemtron layer skip"
+            echo "nemtron_key=missing" >> "$GITHUB_ENV"
+          else
+            echo "Nemtron key present: ${#NVIDIA_API_KEY} chars"
+            echo "nemtron_key=present:${#NVIDIA_API_KEY}" >> "$GITHUB_ENV"
+          fi
 
       - name: Refresh dataset
         env:
@@ -121,6 +146,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
           BD_DEADLINE_MIN: "330"
+          # Nemtron (NVIDIA NIM) - places ka cross-check (category/district/
+          # coords). Secret na ho to layer chupchaap skip ho jaati hai.
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          BD_NEMTRON: "1"
+          BD_NEMTRON_BATCH: "13"
         run: |
           # Sirf discovery cache expire karo (cache_age=0 => fresh).
           if [ -n "$CACHE_AGE" ] && [ "$CACHE_AGE" != "0" ]; then
@@ -129,7 +159,12 @@ jobs:
           else
             echo "cache: fresh discovery (cache chhodo)"
           fi
-          ARGS="--district-rotate $ROTATE --district-limit $DISTRICT_LIMIT --seed-bucket district"
+          # Targeted run (state+district) me rotate off rahega.
+          if [ -n "$STATE" ] && [ -n "$DISTRICT" ]; then
+            ARGS="--state $STATE --district $DISTRICT --district-limit $DISTRICT_LIMIT --seed-bucket district"
+          else
+            ARGS="--district-rotate $ROTATE --district-limit $DISTRICT_LIMIT --seed-bucket district"
+          fi
           if [ "$DISTRICT_CATEGORIES" = "true" ]; then ARGS="$ARGS --district-categories"; fi
           if [ "${{ github.event.inputs.mode || 'direct' }}" = "pr" ]; then
             ARGS="$ARGS --pr"
