@@ -343,7 +343,7 @@
    "state": "Gujarat",
    "slug": "gujarat",
    "kind": "State",
-   "count": 109,
+   "count": 108,
    "center": [
     22.3,
     71.4
@@ -1372,5 +1372,5 @@
    ]
   }
  ],
- "total": 2547
+ "total": 2546
 }
