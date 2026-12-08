@@ -29,7 +29,7 @@
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
    "kind": "State",
-   "count": 89,
+   "count": 87,
    "center": [
     15.91,
     79.6
@@ -152,7 +152,7 @@
    "state": "Bihar",
    "slug": "bihar",
    "kind": "State",
-   "count": 65,
+   "count": 64,
    "center": [
     25.65,
     85.35
@@ -197,7 +197,7 @@
    "state": "Chandigarh",
    "slug": "chandigarh",
    "kind": "UT",
-   "count": 20,
+   "count": 19,
    "center": [
     30.73,
     76.76
@@ -265,25 +265,18 @@
    "state": "Dadra and Nagar Haveli and Daman and Diu",
    "slug": "dadra-nagar-haveli-daman-diu",
    "kind": "UT",
-   "count": 12,
+   "count": 4,
    "center": [
     20.45,
     72.85
    ],
    "districts": [
-    "Dadra and Nagar Haveli",
     "Daman",
     "Diu"
    ],
    "categories": [
-    "Cave",
     "Fort",
-    "Heritage Town",
-    "Monument",
-    "Nature",
-    "Palace",
-    "Temple",
-    "Wildlife"
+    "Temple"
    ]
   },
   {
@@ -343,7 +336,7 @@
    "state": "Gujarat",
    "slug": "gujarat",
    "kind": "State",
-   "count": 109,
+   "count": 108,
    "center": [
     22.3,
     71.4
@@ -598,7 +591,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 138,
+   "count": 137,
    "center": [
     10.55,
     76.2
@@ -660,7 +653,7 @@
    "state": "Madhya Pradesh",
    "slug": "madhya-pradesh",
    "kind": "State",
-   "count": 180,
+   "count": 179,
    "center": [
     23.3,
     78.0
@@ -972,7 +965,7 @@
    "state": "Punjab",
    "slug": "punjab",
    "kind": "State",
-   "count": 51,
+   "count": 50,
    "center": [
     31.05,
     75.35
@@ -1007,7 +1000,7 @@
    "state": "Rajasthan",
    "slug": "rajasthan",
    "kind": "State",
-   "count": 200,
+   "count": 199,
    "center": [
     26.6,
     73.8
@@ -1234,7 +1227,7 @@
    "state": "Uttar Pradesh",
    "slug": "uttar-pradesh",
    "kind": "State",
-   "count": 91,
+   "count": 88,
    "center": [
     26.85,
     80.95
@@ -1372,5 +1365,5 @@
    ]
   }
  ],
- "total": 2550
+ "total": 2530
 }
