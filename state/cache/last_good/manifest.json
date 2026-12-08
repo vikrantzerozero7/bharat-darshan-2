@@ -1,267 +1,267 @@
 {
- "generatedAt": "2026-12-04T13:23:12+0000",
+ "generatedAt": "2026-12-08T08:40:16+0000",
  "generatedBy": "scripts/refresh.py",
  "totals": {
-  "places": 2417,
-  "photos": 2395,
+  "places": 2550,
+  "photos": 2528,
   "states": 35,
-  "reviewQueue": 1511,
-  "districtsCovered": 540,
-  "districtsReference": 768
+  "reviewQueue": 24,
+  "districtsCovered": 21,
+  "districtsReference": 30
  },
  "states": [
   {
    "slug": "andhra-pradesh",
    "state": "Andhra Pradesh",
-   "count": 91,
-   "photos": 91,
-   "sha256": "4ea1650f18c33c39"
+   "count": 89,
+   "photos": 89,
+   "sha256": "afec2f79d6305158"
   },
   {
    "slug": "arunachal-pradesh",
    "state": "Arunachal Pradesh",
    "count": 27,
    "photos": 26,
-   "sha256": "c7170caf0ab37de0"
+   "sha256": "574cdcb667cca67c"
   },
   {
    "slug": "assam",
    "state": "Assam",
    "count": 50,
    "photos": 50,
-   "sha256": "54b69b2178581b46"
+   "sha256": "6c8be289c9d005d4"
   },
   {
    "slug": "bihar",
    "state": "Bihar",
-   "count": 68,
-   "photos": 68,
-   "sha256": "3b4419c858805d61"
+   "count": 65,
+   "photos": 65,
+   "sha256": "ef8c7f126d8269ca"
   },
   {
    "slug": "chhattisgarh",
    "state": "Chhattisgarh",
-   "count": 58,
-   "photos": 53,
-   "sha256": "58038c62b6dbeffc"
+   "count": 57,
+   "photos": 52,
+   "sha256": "16b605ee49ee0def"
   },
   {
    "slug": "goa",
    "state": "Goa",
-   "count": 73,
-   "photos": 73,
-   "sha256": "68c5e5943b1960bf"
+   "count": 72,
+   "photos": 72,
+   "sha256": "2b6c57700f3d3b1c"
   },
   {
    "slug": "gujarat",
    "state": "Gujarat",
    "count": 109,
    "photos": 108,
-   "sha256": "3ae9918ccd4b089d"
+   "sha256": "0096229b82e42e0c"
   },
   {
    "slug": "haryana",
    "state": "Haryana",
    "count": 39,
    "photos": 39,
-   "sha256": "a2e43c203486d702"
+   "sha256": "30ed23731cb051ca"
   },
   {
    "slug": "himachal-pradesh",
    "state": "Himachal Pradesh",
-   "count": 80,
-   "photos": 80,
-   "sha256": "17e71ec71fec2846"
+   "count": 79,
+   "photos": 79,
+   "sha256": "f8228ea9883e51d9"
   },
   {
    "slug": "jharkhand",
    "state": "Jharkhand",
-   "count": 45,
-   "photos": 45,
-   "sha256": "914b0ea439fcd295"
+   "count": 44,
+   "photos": 44,
+   "sha256": "a9b0cecdac8ace7f"
   },
   {
    "slug": "karnataka",
    "state": "Karnataka",
-   "count": 165,
-   "photos": 164,
-   "sha256": "ca11e5bd9096a774"
+   "count": 164,
+   "photos": 163,
+   "sha256": "861cb6620f35782e"
   },
   {
    "slug": "kerala",
    "state": "Kerala",
-   "count": 168,
-   "photos": 168,
-   "sha256": "42cc14840888b134"
+   "count": 138,
+   "photos": 138,
+   "sha256": "4ac1c43890bd40a6"
   },
   {
    "slug": "madhya-pradesh",
    "state": "Madhya Pradesh",
    "count": 180,
    "photos": 177,
-   "sha256": "8a05edd94c1f0fc7"
+   "sha256": "8b915ecfd4eedfc4"
   },
   {
    "slug": "maharashtra",
    "state": "Maharashtra",
-   "count": 192,
-   "photos": 191,
-   "sha256": "f9bbb3d41d581c66"
+   "count": 190,
+   "photos": 189,
+   "sha256": "2a581d11286d3ba6"
   },
   {
    "slug": "manipur",
    "state": "Manipur",
    "count": 20,
    "photos": 20,
-   "sha256": "e07a2d2430804701"
+   "sha256": "ca58421468eb7930"
   },
   {
    "slug": "meghalaya",
    "state": "Meghalaya",
    "count": 24,
    "photos": 24,
-   "sha256": "31613ca394866a53"
+   "sha256": "a902b72fd8c6e846"
   },
   {
    "slug": "mizoram",
    "state": "Mizoram",
    "count": 19,
    "photos": 18,
-   "sha256": "f58e6d0a477c0fcc"
+   "sha256": "af05b4a3d117427d"
   },
   {
    "slug": "nagaland",
    "state": "Nagaland",
    "count": 19,
    "photos": 18,
-   "sha256": "5839bd2f9d9d4898"
+   "sha256": "423815da36b8e8e5"
   },
   {
    "slug": "odisha",
    "state": "Odisha",
    "count": 120,
    "photos": 119,
-   "sha256": "4ccf46e6bef065e3"
+   "sha256": "0df61f8aa60ff5d1"
   },
   {
    "slug": "punjab",
    "state": "Punjab",
    "count": 51,
    "photos": 51,
-   "sha256": "bcfde97b8f60a645"
+   "sha256": "51cb840f4ed48828"
   },
   {
    "slug": "rajasthan",
    "state": "Rajasthan",
-   "count": 201,
-   "photos": 198,
-   "sha256": "c69d98993479be6d"
+   "count": 200,
+   "photos": 197,
+   "sha256": "a459e077d717f200"
   },
   {
    "slug": "sikkim",
    "state": "Sikkim",
-   "count": 24,
-   "photos": 24,
-   "sha256": "6ac2a4972e77ca60"
+   "count": 23,
+   "photos": 23,
+   "sha256": "34f0e18a1598e52e"
   },
   {
    "slug": "tamil-nadu",
    "state": "Tamil Nadu",
-   "count": 163,
-   "photos": 163,
-   "sha256": "931e4e5799c3c69d"
+   "count": 218,
+   "photos": 218,
+   "sha256": "895d5cd277d04afd"
   },
   {
    "slug": "telangana",
    "state": "Telangana",
-   "count": 63,
-   "photos": 63,
-   "sha256": "dc1ad755aea959a4"
+   "count": 82,
+   "photos": 82,
+   "sha256": "c370e0d2a4dc0e7d"
   },
   {
    "slug": "tripura",
    "state": "Tripura",
    "count": 15,
    "photos": 15,
-   "sha256": "9c25f58767a23bc3"
+   "sha256": "2cacd1327c5209ad"
   },
   {
    "slug": "uttar-pradesh",
    "state": "Uttar Pradesh",
-   "count": 50,
-   "photos": 49,
-   "sha256": "f32495044021e816"
+   "count": 91,
+   "photos": 90,
+   "sha256": "467b6a6fb4f67a11"
   },
   {
    "slug": "uttarakhand",
    "state": "Uttarakhand",
-   "count": 50,
-   "photos": 50,
-   "sha256": "483eb88168ab0561"
+   "count": 62,
+   "photos": 62,
+   "sha256": "dba5ff9ef2c45166"
   },
   {
    "slug": "west-bengal",
    "state": "West Bengal",
-   "count": 77,
-   "photos": 76,
-   "sha256": "de4085e06d73ca22"
+   "count": 103,
+   "photos": 102,
+   "sha256": "2a5d210c3ce87eb3"
   },
   {
    "slug": "andaman-nicobar",
    "state": "Andaman and Nicobar Islands",
    "count": 27,
    "photos": 27,
-   "sha256": "3047fc947a9d9874"
+   "sha256": "b14ff83fa494d384"
   },
   {
    "slug": "chandigarh",
    "state": "Chandigarh",
    "count": 20,
    "photos": 20,
-   "sha256": "615d6bf160463ee4"
+   "sha256": "f4df6850b871f42b"
   },
   {
    "slug": "dadra-nagar-haveli-daman-diu",
    "state": "Dadra and Nagar Haveli and Daman and Diu",
-   "count": 11,
-   "photos": 11,
-   "sha256": "edfa156a153198a0"
+   "count": 12,
+   "photos": 12,
+   "sha256": "566a7cd5005a0d61"
   },
   {
    "slug": "delhi",
    "state": "Delhi",
-   "count": 45,
-   "photos": 44,
-   "sha256": "685ed02d9707e1fe"
+   "count": 52,
+   "photos": 51,
+   "sha256": "14eca3d5c6db1f58"
   },
   {
    "slug": "jammu-kashmir",
    "state": "Jammu and Kashmir",
-   "count": 45,
-   "photos": 44,
-   "sha256": "55066ac367a20ae9"
+   "count": 60,
+   "photos": 59,
+   "sha256": "044bdd5cce293bf4"
   },
   {
    "slug": "ladakh",
    "state": "Ladakh",
    "count": 14,
    "photos": 14,
-   "sha256": "092acecec9527b8e"
+   "sha256": "1730e3db5a418ac0"
   },
   {
    "slug": "puducherry",
    "state": "Puducherry",
-   "count": 14,
-   "photos": 14,
-   "sha256": "56050c3dcb650411"
+   "count": 15,
+   "photos": 15,
+   "sha256": "d5662e323792deed"
   }
  ],
  "lastChange": {
-  "at": "2026-12-04T13:23:12+0000",
-  "added": 186,
+  "at": "2026-12-08T08:40:16+0000",
+  "added": 0,
   "removed": 0,
-  "updated": 119,
-  "photosBefore": 2209,
-  "photosAfter": 2395
+  "updated": 0,
+  "photosBefore": 2528,
+  "photosAfter": 2528
  }
 }

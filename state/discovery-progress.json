@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "",
- "in_progress_district": "",
+ "in_progress": "andhra-pradesh",
+ "in_progress_district": "Visakhapatnam",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -936,5 +936,6 @@
    "Yanam"
   ]
  },
+ "district_partial": {},
  "started": "2026-12-03T09:03:03"
 }
