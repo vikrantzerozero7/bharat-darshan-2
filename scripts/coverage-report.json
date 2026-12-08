@@ -1,0 +1,562 @@
+{
+ "generatedAt": "2026-12-08T08:37:18",
+ "states": {
+  "chhattisgarh": {
+   "state": "Chhattisgarh",
+   "slug": "chhattisgarh",
+   "places": 57,
+   "photos": 52,
+   "districtsCovered": 21,
+   "districtsReference": 30,
+   "districts": {
+    "Bastar": 9,
+    "Bilaspur": 5,
+    "Durg": 5,
+    "Raipur": 5,
+    "Dhamtari": 3,
+    "Gariaband": 3,
+    "Kabirdham": 3,
+    "Koriya": 3,
+    "Raigarh": 3,
+    "Baloda Bazar": 2,
+    "Bijapur": 2,
+    "Janjgir–Champa": 2,
+    "Korba": 2,
+    "Rajnandgaon": 2,
+    "Surguja": 2,
+    "Dantewada": 1,
+    "Kanker": 1,
+    "Mahasamund": 1,
+    "Manendragarh-Chirmiri-Bharatpur": 1,
+    "Narayanpur": 1,
+    "Sakti": 1
+   },
+   "missingDistricts": [
+    "Balod",
+    "Baloda Bazar-Bhatapara",
+    "Bemetara",
+    "Gaurela-Pendra-Marwahi",
+    "Jashpur",
+    "Khairagarh-Chhuikhadan-Gandai",
+    "Kondagaon",
+    "Mohla-Manpur-Ambagarh Chowki",
+    "Mungeli",
+    "Sarangarh-Bilaigarh",
+    "Sukma",
+    "Surajpur"
+   ],
+   "extraDistricts": [
+    "Baloda Bazar",
+    "Bijapur",
+    "Bilaspur"
+   ],
+   "categories": {
+    "Temple": 19,
+    "Wildlife": 9,
+    "Fort": 9,
+    "Monument": 6,
+    "Waterfall": 4,
+    "Cave": 2,
+    "Palace": 2,
+    "Museum": 2,
+    "Festival": 1,
+    "Nature": 1,
+    "Lake": 1,
+    "Hill Station": 1
+   },
+   "missingCategories": [
+    "Stepwell",
+    "Garden",
+    "Dargah",
+    "Desert",
+    "Heritage Town"
+   ],
+   "matrix": {
+    "Temple": {
+     "Gariaband": 3,
+     "Bilaspur": 2,
+     "Durg": 2,
+     "Kabirdham": 2,
+     "Raipur": 2,
+     "Rajnandgaon": 2,
+     "Baloda Bazar": 1,
+     "Bastar": 1,
+     "Dantewada": 1,
+     "Dhamtari": 1,
+     "Janjgir–Champa": 1,
+     "Sakti": 1
+    },
+    "Wildlife": {
+     "Bijapur": 2,
+     "Baloda Bazar": 1,
+     "Bastar": 1,
+     "Bilaspur": 1,
+     "Dhamtari": 1,
+     "Koriya": 1,
+     "Raigarh": 1,
+     "Raipur": 1
+    },
+    "Fort": {
+     "Korba": 2,
+     "Raigarh": 2,
+     "Durg": 1,
+     "Janjgir–Champa": 1,
+     "Manendragarh-Chirmiri-Bharatpur": 1,
+     "Narayanpur": 1,
+     "Surguja": 1
+    },
+    "Monument": {
+     "Bastar": 2,
+     "Durg": 2,
+     "Bilaspur": 1,
+     "Mahasamund": 1
+    },
+    "Waterfall": {
+     "Bastar": 2,
+     "Koriya": 2
+    },
+    "Cave": {
+     "Bastar": 2
+    },
+    "Palace": {
+     "Kabirdham": 1,
+     "Kanker": 1
+    },
+    "Museum": {
+     "Raipur": 2
+    },
+    "Festival": {
+     "Bastar": 1
+    },
+    "Nature": {
+     "Bilaspur": 1
+    },
+    "Lake": {
+     "Dhamtari": 1
+    },
+    "Hill Station": {
+     "Surguja": 1
+    }
+   },
+   "grid": {
+    "cellDeg": 0.5,
+    "totalCells": 126,
+    "cellsWithPlaces": 27,
+    "cellsWithCandidates": 43
+   },
+   "reviewQueue": 24,
+   "famousGaps": [
+    {
+     "name": "Bambleshwari Temple",
+     "district": "Rajnandgaon",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 9,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bambleshwari_Temple",
+     "lat": 21.17944,
+     "lon": 80.7525
+    },
+    {
+     "name": "Bhoramdev Wildlife Sanctuary",
+     "district": "Kabirdham",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 9,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhoramdev_Wildlife_Sanctuary",
+     "lat": 22.11,
+     "lon": 81.14444
+    },
+    {
+     "name": "Indal Deul Temple",
+     "district": "Janjgir–Champa",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 8,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Indal_Deul_Temple",
+     "lat": 21.74677,
+     "lon": 82.57963
+    },
+    {
+     "name": "Mahamaya Temple, Raipur",
+     "district": "Raipur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 8,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahamaya_Temple,_Raipur",
+     "lat": 21.23167,
+     "lon": 81.62861
+    },
+    {
+     "name": "Chandratiya Temple",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandratiya_Temple",
+     "lat": 19.13718,
+     "lon": 81.38285
+    },
+    {
+     "name": "Debrigarh Wildlife Sanctuary",
+     "district": "",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Debrigarh_Wildlife_Sanctuary",
+     "lat": 21.5571,
+     "lon": 83.64611
+    },
+    {
+     "name": "Eturnagaram Wildlife Sanctuary",
+     "district": "",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Eturnagaram_Wildlife_Sanctuary",
+     "lat": 18.341,
+     "lon": 80.33
+    },
+    {
+     "name": "Ghughua Fossil Park",
+     "district": "",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ghughua_Fossil_Park",
+     "lat": 23.11306,
+     "lon": 80.61436
+    },
+    {
+     "name": "Govind Ballabh Pant Sagar",
+     "district": "",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Govind_Ballabh_Pant_Sagar",
+     "lat": 24.1383,
+     "lon": 82.8825
+    },
+    {
+     "name": "Gupteswar Cave",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gupteswar_Cave",
+     "lat": 18.82257,
+     "lon": 82.16733
+    },
+    {
+     "name": "Karlapat Wildlife Sanctuary",
+     "district": "",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Karlapat_Wildlife_Sanctuary",
+     "lat": 19.68673,
+     "lon": 83.06258
+    },
+    {
+     "name": "Lankeswari Temple",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lankeswari_Temple",
+     "lat": 20.84931,
+     "lon": 83.91431
+    },
+    {
+     "name": "Palamau Tiger Reserve",
+     "district": "",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Palamau_Tiger_Reserve",
+     "lat": 23.70556,
+     "lon": 84.18222
+    },
+    {
+     "name": "Achanakmar-Amarkantak Biosphere Reserve",
+     "district": "Mungeli",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Achanakmar-Amarkantak_Biosphere_Reserve",
+     "lat": 22.10861,
+     "lon": 81.74806
+    },
+    {
+     "name": "Biodiversity Park, Visakhapatnam",
+     "district": "",
+     "category": "Garden",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Biodiversity_Park,_Visakhapatnam",
+     "lat": 17.72903,
+     "lon": 83.33643
+    },
+    {
+     "name": "Chhindari Dam",
+     "district": "Khairagarh-Chhuikhadan-Gandai",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chhindari_Dam",
+     "lat": 21.53,
+     "lon": 80.98
+    },
+    {
+     "name": "Dokarichanchara",
+     "district": "",
+     "category": "Waterfall",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dokarichanchara",
+     "lat": 19.62044,
+     "lon": 82.54983
+    },
+    {
+     "name": "Gajapati Palace",
+     "district": "",
+     "category": "Palace",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gajapati_Palace",
+     "lat": 18.77869,
+     "lon": 84.08688
+    },
+    {
+     "name": "Indralath Temple",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Indralath_Temple",
+     "lat": 20.28708,
+     "lon": 82.96825
+    },
+    {
+     "name": "Katiki falls",
+     "district": "",
+     "category": "Waterfall",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Katiki_Waterfalls",
+     "lat": 18.27944,
+     "lon": 82.99889
+    },
+    {
+     "name": "Kharligarh",
+     "district": "",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kharligarh",
+     "lat": 20.46028,
+     "lon": 83.56056
+    },
+    {
+     "name": "Unchdih, Chhattisgarh",
+     "district": "Jashpur",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Unchdih,_Chhattisgarh",
+     "lat": 22.94,
+     "lon": 84.225
+    },
+    {
+     "name": "Hemchand Yadav Vishwavidyalaya",
+     "district": "Durg",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hemchand_Yadav_Vishwavidyalaya",
+     "lat": 21.19561,
+     "lon": 81.29977
+    },
+    {
+     "name": "Inter-State Bus Terminal, Raipur",
+     "district": "Raipur",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Inter-State_Bus_Terminal,_Raipur",
+     "lat": 21.22,
+     "lon": 81.63056
+    }
+   ]
+  }
+ },
+ "totals": {
+  "places": 57,
+  "photos": 52,
+  "reviewQueue": 24,
+  "districtsCovered": 21,
+  "districtsReference": 30
+ }
+}
