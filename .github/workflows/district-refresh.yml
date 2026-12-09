@@ -42,7 +42,7 @@ permissions:
 
 
 concurrency:
-  group: bd-refresh
+  group: bd-refresh-district
   cancel-in-progress: false
 
 jobs:
