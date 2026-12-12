@@ -10,14 +10,14 @@ name: Day tracker (state / district)
 # "Done" states/districts discovery ke apne TTL se recheck hote hain:
 #   empty districts 30 din, done districts 120 din.
 #
-# Is repo me genuine-check workflow nahi hai - tracker jo workflow maujood
-# nahi hai use chhod deta hai (yahan state + district). Tracker khud data
-# nahi likhta - bas run-schedule.json / tracker-state.json padh kar dispatch
-# karta hai.
+# NOTE (BD2): ye repo code-only hai - yahan koi automatic run nahi hota.
+# Isliye schedule trigger jaan-boojh kar hata diya hai (sirf manual
+# workflow_dispatch). BD1 par tracker 6 ghante par chalta hai.
+#
+# Tracker khud data nahi likhta - bas run-schedule.json / tracker-state.json
+# padh kar dispatch karta hai.
 
 on:
-  schedule:
-    - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
       reason:
